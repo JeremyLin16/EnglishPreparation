@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="description" content="每天 20 分钟，备考 Cambridge B2 First / C1 Advanced">
+<title>English Daily</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-96.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preload" href="fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <main id="view" aria-live="polite"></main>
+
+  <div id="mini" hidden>
+    <button class="mini-body" data-act="player-open" aria-label="打开播放器">
+      <img id="mini-art" alt="" width="40" height="40">
+      <span class="mini-text"><span id="mini-title">—</span><span id="mini-sub"></span></span>
+    </button>
+    <button class="mini-btn" data-act="player-toggle" id="mini-play" aria-label="播放 / 暂停"></button>
+    <button class="mini-btn" data-act="player-fwd" id="mini-fwd" aria-label="快进 30 秒"></button>
+    <div class="mini-prog"><i id="mini-bar"></i></div>
+  </div>
+
+  <nav id="tabbar" aria-label="主导航">
+    <button data-tab="today" class="tab"><span class="ti" data-icon="sun"></span><span>今天</span></button>
+    <button data-tab="plan" class="tab"><span class="ti" data-icon="calendar"></span><span>计划</span></button>
+    <button data-tab="library" class="tab"><span class="ti" data-icon="books"></span><span>资源</span></button>
+    <button data-tab="me" class="tab"><span class="ti" data-icon="person"></span><span>我的</span></button>
+  </nav>
+</div>
+<div id="sheets"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<audio id="audio" preload="metadata"></audio>
+
+<script src="js/data/plan.js"></script>
+<script src="js/data/listening.js"></script>
+<script src="js/data/grammar.js"></script>
+<script src="js/data/uoe.js"></script>
+<script src="js/data/wordlist.js"></script>
+<script src="js/data/vocab.js"></script>
+<script src="js/data/reading.js"></script>
+<script src="js/data/writing.js"></script>
+<script src="js/data/speaking.js"></script>
+<script src="js/data/tests.js"></script>
+<script src="js/core.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/player.js"></script>
+<script src="js/activities.js"></script>
+<script src="js/screens.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
