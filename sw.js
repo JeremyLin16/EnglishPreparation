@@ -1,6 +1,6 @@
 /* English Daily service worker: offline app shell + best-effort daily reminder.
    When you change any file, bump VERSION so phones download the new version. */
-const VERSION = 'ed-2026-12-06-1';
+const VERSION = 'ed-2026-12-06-2';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/inter-latin-var.woff2',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png', 'icons/badge-96.png', 'icons/apple-touch-icon.png',
@@ -69,7 +69,7 @@ async function remind() {
   const s = r.lastDone === y ? r.streak || 0 : 0;
   const days = r.exam && r.exam.date ? Math.round((new Date(r.exam.date + 'T00:00') - new Date(t + 'T00:00')) / 864e5) : null;
   const pool = s > 0
-    ? [[`🔥 ${s} 天连胜，今天还没打卡`, '花 5 分钟背单词也算数，现在就开始？'], [`别让 ${s} 天的连胜断掉`, '今天的 20 分钟还没做。先听一集播客？']]
+    ? [[`🔥 ${s} 天连胜，今天还没打卡`, '今天的 20 分钟还没做，做完 3 项就能保住连胜。'], [`别让 ${s} 天的连胜断掉`, '今天的 20 分钟还没做。先听一集播客？']]
     : [['今天的 20 分钟英语', '通勤路上听一集播客 + 背几个单词，就完成啦。'], ['单词们在等你 👀', '今天有词要复习，再不复习就要忘了。']];
   if (days != null && days >= 0 && days <= 120) pool.push([`离 ${r.exam.name} 还有 ${days} 天`, '今天的任务还没完成，20 分钟就够。']);
   const [title, body] = pool[Math.floor(Math.random() * pool.length)];

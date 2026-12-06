@@ -491,5 +491,5 @@ textarea.field { min-height: 120px; resize: vertical; line-height: 1.5; }
 .wg-tasks { font-size: 13px; color: var(--label2); margin-top: 3px; }
 .wg-btns { display: flex; gap: 8px; margin-top: 14px; }
 .wg-btns span { border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
-.wg-b1 { background: var(--blue); color: #fff; }
+.wg-b1 { background: var(--blue); color: #fff; flex: 1; text-align: center; overflow: hidden; text-overflow: ellipsis; }
 .wg-b2 { background: var(--fill); color: var(--blue); }

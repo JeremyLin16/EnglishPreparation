@@ -80,7 +80,8 @@ public class MainActivity extends Activity {
         findViewById(R.id.exam).setVisibility(v.examLine != null ? View.VISIBLE : View.GONE);
 
         boolean on = Store.remindOn(this);
-        text(R.id.remind, on ? "每天 " + Store.remindTime(this) + "，今天还没学就提醒你" : "提醒已关闭（在 English Daily 里打开）");
+        int[] t = Core.hm(Store.remindTime(this)), late = Core.lateAt(t[0], t[1]);
+        text(R.id.remind, on ? "每天 " + Store.remindTime(this) + "，今天还没学就提醒你" + (late != null ? String.format(java.util.Locale.US, "；有连胜时 %02d:%02d 再提醒一次", late[0], late[1]) : "") : "提醒已关闭（在 English Daily 里打开）");
         boolean allowed = Notify.allowed(this);
         Button notif = findViewById(R.id.notif);
         notif.setText(allowed ? "通知：已允许 ✓" : "允许通知");

@@ -82,6 +82,18 @@ final class Core {
         return c.getTimeInMillis();
     }
 
+    /** Second, Duolingo-style nudge: 2 hours after the main reminder, no later than 23:30. Null if there is no room. */
+    static int[] lateAt(int h, int m) {
+        int main = h * 60 + m, late = Math.min(main + 120, 23 * 60 + 30);
+        if (late - main < 30) return null;
+        return new int[]{late / 60, late % 60};
+    }
+
+    static String[] lateReminder(View v, int minutesToMidnight) {
+        int h = Math.max(1, Math.round(minutesToMidnight / 60f));
+        return new String[]{"⏰ " + v.streak + " 天连胜快断了", "今天还没打卡，离午夜还有约 " + h + " 小时。现在做完今天的任务就能保住连胜。"};
+    }
+
     /* ---------------- payload sent by the web app ---------------- */
 
     /**

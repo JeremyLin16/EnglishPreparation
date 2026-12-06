@@ -18,7 +18,7 @@ intent://sync?d=<JSON>#Intent;scheme=englishdaily;package=app.englishdaily.compa
 |---|---|
 | `Core.java` | 纯逻辑：日期、连胜（含保护卡）、考试倒计时、提醒文案、解析数据。可以在普通 JVM 上测试 |
 | `WidgetProvider.java` | 小组件：4×2 / 2×2 自适应（Android 12+ 用 RemoteViews 尺寸映射） |
-| `Alarms.java` / `AlarmReceiver.java` | 每日提醒（精确闹钟）、1 小时后再提醒、零点刷新、通知按钮 |
+| `Alarms.java` / `AlarmReceiver.java` | 每日提醒（精确闹钟）、有连胜时 2 小时后的第二次提醒、「1 小时后提醒」（不会拖到第二天）、零点刷新、通知按钮 |
 | `SyncActivity.java` | 接收网页 App 的数据 |
 | `LaunchActivity.java` | 打开网页 App（优先打开已安装的 Chrome WebAPK） |
 | `MainActivity.java` | 设置页：状态、添加小组件、通知权限、HyperOS 提示 |
@@ -48,7 +48,7 @@ ANDROID_ALL=$PWD/android-all-15-robolectric-12650502.jar ./build.sh ../downloads
 ANDROID_ALL=$PWD/android-all-15-robolectric-12650502.jar test/run-tests.sh
 ```
 
-- `CoreTest`：56 项逻辑检查，包括日期（含夏令时、闰年）、连胜和保护卡、考试倒计时、提醒文案、数据解析。
+- `CoreTest`：62 项逻辑检查，包括日期（含夏令时、闰年）、连胜和保护卡、考试倒计时、两次提醒的时间和文案、数据解析。
 - `check_android.py`：小组件布局只能用 RemoteViews 允许的控件；代码里用到的每个 view id 都要在对应布局里存在，否则桌面上会显示「无法加载小组件」；所有资源引用都要存在。
 
 这些测试在 JVM 上运行，没有在真机或模拟器上跑过。

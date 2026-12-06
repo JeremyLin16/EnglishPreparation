@@ -30,6 +30,7 @@ public final class CoreTest {
         reminders();
         parsing();
         times();
+        late();
         System.out.println(failed == 0 ? "ALL " + run + " CHECKS PASSED" : failed + " OF " + run + " CHECKS FAILED");
         if (failed > 0) System.exit(1);
     }
@@ -140,6 +141,19 @@ public final class CoreTest {
         try { Core.Payload.parse("{bad"); } catch (Exception e) { threw = true; }
         ok("bad json throws", threw);
     }
+
+    static void late() {
+        eq("late after 20:30", "22:30", fmt(Core.lateAt(20, 30)));
+        eq("late capped", "23:30", fmt(Core.lateAt(22, 0)));
+        eq("late too close", null, fmt(Core.lateAt(23, 10)));
+        eq("late morning", "10:00", fmt(Core.lateAt(8, 0)));
+        Core.View v = Core.view(payload("{\"sd\":\"2027-01-09\",\"s\":6}"), "2027-01-10", null);
+        String[] t = Core.lateReminder(v, 90);
+        eq("late title", "⏰ 6 天连胜快断了", t[0]);
+        ok("late body hours", t[1].contains("约 2 小时"));
+    }
+
+    private static String fmt(int[] hm) { return hm == null ? null : String.format("%02d:%02d", hm[0], hm[1]); }
 
     static void times() {
         Calendar c = Calendar.getInstance();

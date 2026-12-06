@@ -12,8 +12,13 @@ public class AlarmReceiver extends BroadcastReceiver {
     static final String ACTION_DONE = "app.englishdaily.companion.DONE";
     static final String ACTION_SNOOZE = "app.englishdaily.companion.SNOOZE";
 
-    static PendingIntent pending(Context c, String action, int variant) {
+    static final String ACTION_LATE = "app.englishdaily.companion.LATE";
+
+    static PendingIntent pending(Context c, String action, int variant) { return pending(c, action, variant, null); }
+
+    static PendingIntent pending(Context c, String action, int variant, Intent extras) {
         Intent i = new Intent(c, AlarmReceiver.class).setAction(action).putExtra("variant", variant);
+        if (extras != null && extras.getExtras() != null) i.putExtras(extras.getExtras());
         int code = action.hashCode() * 31 + variant;
         return PendingIntent.getBroadcast(c, code, i, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
     }
@@ -24,10 +29,23 @@ public class AlarmReceiver extends BroadcastReceiver {
         if (a == null) return;
         switch (a) {
             case ACTION_REMIND: {
+                boolean snoozed = intent.getIntExtra("variant", 0) == 1;
                 Core.View v = Store.view(c);
-                if (!v.done && Store.remindOn(c)) Notify.showReminder(c, v);
-                if (intent.getIntExtra("variant", 0) == 0) Alarms.scheduleReminder(c);   // the daily one re-arms itself
+                boolean sameDay = !snoozed || Core.today().equals(intent.getStringExtra("day"));
+                if (!v.done && Store.remindOn(c) && sameDay) Notify.showReminder(c, v);
+                if (!snoozed) Alarms.scheduleReminder(c);   // the daily one re-arms itself
                 WidgetProvider.refreshAll(c);
+                break;
+            }
+            case ACTION_LATE: {
+                Core.View v = Store.view(c);
+                if (v.atRisk && Store.remindOn(c)) {
+                    java.util.Calendar now = java.util.Calendar.getInstance();
+                    int left = 24 * 60 - (now.get(java.util.Calendar.HOUR_OF_DAY) * 60 + now.get(java.util.Calendar.MINUTE));
+                    String[] t = Core.lateReminder(v, left);
+                    Notify.show(c, t[0], t[1]);
+                }
+                Alarms.scheduleReminder(c);
                 break;
             }
             case ACTION_MIDNIGHT:

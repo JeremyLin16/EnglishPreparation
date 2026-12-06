@@ -67,7 +67,7 @@ public class WidgetProvider extends AppWidgetProvider {
         r.setTextViewText(R.id.tasks, tasks);
         r.setViewVisibility(R.id.exam, v.examLine != null ? View.VISIBLE : View.GONE);
         if (v.examLine != null) r.setTextViewText(R.id.exam, v.examLine);
-        r.setTextViewText(R.id.btn_start, v.done ? "＋ 再学一点" : "▶  开始今天的 20 分钟");
+        r.setTextViewText(R.id.btn_start, v.done ? "＋ 再学一点" : "▶  开始 20 分钟");
         r.setOnClickPendingIntent(R.id.root, LaunchActivity.pending(c, "today"));
         r.setOnClickPendingIntent(R.id.btn_start, LaunchActivity.pending(c, v.done ? "library" : "today"));
         r.setOnClickPendingIntent(R.id.btn_listen, LaunchActivity.pending(c, "listen"));

@@ -64,8 +64,10 @@
             android:textSize="13sp" />
         <TextView
             android:id="@+id/status_todo"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
             android:layout_marginStart="12dp"
             android:fontFamily="sans-serif-medium"
             android:maxLines="1"
@@ -74,8 +76,10 @@
             android:textSize="15sp" />
         <TextView
             android:id="@+id/status_done"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
             android:layout_marginStart="12dp"
             android:fontFamily="sans-serif-medium"
             android:maxLines="1"
@@ -108,8 +112,11 @@
         android:orientation="horizontal">
         <TextView
             android:id="@+id/btn_start"
-            android:layout_width="wrap_content"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:gravity="center"
             android:background="@drawable/pill_blue"
             android:fontFamily="sans-serif-medium"
             android:maxLines="1"
@@ -117,7 +124,7 @@
             android:paddingEnd="14dp"
             android:paddingTop="7dp"
             android:paddingBottom="7dp"
-            android:text="▶  开始今天的 20 分钟"
+            android:text="▶  开始 20 分钟"
             android:textColor="@color/on_accent"
             android:textSize="13.5sp" />
         <TextView

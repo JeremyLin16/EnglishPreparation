@@ -13,6 +13,8 @@ TABS.today = {
     if (light) banners.push(['teal', 'moon', `<b>${esc(light.label)} · 轻量模式</b>：每天 10 分钟复习单词 + 听一集，保住连胜就好。`]);
     if (ph.id === 'cp') banners.push(['orange', 'seal', `<b>阶段测评周。</b>这周的结果决定路线：先 B2 再 C1，还是直接冲 C1。`]);
     MILESTONES.filter(m => /报名/.test(m.title)).forEach(m => { const n = diffDays(d, m.date); if (n >= 0 && n <= 21) banners.push(['orange', 'calendar', `<b>${esc(m.title)}</b>：还有 ${n} 天。${esc(m.sub)}`]); });
+    if (Widget.stale()) banners.push(['orange', 'flame', `<b>今天完成了！</b>桌面小组件还不知道。<button class="link" data-act="wg-auto" style="color:var(--blue);font-weight:600">更新小组件 ›</button>`]);
+    else if (Widget.android() && isStandalone() && !Widget.linked() && !S.settings.uiHints.widget) banners.push(['orange', 'flame', `<b>把连胜放到手机桌面</b>，没学时准时提醒你。<button class="link" data-act="go-widget" style="color:var(--blue);font-weight:600">桌面小组件 ›</button>`]);
     if (!isStandalone() && !S.settings.uiHints.install) banners.push(['blue', 'phone', `<b>装到手机桌面</b>，息屏也能继续听。<button class="link" data-act="go-install" style="color:var(--blue);font-weight:600">怎么装 ›</button>`]);
     const focus = [];
     const g = Engine.grammarTopic(d);
@@ -57,6 +59,8 @@ TABS.today = {
     task: el => { const t = Engine.tasks().find(x => x.id === el.dataset.id); if (t) openTask(t); },
     'go-remind': () => push(ReminderPage()),
     'go-install': () => push(InstallPage()),
+    'go-widget': () => push(WidgetPage()),
+    'wg-auto': () => { Widget.sync(false); setTimeout(rerender, 600); },
     'x-words': () => push(WordsSession({ extraNew: 10, title: '多学 10 个' })),
     'x-listen': () => { if (Player.ep) openPlayer(); else push(PodcastsHub()); },
     'x-wiki': () => push(WikiReader({})),
