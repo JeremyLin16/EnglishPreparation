@@ -91,7 +91,7 @@ const IDB = {
 function syncReminder() {
   const r = S.settings.remind;
   const e = Engine.nextExam();
-  IDB.put('kv', { on: !!r.on, time: r.time, lastDone: Engine.lastDoneDay(), streak: Engine.streak().n, freezes: S.freezes, exam: e ? { name: e.name, date: e.date } : null, updated: Date.now() }, 'reminder').catch(() => {});
+  IDB.put('kv', { on: !!r.on && !(typeof Widget !== 'undefined' && Widget.linked()), time: r.time, lastDone: Engine.lastDoneDay(), streak: Engine.streak().n, freezes: S.freezes, exam: e ? { name: e.name, date: e.date } : null, updated: Date.now() }, 'reminder').catch(() => {});
 }
 
 /* ============ icons (SF-Symbols-like line icons, 24px grid) ============ */

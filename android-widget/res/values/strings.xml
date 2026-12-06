@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">English Daily 小组件</string>
+    <string name="widget_name">English Daily</string>
+    <string name="widget_desc">连胜、今天的任务和考试倒计时</string>
+</resources>

@@ -11,26 +11,17 @@
 
 ---
 
-## 1. 放到网上（只需一次，约 10 分钟）
+## 1. 放到网上（只需一次）
 
-手机要能「安装」这个 App，它必须放在一个 **https** 网址上。下面三种方法任选一种，都免费。
+手机要能「安装」这个 App，它必须放在一个 **https** 网址上。代码已经在这个仓库里了，只差打开 GitHub Pages：
 
-### 方法 A：GitHub Pages（推荐，网址长期不变）
+1. 免费账号只能给**公开**仓库开 Pages。仓库现在是私有的：**Settings → General →** 最下面 **Danger Zone → Change visibility → Make public**。
+2. **Settings → Pages**：Source 选 **Deploy from a branch**，Branch 选 `main`，文件夹选 `/ (root)`，点 **Save**。
+3. 等 1–2 分钟，网址是 **https://jeremylin16.github.io/EnglishPreparation/**。
 
-1. 注册或登录 GitHub，新建一个仓库，例如 `english-daily`。设为 **Public**；免费账号的 Pages 需要公开仓库。
-2. 在仓库页面点 **Add file → Upload files**，把 `english-daily` 文件夹**里面的所有文件和文件夹**拖进去（`index.html` 要在最外层），然后点 **Commit changes**。
-3. 打开 **Settings → Pages**：Source 选 **Deploy from a branch**，Branch 选 `main`、文件夹选 `/ (root)`，点 **Save**。
-4. 等 1–2 分钟，网址是 `https://你的用户名.github.io/english-daily/`。
+> 仓库公开只意味着别人能看到 App 的代码和题目，你的学习记录只在手机上，不会上传。代码里有 FIB 期末周和一些巴塞罗那例句，但没有你的名字。
 
-> 仓库公开只意味着别人能看到 App 的代码和题目。你的学习记录只在手机上，不会上传。
-
-### 方法 B：Netlify Drop（最快）
-
-打开 <https://app.netlify.com/drop>，把整个 `english-daily` 文件夹拖进网页，马上会得到一个 https 网址。不登录的话网址只保留很短时间，注册并登录（免费）后才会长期保留。
-
-### 方法 C：Cloudflare Pages
-
-控制台里进入 Workers & Pages → 创建 → Pages → **直接上传（Upload assets）**，上传这个文件夹即可。
+不想公开仓库的话，也可以用 [Netlify Drop](https://app.netlify.com/drop)（把整个文件夹拖进去，注册登录后网址长期保留）或 Cloudflare Pages（直接上传）。
 
 ---
 
@@ -44,16 +35,34 @@
    - 打开最近任务，把 English Daily 的卡片**下拉锁定**。
 4. 第一次打开时允许**通知**，然后去「我的 → 学习提醒」打开每日提醒。
 5. **长按桌面图标**会出现「今日任务 / 播客 / 单词」三个快捷入口。
+6. 想要**桌面小组件**：见下一节。
 
 App 里「我的 → 安装到手机」有同样的图文步骤。
 
 ---
 
-## 3. 提醒和「桌面小组件」：能做到什么
+## 3. 桌面小组件和准时提醒
 
-- **Android 不允许网页 App 做桌面小组件**，只有原生 App 可以。最接近的替代办法是在「我的 → 学习提醒」里点 **加到 Google 日历**（或下载 .ics），再把 **Google 日历的桌面小组件**放到桌面。这样每天的学习事项会显示在桌面上，到点还会响铃。
-- App 自己的提醒：只要 App 在后台（比如正在放播客），到了提醒时间还没学，就会像 Duolingo 一样发通知。如果 App 被完全关掉，Chrome 大约每天唤醒它一次来检查，**时间不保证准**。
-- 所以想每天准点提醒，最可靠的组合是 **日历提醒 + App 通知**。
+网页 App 自己不能放 Android 桌面小组件，所以另外做了一个很小的原生 App：**English Daily 小组件**（`downloads/english-daily-widget.apk`，约 96 KB）。
+
+- **小组件**（4×2，可缩小成 2×2）：🔥 连胜天数、今天学了没有、今天的任务、考试倒计时，还有「开始今天的 20 分钟」和「播客」两个按钮。点它直接打开 English Daily。
+- **准时提醒**：到了提醒时间（默认 20:30）还没学，就像 Duolingo 一样发通知，可以点「今天已经学过」或「1 小时后提醒」。原生 App 的闹钟比网页通知准时得多，所以连接后提醒由它负责，English Daily 自己不再重复提醒。
+
+**安装（一次）**：在 English Daily 里打开「我的 → 桌面小组件」，按页面上的 4 步做：
+
+1. 下载 APK；
+2. 允许 Chrome 安装未知应用后安装；
+3. 点「连接小组件」，然后允许通知、添加到桌面；
+4. 给它打开自启动，省电策略选「无限制」。
+
+**怎么更新**：小组件 App 读不到网页 App 的数据，所以由 English Daily 把数据「交」给它。每天完成任务、在「今天的目标完成了」里点 **好的** 时会自动同步：屏幕会闪一下切到小组件 App 再回来，这是正常的。同步一次会带上之后 14 天的任务，所以就算几天没打开 App，小组件也会显示正确的任务，到第二天会自动变回「今天还没学」。改了提醒时间或考试日期后，在「学习提醒」页点一次「同步到小组件」。
+
+**另外两个提醒办法**：
+
+- 「学习提醒」页可以把每日提醒和通勤提醒加到 Google 日历或下载 .ics 文件。
+- 长按 App 图标有三个快捷入口。
+
+小组件 App 的源代码在 `android-widget/`，构建和测试方法见那里的 README。
 
 ---
 
@@ -90,8 +99,11 @@ App 里「我的 → 安装到手机」有同样的图文步骤。
   js/player.js          播客和播放器（锁屏控制）
   js/activities.js      各种练习页面
   js/screens.js         四个标签页
+  js/widget.js          桌面小组件：同步、下载页
   js/main.js            提醒、安装、备份、启动
   js/data/*.js          计划、题库、词库、阅读、写作、口语、模考
+  downloads/            小组件 App 安装包（APK）
+  android-widget/       小组件 App 源代码（Java）、构建脚本和测试
   ```
 
 ---

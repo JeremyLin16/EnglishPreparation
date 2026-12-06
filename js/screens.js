@@ -418,6 +418,7 @@ TABS.me = {
         row({ ic: 'news', color: 'gray', t1: '阅读来源', t2: S.settings.guardianKey ? 'Guardian：自己的 key' : 'Guardian：测试 key', act: 'me-sources' }),
       ]))}
       ${sec('', group([
+        row({ ic: 'flame', color: 'orange', t1: '桌面小组件', t2: Widget.linked() ? '已连接 · 提醒由小组件负责' : 'Android 桌面小组件 + 准时提醒', act: 'me-widget' }),
         row({ ic: 'phone', color: 'green', t1: '安装到手机 & 后台播放', t2: isStandalone() ? '已安装' : 'POCO F7 / Chrome 操作步骤', act: 'me-install' }),
         row({ ic: 'down', color: 'gray', t1: '备份与恢复', t2: '导出 / 导入学习记录', act: 'me-data' }),
         row({ ic: 'info', color: 'gray', t1: '关于', act: 'me-about' }),
@@ -427,7 +428,7 @@ TABS.me = {
   acts: {
     'me-mist': () => push(MistakesPage()), 'me-words': () => push(MyWordsPage()), 'me-essays': () => push(EssaysPage()), 'me-recs': () => push(RecordingsPage()),
     'me-mocks': () => push(MockLogPage({})), 'me-place': () => push(Placement({})), 'me-exams': () => push(ExamSettings()), 'me-remind': () => push(ReminderPage()),
-    'me-light': () => push(LightPage()), 'me-voice': () => push(VoicePage()), 'me-install': () => push(InstallPage()), 'me-data': () => push(DataPage()),
+    'me-light': () => push(LightPage()), 'me-voice': () => push(VoicePage()), 'me-install': () => push(InstallPage()), 'me-widget': () => push(WidgetPage()), 'me-data': () => push(DataPage()),
     'me-about': () => push(AboutPage()), 'me-sources': () => push(SourcesPage()),
     'me-new': el => { S.settings.newPerDay = +el.dataset.n; const r = S.days[today()]; if (r && r.wplan && !r.t.words) delete r.wplan; save(); rerender(); },
   },

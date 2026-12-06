@@ -27,8 +27,8 @@ function celebrateDay(r) {
   openSheet({
     html: `<div class="done-hero"><div class="big" style="color:var(--orange);background:color-mix(in srgb,var(--orange) 16%,transparent)">${icon('flame')}</div>
       <h1>今天的目标完成了</h1><p>连续学习 <b>${s.n}</b> 天${r && r.freeze ? '<br>坚持满 7 天，获得 1 张连胜保护卡' : ''}</p></div>
-      <div class="btns"><button class="btn" data-act="sheet-close">好的</button><button class="btn tint" data-act="cele-more">还想多学一点</button></div>`,
-    acts: { 'cele-more': () => { closeSheet(); setTimeout(() => setTab('library'), 350); } },
+      <div class="btns"><button class="btn" data-act="cele-ok">好的</button><button class="btn tint" data-act="cele-more">还想多学一点</button></div>`,
+    acts: { 'cele-ok': () => { closeSheet(); Widget.auto(); }, 'cele-more': () => { closeSheet(); Widget.auto(); setTimeout(() => setTab('library'), 350); } },
   });
 }
 

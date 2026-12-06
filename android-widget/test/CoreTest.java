@@ -1,0 +1,158 @@
+package app.englishdaily.companion;
+
+import java.util.Calendar;
+
+/**
+ * Plain-JVM tests for Core (run with the android-all jar on the classpath for org.json):
+ *   javac -cp $ANDROID_ALL -d /tmp/t ../src/app/englishdaily/companion/Core.java CoreTest.java && java -cp /tmp/t:$ANDROID_ALL app.englishdaily.companion.CoreTest
+ */
+public final class CoreTest {
+    private static int run, failed;
+
+    private static void eq(String name, Object want, Object got) {
+        run++;
+        if (want == null ? got != null : !want.equals(got)) {
+            failed++;
+            System.out.println("FAIL " + name + ": want <" + want + "> got <" + got + ">");
+        }
+    }
+
+    private static void ok(String name, boolean cond) { eq(name, true, cond); }
+
+    private static Core.Payload payload(String json) {
+        try { return Core.Payload.parse(json); } catch (Exception e) { throw new RuntimeException(e); }
+    }
+
+    public static void main(String[] args) {
+        dates();
+        streaks();
+        views();
+        reminders();
+        parsing();
+        times();
+        System.out.println(failed == 0 ? "ALL " + run + " CHECKS PASSED" : failed + " OF " + run + " CHECKS FAILED");
+        if (failed > 0) System.exit(1);
+    }
+
+    static void dates() {
+        eq("epoch 1970", 0L, Core.epochDay("1970-01-01"));
+        eq("leap day", "2028-02-29", Core.addDays("2028-02-28", 1));
+        eq("not leap", "2027-03-01", Core.addDays("2027-02-28", 1));
+        eq("year end", 1, Core.diffDays("2026-12-31", "2027-01-01"));
+        eq("dst spring (Europe)", 1, Core.diffDays("2027-03-27", "2027-03-28"));
+        eq("dst autumn (Europe)", 1, Core.diffDays("2027-10-30", "2027-10-31"));
+        eq("to B2 exam", 234, Core.diffDays("2026-12-07", "2027-07-29"));
+        boolean round = true;
+        for (long z = Core.epochDay("2024-01-01"); z < Core.epochDay("2032-12-31"); z++) round &= Core.epochDay(Core.fromEpochDay(z)) == z;
+        ok("round trip 2024-2032", round);
+        Calendar c = Calendar.getInstance();
+        c.set(2027, Calendar.JANUARY, 5);
+        eq("key()", "2027-01-05", Core.key(c));
+    }
+
+    static void streaks() {
+        String t = "2027-01-10";
+        int[] s = Core.streakNow(null, t, null);
+        eq("unlinked streak", 0, s[0]); eq("unlinked done", 0, s[1]);
+        s = Core.streakNow(null, t, t);
+        eq("unlinked manual", 1, s[0]); eq("unlinked manual done", 1, s[1]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-10\",\"s\":5}"), t, null);
+        eq("done today streak", 5, s[0]); eq("done today flag", 1, s[1]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-09\",\"s\":5}"), t, null);
+        eq("yesterday keeps streak", 5, s[0]); eq("yesterday not done", 0, s[1]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-08\",\"s\":5,\"fz\":0}"), t, null);
+        eq("missed 1 no freeze", 0, s[0]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-08\",\"s\":5,\"fz\":1}"), t, null);
+        eq("missed 1 one freeze", 5, s[0]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-07\",\"s\":5,\"fz\":1}"), t, null);
+        eq("missed 2 one freeze", 0, s[0]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-07\",\"s\":5,\"fz\":2}"), t, null);
+        eq("missed 2 two freezes", 5, s[0]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-09\",\"s\":5}"), t, t);
+        eq("manual after yesterday", 6, s[0]); eq("manual done", 1, s[1]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-01\",\"s\":5}"), t, t);
+        eq("manual after broken streak", 1, s[0]);
+        s = Core.streakNow(payload("{\"sd\":\"2027-01-11\",\"s\":5}"), t, null);
+        eq("clock moved back", 5, s[0]);
+    }
+
+    static void views() {
+        String json = "{\"u\":\"https://x.github.io/EnglishPreparation/\",\"sd\":\"2026-12-06\",\"s\":2,\"fz\":0,"
+                + "\"ex\":[{\"n\":\"C1 Advanced\",\"d\":\"2027-11-13\"},{\"n\":\"B2 First\",\"d\":\"2027-07-29\"}],"
+                + "\"days\":{\"2026-12-07\":{\"t\":[\"单词\",\"听力\",\"句型转换\"],\"m\":17}}}";
+        Core.Payload p = payload(json);
+        Core.View v = Core.view(p, "2026-12-07", null);
+        ok("linked", v.linked);
+        eq("streak", 2, v.streak);
+        ok("at risk", v.atRisk);
+        ok("not done", !v.done);
+        eq("tasks line", "单词 · 听力 · 句型转换 · 约 17 分钟", v.tasks);
+        eq("next exam is the nearer one", "B2 First · 234 天", v.examLine);
+        eq("exam short", "B2 · 234 天", v.examShort);
+        v = Core.view(p, "2026-12-08", null);
+        eq("no schedule for the day", null, v.tasks);
+        eq("streak broken after a missed day", 0, v.streak);
+        v = Core.view(p, "2027-07-29", null);
+        eq("exam day", "今天考 B2 First，加油！", v.examLine);
+        v = Core.view(p, "2027-08-01", null);
+        eq("after B2 shows C1", "C1 Advanced · 104 天", v.examLine);
+        eq("C1 short", "C1 · 104 天", v.examShort);
+        v = Core.view(p, "2027-12-01", null);
+        eq("no exams left", null, v.examLine);
+        v = Core.view(null, "2026-12-07", null);
+        ok("unlinked view", !v.linked && v.tasks == null && v.examLine == null);
+    }
+
+    static void reminders() {
+        Core.Payload p = payload("{\"sd\":\"2026-12-06\",\"s\":4,\"ex\":[{\"n\":\"B2 First\",\"d\":\"2027-07-29\"}],\"days\":{\"2026-12-07\":{\"t\":[\"单词\",\"听力\"],\"m\":13}}}");
+        boolean allNonEmpty = true, streakMentioned = false;
+        for (int i = 0; i < 6; i++) {
+            String day = Core.addDays("2026-12-07", i);
+            Core.View v = Core.view(p, day, null);
+            String[] r = Core.reminder(v, day);
+            allNonEmpty &= r[0].length() > 0 && r[1].length() > 0;
+            if (v.streak > 0 && (r[0].contains("连胜"))) streakMentioned = true;
+        }
+        ok("reminder texts non-empty", allNonEmpty);
+        ok("streak reminder used", streakMentioned);
+        Core.Payload near = payload("{\"sd\":\"2027-07-01\",\"s\":1,\"ex\":[{\"n\":\"B2 First\",\"d\":\"2027-07-29\"}]}");
+        String nearDay = null;
+        for (int i = 0; i < 3 && nearDay == null; i++) { String d = Core.addDays("2027-07-01", i); if (Core.epochDay(d) % 3 == 0) nearDay = d; }
+        String[] r = Core.reminder(Core.view(near, nearDay, null), nearDay);
+        ok("exam countdown reminder", r[0].startsWith("离 B2 First 还有"));
+    }
+
+    static void parsing() {
+        Core.Payload p = payload("{}");
+        eq("default url", Core.DEFAULT_URL, p.url);
+        ok("default remind on", p.remindOn);
+        eq("default time", "20:30", p.remindTime);
+        p = payload("{\"u\":\"https://a.github.io/App\",\"r\":{\"on\":false,\"t\":\"8:05\"},\"sd\":\"bad\",\"ask\":1}");
+        eq("url gets trailing slash", "https://a.github.io/App/", p.url);
+        ok("remind off", !p.remindOn);
+        eq("time normalised", "08:05", p.remindTime);
+        eq("bad date ignored", null, p.streakDate);
+        ok("ask flag", p.ask);
+        p = payload("{\"u\":\"http://evil.example/\",\"r\":{\"t\":\"99:99\"},\"sd\":null}");
+        eq("non-https url ignored", Core.DEFAULT_URL, p.url);
+        eq("bad time falls back", "20:30", p.remindTime);
+        boolean threw = false;
+        try { Core.Payload.parse("{bad"); } catch (Exception e) { threw = true; }
+        ok("bad json throws", threw);
+    }
+
+    static void times() {
+        Calendar c = Calendar.getInstance();
+        c.set(2027, Calendar.MARCH, 10, 20, 29, 0);
+        c.set(Calendar.MILLISECOND, 0);
+        long now = c.getTimeInMillis();
+        eq("later today", 60_000L, Core.nextAt(20, 30, now) - now);
+        c.set(Calendar.MINUTE, 30);
+        now = c.getTimeInMillis();
+        long next = Core.nextAt(20, 30, now);
+        Calendar n = Calendar.getInstance();
+        n.setTimeInMillis(next);
+        eq("exactly now -> tomorrow", 11, n.get(Calendar.DAY_OF_MONTH));
+        eq("hm parse", 7, Core.hm("07:45")[0]);
+    }
+}

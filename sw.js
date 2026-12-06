@@ -1,12 +1,12 @@
 /* English Daily service worker: offline app shell + best-effort daily reminder.
    When you change any file, bump VERSION so phones download the new version. */
-const VERSION = 'ed-2026-12-05-3';
+const VERSION = 'ed-2026-12-06-1';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'fonts/inter-latin-var.woff2',
   'icons/icon-96.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-192.png', 'icons/maskable-512.png', 'icons/badge-96.png', 'icons/apple-touch-icon.png',
   'js/data/plan.js', 'js/data/listening.js', 'js/data/grammar.js', 'js/data/uoe.js', 'js/data/wordlist.js', 'js/data/vocab.js',
   'js/data/reading.js', 'js/data/writing.js', 'js/data/speaking.js', 'js/data/tests.js',
-  'js/core.js', 'js/engine.js', 'js/player.js', 'js/activities.js', 'js/screens.js', 'js/main.js',
+  'js/core.js', 'js/engine.js', 'js/player.js', 'js/activities.js', 'js/screens.js', 'js/widget.js', 'js/main.js',
 ];
 
 self.addEventListener('install', e => {

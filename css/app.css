@@ -477,3 +477,19 @@ textarea.field { min-height: 120px; resize: vertical; line-height: 1.5; }
 .steps li b { font-weight: 650; }
 .card p + .steps { margin-top: 12px; }
 .card .ico { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; color: #fff; font-size: 19px; }
+
+/* ---------- home-screen widget preview (mirrors the Android widget) ---------- */
+.wg-wrap { display: flex; justify-content: center; margin-top: 8px; }
+.wg { width: 100%; max-width: 340px; background: var(--bg2); border-radius: 22px; padding: 13px 14px 12px 16px; box-shadow: 0 8px 28px rgba(0,0,0,.12), var(--shadow); }
+.wg-top { display: flex; justify-content: space-between; align-items: center; font-size: 11px; letter-spacing: .08em; color: var(--label2); font-weight: 600; }
+.wg-top b { font-size: 12px; letter-spacing: 0; color: var(--blue); font-weight: 600; }
+.wg-mid { display: flex; align-items: baseline; margin-top: 2px; white-space: nowrap; overflow: hidden; }
+.wg-n { font-size: 30px; font-weight: 700; color: var(--label); }
+.wg-u { font-size: 13px; color: var(--label2); margin-left: 3px; }
+.wg-todo, .wg-ok { font-size: 15px; font-weight: 600; margin-left: 12px; color: var(--orange); }
+.wg-ok { color: var(--green); }
+.wg-tasks { font-size: 13px; color: var(--label2); margin-top: 3px; }
+.wg-btns { display: flex; gap: 8px; margin-top: 14px; }
+.wg-btns span { border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
+.wg-b1 { background: var(--blue); color: #fff; }
+.wg-b2 { background: var(--fill); color: var(--blue); }

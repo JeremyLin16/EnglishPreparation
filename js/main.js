@@ -46,7 +46,7 @@ const Reminder = {
   /* While the app is still alive in the background (e.g. a podcast is playing), fire right on time. */
   schedule() {
     clearTimeout(this.timer);
-    const r = S.settings.remind; if (!r.on || this.perm() !== 'granted') return;
+    const r = S.settings.remind; if (!r.on || this.perm() !== 'granted' || Widget.linked()) return;
     const [h, m] = r.time.split(':').map(Number), now = new Date();
     let at = new Date(now.getFullYear(), now.getMonth(), now.getDate(), h, m, 0) - now;
     if (at <= 0) at += 864e5;
@@ -115,6 +115,7 @@ function ReminderPage() {
           `<label class="row"><span class="ico c-orange">${icon('clock')}</span><span class="tx"><span class="t1">提醒时间</span></span><input type="time" id="rm-time" value="${esc(r.time)}" style="font-size:17px;background:var(--fill);border:0;border-radius:8px;padding:6px 8px;color:var(--label)"></label>`,
           `<label class="row"><span class="ico c-purple">${icon('headphones')}</span><span class="tx"><span class="t1">通勤出发时间</span><span class="t2">用于下面的「通勤听力」日历提醒</span></span><input type="time" id="rm-commute" value="${esc(S.settings.commute)}" style="font-size:17px;background:var(--fill);border:0;border-radius:8px;padding:6px 8px;color:var(--label)"></label>`,
         ]))}
+        ${Widget.android() ? sec('', group([row({ ic: 'flame', color: 'orange', t1: Widget.linked() ? '提醒由「English Daily 小组件」负责' : '想要准时提醒？装桌面小组件', t2: Widget.linked() ? '改了开关或时间后，点这里同步到小组件' : '原生 App 的闹钟比网页通知准时得多', act: Widget.linked() ? 'rm-wsync' : 'rm-widget' })])) : ''}
         ${sec('状态', group([
           row({ ic: 'info', color: perm === 'granted' ? 'green' : 'gray', t1: '通知权限', t2: esc(permTxt[1]), val: esc(permTxt[0]), chev: false, tag: 'div' }),
           row({ ic: 'refresh', color: st.sync === 'ok' ? 'green' : 'gray', t1: '后台检查', t2: esc(syncTxt[1]), val: esc(syncTxt[0]), chev: false, tag: 'div' }),
@@ -124,11 +125,11 @@ function ReminderPage() {
           row({ ic: 'calendar', color: 'red', t1: '每日学习提醒 → Google 日历', t2: `每天 ${esc(r.time)} · 20 分钟 · 打开日历 App 保存`, act: 'rm-gcal', data: 'data-k="daily"' }),
           row({ ic: 'calendar', color: 'purple', t1: '通勤听力提醒 → Google 日历', t2: `工作日 ${esc(S.settings.commute)} · 20 分钟`, act: 'rm-gcal', data: 'data-k="commute"' }),
           row({ ic: 'down', color: 'gray', t1: '下载 .ics 文件', t2: '小米日历等其他日历 App：打开文件即可导入两个提醒', act: 'rm-ics' }),
-        ]) + `<p class="foot">小技巧：把 Google 日历或小米日历的「日程」小组件放到桌面，每天都能看到学习安排。这是网页 App 能做到的最接近「桌面小组件」的方式。</p>`)}`;
+        ]) + `<p class="foot">小技巧：日历提醒可以和小组件 App 一起用。</p>`)}`;
     },
     mount(el) {
       $('#rm-on', el).addEventListener('change', async e => {
-        if (e.target.checked) {
+        if (e.target.checked && !Widget.linked()) {
           const p = await Reminder.ask();
           if (p !== 'granted') { e.target.checked = false; toast(p === 'denied' ? '通知被拒绝了：在系统设置里允许通知' : '这个浏览器不能发通知'); return; }
         }
@@ -142,6 +143,8 @@ function ReminderPage() {
       if (S.settings.remind.on && st.sync === null) Reminder.periodic(true).then(x => { st.sync = x; if (topPage() === page) rerender(); });
     },
     acts: {
+      'rm-widget': () => push(WidgetPage()),
+      'rm-wsync': () => Widget.sync(false),
       'rm-test': async () => {
         const p = await Reminder.ask();
         if (p !== 'granted') { toast(p === 'denied' ? '通知被拒绝了：在系统设置里允许通知' : '这个浏览器不能发通知'); return; }
@@ -180,14 +183,11 @@ function InstallPage() {
           '在「我的 → 学习提醒」里打开每日提醒，弹窗时点「允许」。',
           '如果之前拒绝了：设置 → 应用设置 → 应用管理 → English Daily → 通知管理 → 打开。',
         ])}</div>`)}
-        ${sec('关于桌面小组件', `<div class="card"><p>Android 不允许网页 App 在桌面放小组件，这是系统限制，不是设置问题。可以用这些替代：</p>${steps([
-          '长按 App 图标弹出的快捷入口。',
-          '「学习提醒」里一键加到 Google 日历 / 小米日历，再把日历的「日程」小组件放到桌面。',
-          '以后如果需要真正的小组件，可以把这个 App 打包成原生 Android App（需要再开发）。',
-        ])}</div>`)}
+        ${sec('4 · 桌面小组件', `<div class="card"><p>网页 App 自己不能放桌面小组件，所以另外做了一个很小的「English Daily 小组件」App（约 ${Widget.APK_KB} KB）：桌面上显示连胜、今天的任务和考试倒计时，没学时准时提醒你。</p><div class="btns"><button class="btn tint" data-act="in-widget">${icon('flame')} 设置桌面小组件</button></div></div>`)}
         ${!S.settings.uiHints.install ? `<div class="btns"><button class="btn gray" data-act="in-hide">首页不再显示安装提示</button></div>` : ''}`;
     },
     acts: {
+      'in-widget': () => push(WidgetPage()),
       'in-install': async () => {
         if (!INSTALL_EVT) { toast('用 Chrome 菜单里的「添加到主屏幕」'); return; }
         INSTALL_EVT.prompt();
@@ -327,13 +327,16 @@ function registerSW() {
   Player.init();
   const used = Engine.processMissedDays();
   hydrateIcons(document);
+  document.addEventListener('error', e => { const im = e.target; if (im && im.tagName === 'IMG' && !im.dataset.fb) { im.dataset.fb = '1'; im.src = 'icons/icon-192.png'; } }, true);
   $('#tabbar').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) { buzz(6); setTab(b.dataset.tab); } });
 
-  const q = new URLSearchParams(location.search), go = q.get('go');
-  if (go || q.has('source')) { q.delete('go'); q.delete('source'); const s = q.toString(); history.replaceState(null, '', location.pathname + (s ? '?' + s : '')); }
+  const q = new URLSearchParams(location.search), go = q.get('go'), missing = q.has('missing');
+  if (go || q.has('source')) { q.delete('go'); q.delete('source'); q.delete('missing'); const s = q.toString(); history.replaceState(null, '', location.pathname + (s ? '?' + s : '')); }
   history.replaceState({ d: 0 }, '');
   render();
   if (go === 'podcasts') push(PodcastsHub());
+  else if (go === 'library') setTab('library');
+  else if (go === 'widget') { if (missing) Widget.unlink(); push(WidgetPage({ missing })); }
   else if (go === 'words' || go === 'listen') {
     const t = Engine.tasks().find(x => x.kind === (go === 'words' ? 'words' : 'listen'));
     if (t && !t.done) openTask(t); else push(go === 'words' ? WordsHub() : PodcastsHub());
