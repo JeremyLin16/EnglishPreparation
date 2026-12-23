@@ -29,7 +29,7 @@ function skip(d) {
 /* the lock screen shows the phrase you are on: Chinese while you think, English when it is said */
 let shown = '';
 function tick(t) {
-  const it = player.item, m = it.marks[player.mark()]; if (!m) return; const r = rec(); if (Math.abs((r.pos || 0) - t) > 5) r.pos = Math.floor(t);
+  const it = player.item, m = it.marks[player.mark()]; if (!m) return; const r = rec(); if (Math.abs((r.pos || 0) - t) > 5) r.pos = Math.floor(t); if (m.kind === 'gap') return;
   const c = m.id ? card(m.id) : null, want = m.kind === 'recall' ? (m.step === 'zh' || m.step === 'think' ? c.zh : c.term) : m.kind === 'phrase' ? c.term : PARTS[m.part] || '今天的耳朵课', sub = m.kind === 'recall' ? (m.step === 'think' ? '用英语说出来' : PARTS[m.part]) : m.kind === 'phrase' ? c.zh : m.kind === 'ask' ? (m.step === 'you' ? '轮到你，说 20 秒' : episode(m.ep).out.zh) : m.kind === 'sent' ? c.term : episode(m.ep || rec().ep || 1).t;
   if (shown !== want + sub) { shown = want + sub; it.title = want; it.sub = sub; player.meta(); }
   it.strand = m.kind === 'recall' || m.kind === 'phrase' ? 'lang' : m.kind === 'ask' ? 'out' : ['shadow', 'sent', 'again', 'review_ep'].includes(m.part) ? 'flu' : 'in';
@@ -51,7 +51,8 @@ export function Ears({ q }) {
   const start = () => { setErr(null); if (player.is(ID())) return; make(q).then(x => { if (nav.path !== '/ears') return; player.load({ ...x }, S.settings.autoplay !== false); f(); }, setErr); };
   useEffect(start, []); const off = q.stop && plan().mode !== 'ears'; useEffect(() => { if (off) { plan().mode = 'ears'; save(); } }, []);
   if (!on) return html`<${Session} tone="field" label="进度"><div class="fill" style="justify-content:center">${err ? html`<h1 style="font-size:1.5rem">耳朵课没有做好</h1><p class="sub" style="margin:6px 0 20px">${navigator.onLine ? '有一段音频没下载下来，再试一次。' : '手机没有网络，而这几段音频还没下载过。连上 Wi-Fi 后，App 会自动存好全部音频。'}</p><${Btn} onClick=${start}>再试一次</${Btn}>` : html`<h1 style="font-size:1.5rem">正在拼接今天的课</h1><p class="sub" style="margin-top:6px">复习、听力、跟读和说一说，合成一段音频。</p>`}</div></${Session}>`;
-  const m = it.marks[Math.max(0, p.mark())], parts = []; it.marks.forEach((x, i) => { if (x.kind === 'cue') { const ep = (x.part === 'review_ep' || x.part === 'ask') && (it.marks.slice(i).find(y => y.ep) || {}).ep; parts.push({ k: x.part, t: x.t, i, name: ep ? (x.part === 'ask' ? `说一说，第 ${ep} 集的问题` : `重听第 ${ep} 集`) : x.part === 'listen' ? `听第 ${rec().ep} 集` : PARTS[x.part] }); } }); parts.forEach((x, i) => { x.end = i + 1 < parts.length ? parts[i + 1].t : it.dur; });
+  let now = Math.max(0, p.mark()); while (now > 0 && it.marks[now].kind === 'gap') now--;      // a short silence keeps what was there
+  const m = it.marks[now], parts = []; it.marks.forEach((x, i) => { if (x.kind === 'cue') { const ep = (x.part === 'review_ep' || x.part === 'ask') && (it.marks.slice(i).find(y => y.ep) || {}).ep; parts.push({ k: x.part, t: x.t, i, name: ep ? (x.part === 'ask' ? `说一说，第 ${ep} 集的问题` : `重听第 ${ep} 集`) : x.part === 'listen' ? `听第 ${rec().ep} 集` : PARTS[x.part] }); } }); parts.forEach((x, i) => { x.end = i + 1 < parts.length ? parts[i + 1].t : it.dur; });
   const at = parts.findIndex(x => p.time < x.end), late = p.time > it.dur * 0.6, miss = m.kind === 'recall' && rec().miss[m.id];
   const stop = () => { player.pause(); if (late) { end(); } else { rec().pos = Math.floor(p.time); save(); back(); toast('停在这里了，下次接着听'); } };
   return html`<${Session} tone="field" at=${p.time / (it.dur || 1)} label="播放进度" right=${html`<${Speed} />`} foot=${html`<${Btn} kind="plain" onClick=${stop}>${late ? '到站了，去确认短语' : '先停在这里'}</${Btn}>`}>

@@ -2,7 +2,7 @@
    1. keeps the app itself for use without a network; an update downloads only the files that changed
    2. sends the daily reminder when Chrome wakes an installed web app (best effort)
    Audio is not handled here: the app keeps it in its own cache, "english-audio-1". */
-const CACHE = 'ed-2.0-ed18c37243';
+const CACHE = 'ed-2.0-1ec5777403';
 const FILES = {
   "app/app.css": "6bbf937720",
   "app/audio.js": "a3e353f2eb",
@@ -19,7 +19,7 @@ const FILES = {
   "app/remind.js": "e7d9df85a9",
   "app/route.js": "43fb419f1f",
   "app/screens/claude.js": "066b26de72",
-  "app/screens/ears.js": "38e3358a87",
+  "app/screens/ears.js": "fe4d969644",
   "app/screens/episode.js": "f34ee72ddd",
   "app/screens/exam.js": "5b8f41c1e0",
   "app/screens/library.js": "4d84ab5d0d",
