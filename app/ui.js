@@ -3,7 +3,7 @@ import { h, html, render, useState, useReducer, useEffect, useLayoutEffect, useR
 import { S, subscribe, track } from './store.js';
 import { clip, play, speak, stopClip, player } from './audio.js';
 import { load, peek } from './content.js';
-import { clamp, clock } from './util.js';
+import { clamp, clock, webUrl } from './util.js';
 export { h, html, render, useState, useReducer, useEffect, useLayoutEffect, useRef, useMemo, useCallback };
 
 /* ---------- hooks ---------- */
@@ -158,7 +158,7 @@ export const I = ({ n, c = '' }) => html`<svg class=${`i ${c}`} viewBox="0 0 24 
 export const Btn = ({ kind = '', icon, children, ...p }) => html`<button class=${`btn ${kind}`} ...${p}>${icon && html`<${I} n=${icon} />`}${children}</button>`;
 export function Row({ a, b, v, icon, en, to, onClick, href, go: arrow = true, dim, right, ...p }) {
   const body = html`${icon && html`<${I} n=${icon} c="lead" />`}<span class="tx"><span class=${`a ${en ? 'en' : ''}`} style="display:block">${a}</span>${b && html`<span class="b" style="display:block">${b}</span>`}</span>${v != null && html`<span class="v">${v}</span>`}${right}`;
-  if (href) return html`<a class=${`row ${dim ? 'dim' : ''}`} href=${href} target="_blank" rel="noopener" ...${p}>${body}<${I} n="ext" c="go" /></a>`;
+  if (href) return html`<a class=${`row ${dim ? 'dim' : ''}`} href=${webUrl(href)} target="_blank" rel="noopener" ...${p}>${body}<${I} n="ext" c="go" /></a>`;
   if (to || onClick) return html`<button class=${`row ${dim ? 'dim' : ''}`} onClick=${onClick || (() => go(to))} ...${p}>${body}${arrow && html`<${I} n="go" c="go" />`}</button>`;
   return html`<div class=${`row ${dim ? 'dim' : ''}`} ...${p}>${body}</div>`;
 }

@@ -2,7 +2,7 @@
    1. keeps the app itself for use without a network; an update downloads only the files that changed
    2. sends the daily reminder when Chrome wakes an installed web app (best effort)
    Audio is not handled here: the app keeps it in its own cache, "english-audio-1". */
-const CACHE = 'ed-2.0-9cb8fba9bd';
+const CACHE = 'ed-2.0-ed18c37243';
 const FILES = {
   "app/app.css": "6bbf937720",
   "app/audio.js": "a3e353f2eb",
@@ -27,15 +27,16 @@ const FILES = {
   "app/screens/pods.js": "4b75dd7f5e",
   "app/screens/practice.js": "b5a90210b1",
   "app/screens/progress.js": "27324e2dba",
-  "app/screens/reading.js": "95bca9889a",
+  "app/screens/reading.js": "439519acb2",
   "app/screens/recall.js": "cb97fe3825",
   "app/screens/settings.js": "48413ac6e6",
   "app/screens/today.js": "8f80ef8a25",
   "app/screens/words.js": "3672f42618",
   "app/speech.js": "88c5155996",
   "app/store.js": "6b68c2527c",
-  "app/ui.js": "c180c5a173",
-  "app/util.js": "260ab2e848",
+  "app/theme.js": "d52320a8f0",
+  "app/ui.js": "90c09938d6",
+  "app/util.js": "cfbae0b0f9",
   "app/version.js": "b7c7f73394",
   "data/cards.json": "17d11e8ffc",
   "data/dict.json": "952491c661",
@@ -56,7 +57,7 @@ const FILES = {
   "icons/icon-96.png": "ce0dfba416",
   "icons/maskable-192.png": "f42c756f34",
   "icons/maskable-512.png": "de3823af2d",
-  "index.html": "5cb631d72c",
+  "index.html": "c399f262cd",
   "manifest.webmanifest": "682385a9b7"
 };
 const LIST = '__files';                                   // which version of each file a cache holds

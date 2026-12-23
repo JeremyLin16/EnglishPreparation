@@ -58,6 +58,12 @@ test('speaking without a microphone falls back to a timer', async open => { cons
 test('podcasts: list, episode, play in the background, mini player, finished', async open => {
   const p = await open({ to: '/pods' }); await p.locator('.rows .row, .shows button, a').first().waitFor(); await p.day('2027-02-05', '/pod/6me'); await p.tap('Episode 2'); await p.waitForFunction(b => import(b + 'app/audio.js').then(m => m.player.playing && m.player.time > .5), BASE, { timeout: 12000 }); await p.goBack(); await p.locator('.mini').waitFor(); assert.match(await p.text('.mini'), /Episode 2/); await p.locator('.mini .open').click(); await p.waitForFunction(() => location.hash.startsWith('#/play')); await p.tap(/标记听完|听完了/); assert.equal(await p.S('S => Object.keys(S.pod.done).length'), 1); clean(p);
 });
+test('text from podcasts and articles stays text: no script runs, no picture loads', async open => {
+  const p = await open({ to: '/pod/leftn' }), out = []; p.on('request', r => { if (/evil\.example/.test(r.url())) out.push(r.url()); });
+  await p.tap('Episode 2'); await p.see('A second paragraph.'); await p.day('2027-02-05', '/news/guardian'); await p.tap('旅行'); await p.tap('Story 1'); await p.see('strangers on a train'); assert.equal(await p.getByText('Photograph: Somebody').count(), 0); assert.equal(await p.locator('a.link').getAttribute('href'), 'https://www.theguardian.com/a1');
+  await p.goBack(); await p.tap('旅行'); await p.tap('Story 3'); await p.see('strangers on a train'); assert.equal(await p.locator('a.link').count(), 0); await p.waitForTimeout(300); assert.equal(await p.evaluate(() => window.pwned), undefined); assert.deepEqual(out, []);
+  const bad = await p.evaluate(() => new Promise(done => { document.addEventListener('securitypolicyviolation', e => done(e.violatedDirective), { once: true }); const s = document.createElement('script'); s.textContent = 'window.pwned = 5'; document.head.append(s); setTimeout(() => done('ran'), 500); })); assert.match(bad, /script-src/); assert.equal(await p.evaluate(() => window.pwned), undefined);
+});
 test('podcast directory unreachable: says so and offers a retry', async open => { const p = await open({ to: '/' }); await p.context().route(/itunes|corsproxy|allorigins|feeds|podcasts\.files/, r => r.abort()); await p.day('2027-02-05', '/pod/6me'); await p.getByText(/重新加载|再试|没有加载/).first().waitFor({ timeout: 15000 }); clean(p); });
 
 test('word look-up: tap in an article, keep it, review it', async open => {

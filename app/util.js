@@ -44,4 +44,10 @@ export function align(target, said) {
   }
   return { words: src.map((w, k) => ({ w, ok: !miss[k] })), score: src.length ? miss.filter(x => !x).length / src.length : 0 };
 }
-export const stripHtml = h => { const d = document.createElement('div'); d.innerHTML = String(h || '').replace(/<(br|\/p|\/li)\s*\/?>/gi, '\n'); return (d.textContent || '').replace(/\n{3,}/g, '\n\n').trim(); };
+/* plain text out of someone else's HTML. DOMParser builds an inert page: no script runs, no picture loads. Captions and
+   "related" boxes go, so an article reads as one text */
+export function stripHtml(h) {
+  const b = new DOMParser().parseFromString(String(h || '').replace(/<(br|\/p|\/li|\/h\d)\s*\/?>/gi, '\n'), 'text/html').body;
+  for (const e of b.querySelectorAll('script, style, figure, aside')) e.remove(); return b.textContent.replace(/\n{3,}/g, '\n\n').trim();
+}
+export const webUrl = u => /^https?:\/\//i.test(u || '') ? u : null;

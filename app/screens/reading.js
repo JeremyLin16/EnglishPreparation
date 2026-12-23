@@ -3,7 +3,7 @@ import { html, useState, useEffect, useRef, useRedraw, useStore, useData, useStr
 import { S, set, answered } from '../store.js';
 import { today, addDays } from '../dates.js';
 import { level, week } from '../route.js';
-import { shuffle, rng, wordCount, stripHtml } from '../util.js';
+import { shuffle, rng, wordCount, stripHtml, webUrl } from '../util.js';
 import { load } from '../content.js';
 import { finish } from './today.js';
 import { onWord } from './words.js';
@@ -77,6 +77,6 @@ export function Article({ src, q }) {
   const s = SRC[src], a = (cache[src + (q.s || '')] || [])[+q.i], [t, setT] = useState(null), [err, setErr] = useState(null), box = useRef(), [at, setAt] = useState(0); useStrand('in');
   const open = () => { setErr(null); if (a) s.open(a).then(setT, setErr); }; useEffect(() => { if (!a) { back(); return; } open(); load('dict').catch(() => {}); }, []); useEffect(() => { const b = box.current; if (!b) return; const f = () => setAt(b.scrollTop / Math.max(1, b.scrollHeight - b.clientHeight)); b.addEventListener('scroll', f, { passive: true }); return () => b.removeEventListener('scroll', f); }, [t]);
   if (!a) return null; const heads = x => wordCount(x) < 9 && !/[.!?”"]$/.test(x);
-  return html`<${Session} at=${at} label="阅读进度" scroller=${box} foot=${t && html`<${Btn} onClick=${() => finish(q.stop, { txt: `读了 ${a.t}` })}>读完了</${Btn}>`}><div style="padding:12px 0 20px"><h1 class="en" style="font-size:1.75rem;font-weight:600;line-height:1.25">${a.t}</h1><p class="quiet small" style="margin:8px 0 18px">${s.lic}。点一个词看意思。</p>${!t ? html`<${Loading} err=${err} retry=${open} what="文章" />` : html`<div class="prose en" onClick=${onWord()}>${t.split(/\n+/).map(x => heads(x) ? html`<h2 class="en" style="font-size:1.25rem;margin:1.3em 0 .4em">${x}</h2>` : html`<p>${x}</p>`)}</div><a class="link" href=${a.url} target="_blank" rel="noopener">在网页上看原文</a>`}</div></${Session}>`;
+  return html`<${Session} at=${at} label="阅读进度" scroller=${box} foot=${t && html`<${Btn} onClick=${() => finish(q.stop, { txt: `读了 ${a.t}` })}>读完了</${Btn}>`}><div style="padding:12px 0 20px"><h1 class="en" style="font-size:1.75rem;font-weight:600;line-height:1.25">${a.t}</h1><p class="quiet small" style="margin:8px 0 18px">${s.lic}。点一个词看意思。</p>${!t ? html`<${Loading} err=${err} retry=${open} what="文章" />` : html`<div class="prose en" onClick=${onWord()}>${t.split(/\n+/).map(x => heads(x) ? html`<h2 class="en" style="font-size:1.25rem;margin:1.3em 0 .4em">${x}</h2>` : html`<p>${x}</p>`)}</div>${webUrl(a.url) && html`<a class="link" href=${a.url} target="_blank" rel="noopener">在网页上看原文</a>`}`}</div></${Session}>`;
 }
 
