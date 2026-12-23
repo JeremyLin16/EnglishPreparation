@@ -3,11 +3,12 @@
      Mon Thu  new episode      listen for the gist → study the script → mixed practice
      Tue Fri  same episode     shadow it → say something with its phrases → mixed practice
      Wed      grammar          one topic, then old and new topics mixed
+     Fri      from week 6, a whole exam text takes the place of the mixed questions
      Sat      exam task        writing, reading, speaking, listening in turn
      Sun      real English     a podcast or an article of your choice */
 import { S, save, set, day, streak, dayOk } from './store.js';
 import { today, addDays, diffDays, weekday, monday, md } from './dates.js';
-import { PLAN_START, PHASES, WEEK_GRAMMAR, WRITING_ROTATION, TASK_ROTATION } from './plan.js';
+import { PLAN_START, PHASES, WEEK_GRAMMAR, WRITING_ROTATION, TASK_ROTATION, CLOZE } from './plan.js';
 import { C, episode, episodeCards } from './content.js';
 import { due, freshCount, load } from './cards.js';
 import { clamp } from './util.js';
@@ -30,6 +31,8 @@ export const genre = (d = today()) => turn(WRITING_ROTATION[level(d)], d);
 export const task = (d = today()) => turn(TASK_ROTATION, d);
 export const speakingPart = (d = today()) => ((Math.max(1, week(d)) - 1) >> 2) % 4 + 1;
 
+export const nextCloze = (lv = level()) => CLOZE[lv].find(id => !S.readDone[id]) || null;
+
 /* what kind of day it is; `at` = where you are in the drama (so future days can be simulated for the widget) */
 export function dayType(d = today(), at = S.story) {
   if (exams().some(e => e.date === d)) return 'exam';
@@ -48,10 +51,10 @@ const LINES = {
 /* where each stop leads */
 export function link(s, p) {
   const q = `?stop=${s.id}`;
-  return { recall: '/recall', listen: `/listen/${p.ep}`, study: `/study/${p.ep}`, shadow: `/shadow/${p.ep}`, again: `/again/${p.ep}`, say: `/say/${p.ep}`, mix: '/mix', grammar: p.gid ? `/grammar/${p.gid}` : '/mix', real: '/real', placement: '/placement', mock: `/mock/${p.lv === 'C1' ? 'mc1a' : 'mb2a'}`, timed: '/write/timed', oral: '/oral', choose: '/choose', exam: '/examday', ears: '/ears', arrive: '/arrive',
+  return { recall: '/recall', listen: `/listen/${p.ep}`, study: `/study/${p.ep}`, shadow: `/shadow/${p.ep}`, again: `/again/${p.ep}`, say: `/say/${p.ep}`, mix: '/mix', cloze: `/cloze/${p.cloze}`, grammar: p.gid ? `/grammar/${p.gid}` : '/mix', real: '/real', placement: '/placement', mock: `/mock/${p.lv === 'C1' ? 'mc1a' : 'mb2a'}`, timed: '/write/timed', oral: '/oral', choose: '/choose', exam: '/examday', ears: '/ears', arrive: '/arrive',
     task: { writing: '/write/week', reading: '/read/week', speaking: `/speak/${p.part}`, listening: '/dictation' }[p.task] }[s.kind] + q;
 }
-export const NAMES = { recall: '复习', listen: '听', study: '精听', shadow: '跟读', say: '说一句', mix: '练习', grammar: '语法', task: '考试任务', real: '真实材料', again: '重听', placement: '水平测试', mock: '模考', timed: '限时写作', oral: '口语模拟', choose: '选路线', exam: '考试日', ears: '只用耳朵听', arrive: '到站确认' };
+export const NAMES = { recall: '复习', listen: '听', study: '精听', shadow: '跟读', say: '说一句', mix: '练习', cloze: '完形', grammar: '语法', task: '考试任务', real: '真实材料', again: '重听', placement: '水平测试', mock: '模考', timed: '限时写作', oral: '口语模拟', choose: '选路线', exam: '考试日', ears: '只用耳朵听', arrive: '到站确认' };
 const TASKS = { writing: '写作', reading: '阅读', speaking: '口语', listening: '听力' };
 
 function makePlan(d) {
@@ -59,7 +62,7 @@ function makePlan(d) {
   const ep = type === 'light' ? Math.max(1, S.story.stage ? S.story.ep : S.story.ep - 1) : S.story.ep;
   /* episode days bring 8 new phrases of their own, so only a few more are added, and only when little is waiting */
   const fresh = type === 'exam' || type === 'light' ? 0 : type === 'new' ? (waiting < 8 ? Math.min(5, load().fresh) : 0) : freshCount(waiting);
-  return { type, ep, gid: grammarId(d), task: task(d), genre: genre(d), part: speakingPart(d), lv: level(d), waiting: Math.min(waiting, load().cap), fresh, mode: 'full' };
+  return { type, ep, gid: grammarId(d), task: task(d), genre: genre(d), part: speakingPart(d), lv: level(d), cloze: weekday(d) === 5 && week(d) >= 6 ? nextCloze(level(d)) : null, waiting: Math.min(waiting, load().cap), fresh, mode: 'full' };
 }
 /* today's plan is fixed the first time it is needed, so finishing a stop does not reshuffle the rest */
 export function plan(d = today()) {
@@ -71,7 +74,7 @@ export function kinds(p, d) {
   if (p.mode === 'ears') return ['ears', 'arrive'];
   if (p.mode === 'five') return ['recall'];
   if (p.mode === 'ten') return p.type === 'new' ? ['recall', 'listen'] : p.type === 'second' ? ['recall', 'shadow'] : ['recall', 'again'];
-  const k = p.type === 'check' ? CHECK[weekday(d)] : LINES[p.type];
+  let k = p.type === 'check' ? CHECK[weekday(d)] : LINES[p.type]; if (p.cloze && p.type !== 'check') k = k.map(x => x === 'mix' ? 'cloze' : x);
   return p.waiting || p.fresh ? k : k.filter(x => x !== 'recall');
 }
 function stop(kind, p, d) {
@@ -87,6 +90,7 @@ function stop(kind, p, d) {
     case 'again': s.name = `重听第 ${p.ep} 集`; s.en = e.t; s.mins = Math.round(e.dur / 60) + 1; break;
     case 'say': s.desc = '用昨天的短语回答一个问题'; s.mins = 3; break;
     case 'mix': s.desc = '语法和 Use of English 混合 6 题'; s.mins = 4; break;
+    case 'cloze': s.desc = '一篇文章，8 个空，和考试一样'; s.mins = 6; break;
     case 'grammar': s.desc = p.gid ? '' : '学过的语法点，混在一起练'; s.gid = p.gid; s.mins = 7; break;
     case 'task': s.name = TASKS[p.task] + '任务'; s.task = p.task; s.mins = { writing: 15, reading: 12, speaking: 10, listening: 8 }[p.task]; s.desc = { writing: '按考试要求写一篇', reading: '一篇考试风格的阅读', speaking: `口语 Part ${p.part}，录音练习`, listening: '考试风格的听力题' }[p.task]; break;
     case 'real': s.desc = '选一集播客，或者读一篇文章'; s.mins = 10; break;

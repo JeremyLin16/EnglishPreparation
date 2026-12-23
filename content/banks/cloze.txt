@@ -1,0 +1,278 @@
+# Whole texts in the format of Reading and Use of English, Parts 1 to 3. tools/build_banks.mjs reads this file.
+# "== id | level | kind | title | Chinese title", then the text, then one line per gap:
+#   mcc  n: right, wrong, wrong, wrong | why
+#   oc   n: answer/other answer | why
+#   wf   n: ROOT = answer/other answer | why
+
+== t01 | B2 | mcc | Why names slip away | 为什么总记不住名字
+You are at a party and somebody introduces herself. Ten seconds later, her name has completely [1] your mind. If this sounds familiar, do not worry: it has little to do with having a bad memory. Names are simply harder to [2] than other facts.
+The main [3] is that a name tells us nothing about the person. If we learn that someone is a baker, we immediately [4] of bread, early mornings and warm kitchens. The name Baker, on the other hand, brings nothing to mind. In one well-known experiment, people who were shown a photograph were far more [5] to remember that the man was a baker than that he was called Mr Baker.
+So what can we do? Experts recommend repeating the name out loud and [6] a connection with something you already know. It also helps to pay [7] attention in the first place, because we are often so busy planning what to say next that we do not really listen. And if all else [8], there is nothing wrong with asking again.
+1: slipped, dropped, missed, fallen | slip somebody’s mind：一时想不起来。
+2: recall, remind, restore, return | recall 自己想起来；remind 是提醒别人，后面要接人。
+3: reason, purpose, aim, excuse | the reason is that...：原因是。purpose 和 aim 是目的。
+4: think, imagine, consider, picture | 只有 think 后面接 of。
+5: likely, probable, possible, capable | be likely to do：人可以作主语。capable 要接 of doing。
+6: making, doing, putting, taking | make a connection：建立联系。
+7: close, near, deep, wide | pay close attention：仔细注意。
+8: fails, loses, misses, drops | if all else fails：实在不行的话。
+
+== t02 | B2 | mcc | The repair café | 修理咖啡馆
+When her toaster stopped working, Marta did what most of us would do: she [1] up her mind to buy a new one. Then a neighbour told her about the local repair café, where volunteers fix broken objects free of [2].
+The idea was first tried in Amsterdam in 2009, and it has since [3] to dozens of countries. People bring along lamps, bicycles, clothes or computers, and sit next to an expert who shows them how to [4] the problem. Nobody promises that everything can be saved, but more than half of the objects go home in working [5].
+The organisers say that the café is not just [6] saving money. It also reduces waste and gives older people a chance to [7] on skills that might otherwise disappear. Marta’s toaster only needed a new wire. She was so [8] with the result that she now helps out there herself once a month.
+1: made, set, took, gave | make up one’s mind：下定决心。
+2: charge, cost, payment, price | free of charge：免费。
+3: spread, opened, risen, pulled | spread to：扩展到。
+4: solve, answer, finish, close | solve a problem；answer 配 question。
+5: order, state, form, shape | in working order：能正常使用。
+6: about, with, at, by | be about doing：重点在于做某事。
+7: pass, go, move, keep | pass on：传授，传下去。
+8: pleased, proud, glad, keen | pleased with；proud 接 of，glad 接 about，keen 接 on。
+
+== t03 | B2 | mcc | Night trains are back | 夜班火车回来了
+Not so long ago, sleeping on a train seemed to be a thing of the [1]. Low-cost airlines were faster and often cheaper, so one railway company after another [2] its night services. Now, however, passengers are returning in large [3].
+One reason is the environment. A journey by rail produces only a small [4] of the pollution caused by the same trip by plane. But many travellers also [5] out that it makes practical sense. You get on after dinner, fall asleep somewhere in the countryside and wake up in the centre of another city, having [6] yourself the price of a hotel room.
+Of course, not everyone sleeps well with strangers snoring in the bed above. Tickets for the best cabins sell out months in [7], and delays are far from unknown. Even so, for those who are not in a [8], there are few better ways to arrive.
+1: past, history, yesterday, time | a thing of the past：过去的事。
+2: cut, broke, left, missed | cut services：削减班次。
+3: numbers, amounts, sums, totals | in large numbers：大批地，用于可数的人和物。
+4: fraction, division, piece, section | a small fraction of：一小部分。
+5: point, show, speak, say | point out that：指出。
+6: saved, kept, won, reduced | save yourself money：给自己省下。
+7: advance, front, early, forward | in advance：提前。
+8: hurry, speed, haste, pace | in a hurry：赶时间。in haste 不加 a。
+
+== t04 | B2 | mcc | Ten thousand steps | 一天一万步
+If you own a smartwatch, it probably [1] you to walk ten thousand steps a day. The number has become so familiar that most people [2] it for granted, but it did not come from a scientist. It was invented in Japan in the 1960s as part of an advertising [3] for a new device that counted steps.
+So how much walking do we really need? Recent research [4] that the greatest benefit comes from moving a little more than you do now. For someone who hardly walks at all, even four thousand steps can [5] a difference. After about eight thousand, the extra benefit becomes much [6].
+That does not mean the target is useless. A round number is easy to remember, and many people enjoy trying to [7] it. The danger is that those who fail may simply [8] up. Experts therefore suggest choosing a goal that suits your own life.
+1: encourages, suggests, insists, demands | encourage somebody to do；另外三个不能接“人 + to do”。
+2: take, have, make, hold | take something for granted：想当然。
+3: campaign, fight, battle, race | an advertising campaign：广告宣传活动。
+4: suggests, tells, speaks, informs | research suggests that；tell 和 inform 后面要接人。
+5: make, do, give, bring | make a difference：有作用。
+6: smaller, fewer, shorter, thinner | benefit 在这里不可数，不能用 fewer。
+7: reach, arrive, win, put | reach a target：达到目标。
+8: give, stop, leave, put | give up：放弃。
+
+== t05 | B2 | oc | A swim before breakfast | 早饭前游个泳
+Every morning at seven, [1] matter how cold it is, a group of friends meets on the beach near my house and walks straight into the sea. Most of them are over sixty. None of them wears anything warmer [2] a swimming costume.
+My neighbour Rosa, [3] has been going for eleven years, says that the first minute is always terrible. “You ask yourself [4] on earth you are doing it,” she laughs. “Then your whole body wakes up, and you feel as [5] you could do anything.”
+I had always found excuses, but last winter I ran [6] of them. I borrowed a hat, followed Rosa into the waves and screamed. Three minutes later I [7] standing on the sand with a cup of hot tea, unable to stop smiling. I have been back every week [8] then.
+1: no | no matter how + 形容词：不管多。
+2: than | 比较级 warmer 后面接 than。
+3: who | 两个逗号之间补充说明 Rosa，用 who，不能用 that。
+4: why | why on earth：到底为什么。
+5: if/though | as if：好像。
+6: out | run out of：用完。
+7: was | 过去进行时：was standing。
+8: since | since then 配现在完成时。
+
+== t06 | B2 | oc | The boy who drew maps | 画地图的男孩
+When I was nine, I drew maps of places that did not exist. I gave every island a name, every town a railway and every forest [1] least one monster. My parents thought I would grow [2] of it. I never did.
+Today I design maps for computer games, and people often ask me how I got [3] a job. The honest answer is that I kept going. In [4] of failing geography twice, I took a course in graphic design, and there I met a teacher [5] advice changed everything. “Stop copying the real world,” she said. “[6] you draw what you see in your head, nobody else will be able to do it.”
+A good map should not [7] be beautiful but also tell a story. Before I draw a single line, I ask myself who lives there, what they are afraid [8] and where they go on Sunday afternoons.
+1: at | at least：至少。
+2: out | grow out of：长大后不再做某事。
+3: such | such a + 名词：这样的。
+4: spite | in spite of + doing：尽管。
+5: whose | 表示“这位老师的”建议。
+6: if/when/once | 条件句，主句用 will。
+7: only/just | not only... but also：不仅，而且。
+8: of | be afraid of：介词留在句尾。
+
+== t07 | B2 | oc | Slow news | 慢一点看新闻
+A few years ago I noticed that I was checking the news forty times a day. The more I read, the [1] I understood. So I decided to try something different: one newspaper, on paper, [2] a week.
+At first it felt strange. My friends talked about stories I had never heard [3], and I was worried that I might be missing something important. But by the time my paper arrived on Saturday, half of those stories had already [4] forgotten, while the others were explained properly by people who had [5] the time to check the facts.
+I do not think everybody should follow my example. If you work in politics, you need to know [6] is happening straight away. For the rest of us, [7], a little distance can be healthy. I sleep better, I argue less, and I have got [8] to drinking my coffee without looking at a screen.
+1: less | the more... the less：越多，越少。
+2: once | once a week：一周一次。
+3: of/about | hear of：听说过。
+4: been | 过去完成时的被动：had been forgotten。
+5: taken/had | take the time to do：花时间认真做。
+6: what | what is happening 作 know 的宾语。
+7: though/however | 放在逗号之间表示转折。
+8: used/accustomed | get used to doing：习惯做某事。
+
+== t08 | B2 | oc | My first year in Lisbon | 在里斯本的第一年
+When I moved to Lisbon, I could order a coffee and say thank you, and that was about [1]. I knew that the only way to improve was to speak to people, but I was afraid [2] making a fool of myself.
+Then the washing machine broke down. My landlord did not speak a word of English, so I had [3] choice but to call him. I wrote down everything I wanted to say, took a deep breath and began. I must [4] made at least ten mistakes in the first sentence. He listened, paused and said slowly, “Do you mean the kitchen [5] on fire?”
+We both burst out laughing. Since that day I have stopped worrying about [6] or not my grammar is perfect. People hardly [7] notice, and when they do, they are usually kind. If you are waiting until you are ready [8] you open your mouth, you will be waiting for a very long time.
+1: it/all | that was about it：差不多就这些了。
+2: of | be afraid of doing：害怕做某事。
+3: no/little | have no choice but to do：别无选择。
+4: have | must have done：对过去的肯定推测。
+5: is | be on fire：着火。
+6: whether | whether or not：是否。介词后面不能用 if。
+7: ever | hardly ever：几乎从不。
+8: before | 在开口之前。
+
+== t09 | B2 | wf | Finding friends as an adult | 长大以后交朋友
+Making new friends as an adult can be [1] hard. At school, [2] grow almost by accident, because we see the same people every day. Later, work and family leave us with little time, and many of us become [3] to make the first move.
+According to researchers, the secret is [4]. We tend to like people more simply because we see them [5]. That is why joining a weekly class is usually more [6] than going to a single party.
+It also takes a certain amount of [7]. Inviting a colleague for coffee may feel [8], but in most cases the other person has been hoping that somebody would ask.
+1: SURPRISE = surprisingly | 修饰形容词 hard，用副词。
+2: FRIEND = friendships | 动词是 grow，名词要用复数。
+3: WILLING = unwilling | 意思是不愿意，加否定前缀。
+4: REPEAT = repetition | 动词变名词，注意拼写变化。
+5: REGULAR = regularly | 修饰动词 see，用副词。
+6: EFFECT = effective | more 后面用形容词。
+7: BRAVE = bravery | of 后面用名词。
+8: COMFORT = uncomfortable | but 说明前后相反，所以是不自在。
+
+== t10 | B2 | wf | The night market | 夜市
+When the town council announced that the old car park would become a night market, the [1] was far from positive. Shop owners feared more [2], and people living nearby complained about noise. Two years later it is hard to find anyone who [3] with the idea.
+Every Friday about sixty stalls offer food from all over the world. The prices are [4], the atmosphere is friendly, and there is usually live [5]. Many of the cooks had only recently arrived in the town and were [6]. For them, a stall was a chance to start a small business without making a huge [7].
+The market has also changed the way people see the area. Streets that used to feel [8] after dark are now full of families.
+1: REACT = reaction | the 后面用名词。
+2: COMPETE = competition | 更多的竞争，不可数。
+3: AGREE = disagrees | 很难找到反对的人；主语 who 指单数 anyone，加 s。
+4: REASON = reasonable | 价格合理。
+5: ENTERTAIN = entertainment | live entertainment：现场表演。
+6: EMPLOY = unemployed | 没有工作的。
+7: INVEST = investment | make an investment：投资。
+8: THREAT = threatening | 让人觉得有威胁的，用 -ing。
+
+== t11 | B2 | wf | The science of laughter | 笑的科学
+Laughter is one of the few things that all human beings share. Long before babies can speak, they laugh, and they do so without any [1]. Yet for a long time the subject received very little [2] attention.
+That has changed. Studies suggest that we laugh far more often in company than on our own, and that most laughter has nothing to do with jokes. Instead, it follows perfectly ordinary remarks and seems to be a sign of [3].
+There are practical benefits too. A good laugh brings a feeling of [4] and makes pain more [5]. Some hospitals even employ clowns, whose visits can be [6] helpful for children who are nervous before an [7].
+So the next time somebody tells you to be serious, you have the perfect [8].
+1: INSTRUCT = instruction/instructions | any 后面用名词。
+2: SCIENCE = scientific | 修饰 attention，用形容词。
+3: FRIENDLY = friendliness | of 后面用名词，y 变 i。
+4: RELAX = relaxation | a feeling of + 名词。
+5: BEAR = bearable | make something bearable：让人受得了。
+6: REMARK = remarkably | 修饰形容词 helpful，用副词。
+7: OPERATE = operation | 手术。
+8: EXPLAIN = explanation | 注意拼写：explain 的 i 去掉。
+
+== t12 | B2 | wf | A library of things | 什么都能借的图书馆
+How often do you use a drill? For most households the answer is about ten minutes a year, which makes buying one seem [1]. That is the thinking behind “libraries of things”, where members can borrow tools, tents or even a popcorn machine for a small [2].
+The idea is gaining [3] in many cities. Apart from saving money, it helps people with limited [4] space, and it is clearly better for the environment. “Everything we own is checked [5] before it goes out,” says one manager. “People are more [6] with borrowed things than you might expect.”
+There have been a few problems. Some items come back late, and the [7] of large ones can be a headache. Still, it is an [8] example of what neighbours can do when they share.
+1: NECESSARY = unnecessary | 一年只用十分钟，所以没必要买。
+2: PAY = payment | 一小笔费用。
+3: POPULAR = popularity | gain popularity：越来越受欢迎。
+4: STORE = storage | storage space：存放的地方。
+5: CAREFUL = carefully | 修饰动词 checked，用副词。
+6: RESPONSE = responsible | 有责任心的。
+7: DELIVER = delivery | the 后面用名词。
+8: IMPRESS = impressive | 修饰 example，用形容词。
+
+== t13 | C1 | mcc | The art of the apology | 道歉的艺术
+A sincere apology is harder to [1] than it looks. Public figures who have been caught out frequently [2] to phrases such as “mistakes were made”, which manage to sound regretful while [3] no responsibility whatsoever. Unsurprisingly, this sort of statement tends to [4] matters worse rather than better.
+Researchers who have studied the subject have found that the most effective apologies [5] several elements, of which the most important is an acknowledgement of fault. An offer to put things right comes a close [6]. Asking for forgiveness, by [7], matters least of all, perhaps because it places a burden on the person who was hurt.
+Timing is also crucial. An apology that comes too soon may be [8] as an attempt to end an awkward conversation, whereas one that comes too late can look like an afterthought.
+1: deliver, commit, conduct, carry | deliver an apology：当面说出道歉。
+2: resort, relate, respond, restrict | resort to：没有更好的办法时求助于。
+3: accepting, agreeing, approving, permitting | accept responsibility：承担责任。
+4: make, turn, put, bring | make matters worse：让事情更糟。
+5: combine, compose, consist, attach | combine 及物；consist 要接 of。
+6: second, next, runner, follower | come a close second：紧随其后。
+7: contrast, difference, opposite, distinction | by contrast：相比之下。
+8: dismissed, refused, denied, resigned | be dismissed as：被当作……不予理会。
+
+== t14 | C1 | mcc | What maps leave out | 地图上没画的
+We tend to take maps at face [1], as if they were neutral. In fact, somebody has always decided what deserves to be shown and what can safely be [2] out. A map that included everything would be as large as the territory it described, and of no practical [3] to anyone.
+These decisions can have far-reaching [4]. For centuries European mapmakers filled the gaps in their knowledge with sea monsters or, worse, with the word “empty”, [5] the impression that nobody lived there. Even today, a village that does not [6] on a digital map may struggle to attract visitors, deliveries or ambulances.
+Recently, groups of volunteers have set about [7] the balance. Working from satellite images, they add roads, wells and schools in regions that commercial companies have [8] little interest in. It is slow work, but, as one of them puts it, being on the map is the first step towards being taken into account.
+1: value, worth, price, cost | take something at face value：信以为真，不加质疑。
+2: left, held, set, put | leave out：省略。
+3: use, sense, point, profit | of no practical use：没有实际用处。
+4: consequences, conclusions, products, outputs | far-reaching consequences：深远的后果。
+5: giving, making, doing, having | give the impression that：给人……的印象。
+6: appear, emerge, arise, occur | appear on a map：出现在地图上。
+7: redressing, repairing, remaking, reforming | redress the balance：恢复平衡，补上差距。
+8: shown, held, put, paid | show interest in：表现出兴趣。
+
+== t15 | C1 | mcc | In praise of boredom | 无聊的好处
+Few of us would admit to being bored, as though boredom were a [1] of character. We carry in our pockets a device that can [2] every idle moment, and most of us reach for it without a second [3].
+Yet a growing [4] of evidence suggests that we may be missing out. In several studies, volunteers who had been given a mind-numbing task, such as copying numbers out of a phone book, subsequently [5] up with more original ideas than those who had not. Left to its own [6], the mind starts to wander, and it is while wandering that it makes unexpected connections.
+None of this means that boredom is pleasant, or that every dull meeting is a blessing in [7]. But the next time you find yourself waiting for a bus with nothing to do, it might be worth [8] the temptation to look at a screen.
+1: weakness, error, mistake, damage | a weakness of character：性格上的弱点。
+2: fill, load, pack, stock | fill a moment：填满空闲。
+3: thought, mind, idea, opinion | without a second thought：想都不想。
+4: body, heap, group, crowd | a body of evidence：大量证据。
+5: came, thought, made, got | come up with：想出。
+6: devices, means, ways, tools | leave somebody to their own devices：任其自然。
+7: disguise, hiding, secret, shadow | a blessing in disguise：塞翁失马。
+8: resisting, refusing, opposing, rejecting | resist the temptation：忍住诱惑。
+
+== t16 | C1 | oc | The last handwritten letters | 最后的手写信
+It is easy to be sentimental about letters. [1] it not been for my grandmother, I would probably never have written one at all. She had no telephone until she was seventy, and even then she regarded it [2] a machine for emergencies.
+Every Sunday she wrote to each of her five children, and what strikes me now is [3] little she had to report. The cat had been ill; the neighbours had painted their door. Nothing happened, and yet not [4] did those letters bore us. Reading them was [5] being in the room with her.
+When she died, we found a box containing every reply she had ever received, tied [6] with kitchen string. My own were in there, spelling mistakes and [7]. I doubt that anyone will ever keep my text messages, and, to be honest, I would rather they [8] not.
+1: had | Had it not been for...：要不是因为，省略 if 的倒装。
+2: as | regard something as：把……看作。
+3: how | how little：多么少。
+4: once | not once 放在句首，后面倒装。
+5: like | 读信就像和她在同一个房间。
+6: up/together | tie up：捆好。
+7: all | ... and all：连……也在内。
+8: did | would rather somebody did not：希望别人不要，用过去式。
+
+== t17 | C1 | oc | Cities are too loud | 城市太吵了
+Ask people what bothers them most about living in a city, and noise is bound [1] come up sooner or later. [2] few of them realise is the extent to [3] it affects their health. Even those who insist they no longer notice the traffic sleep less deeply than people in quiet streets, and over time this can take [4] toll on the heart.
+Some cities have begun to act. Speed limits have been lowered, and electric buses are taking the place [5] diesel ones. [6] the changes are modest, residents report sleeping better within weeks.
+There is, however, little point [7] making streets quieter if drivers simply move elsewhere. For this reason, planners argue that nothing [8] than a complete rethink of how we travel will solve the problem for good.
+1: to | be bound to：一定会。
+2: what | what few of them realise is...：很少有人意识到的是。
+3: which | the extent to which：……的程度。
+4: its/a | take its toll on：对……造成损害。
+5: of | take the place of：取代。
+6: although/though/while/whilst | 引导让步从句。
+7: in | there is little point in doing：做……没什么意义。
+8: less | nothing less than：至少得是。
+
+== t18 | C1 | oc | A beginner at fifty-two | 五十二岁的初学者
+At the age of fifty-two, having never [1] much as held a violin, I signed up for lessons. My teacher was twenty-three and endlessly patient. I was neither. The sounds I produced were such [2] my neighbours asked, very politely, whether I might consider practising somewhere else.
+[3] I had underestimated was how humiliating it is to be bad at something. As adults we arrange our lives so [4] to avoid it. We do what we are good at, and we are good at it because we do it. It came [5] a shock to discover that I could not make my fingers obey me.
+And yet, little [6] little, something changed. Not [7] did I stop minding the mistakes, but I also became kinder to other beginners. I will never play in public. That, I now see, was never the point. [8] it took me a year to understand is embarrassing, but I got there in the end.
+1: so | never so much as：甚至从没。
+2: that | be such that：到了……的程度。
+3: what | What I had underestimated was...：我低估了的是。
+4: as | so as to do：为了。
+5: as | come as a shock：令人震惊。
+6: by | little by little：一点一点地。
+7: only | Not only 放在句首，后面倒装。
+8: that | That it took me a year 是主语从句。
+
+== t19 | C1 | wf | The value of doubt | 怀疑的价值
+We admire people who are certain. In interviews, in politics and at work, [1] is often mistaken for [2]. The result is that we promote those who speak first and loudest, however [3] their judgement may be.
+Psychologists who study forecasting have come to a rather different [4]. The people whose predictions turn out to be most accurate are those who express themselves in terms of [5] and who are [6] willing to change their minds. They treat their own opinions as [7], to be revised as soon as better evidence comes along.
+Doubt, in other words, is not a [8] to be hidden but a tool to be used.
+1: CONFIDE = confidence | 自信。confide 是吐露秘密。
+2: COMPETE = competence | 能力。competition 是竞争，意思不对。
+3: RELY = unreliable | however 后面用形容词；从上下文看是不可靠。
+4: CONCLUDE = conclusion | come to a conclusion：得出结论。
+5: PROBABLE = probability/probabilities | in terms of + 名词：从概率的角度。
+6: REMARK = remarkably | 修饰 willing，用副词。
+7: PROVISION = provisional | 暂时的，随时可以修改。
+8: WEAK = weakness | a 后面用名词。
+
+== t20 | C1 | wf | Letting the garden go | 让花园自己长
+For generations the perfect English garden was a short, green and entirely [1] lawn. Keeping it that way required [2] effort, not to mention chemicals that were [3] to insects. Recently, however, gardeners have begun to show a [4] to let things go.
+The [5] of a wild garden is not to everyone’s taste. Neighbours may see it as pure [6], and some councils have received letters of complaint. Supporters reply that the results are [7]: within two or three summers, butterflies and birds that had not been seen for years begin to return. What is more, a garden that looks after itself gives its owner something truly [8]: time.
+1: NATURE = unnatural | 靠人工维持的草坪，不自然。
+2: CONSIDER = considerable | 相当大的。considerate 是体贴的。
+3: HARM = harmful | be harmful to：对……有害。
+4: WILLING = willingness | show a willingness to do：表现出愿意。
+5: APPEAR = appearance | the 后面用名词。
+6: LAZY = laziness | pure laziness：纯粹是懒。
+7: DENY = undeniable | 无可否认的，注意 y 变 i。
+8: VALUE = valuable/invaluable | invaluable 是极其宝贵的，不是没有价值。
+
+== t21 | C1 | wf | Inside the interpreter’s booth | 同声传译员的小房间
+Simultaneous interpreting has been described as one of the most [1] jobs in the world. The interpreter listens to one sentence while finishing the translation of another, and a moment’s [2] can be costly. For this reason, interpreters work in pairs and swap every twenty or thirty minutes, since [3] sets in quickly.
+What surprises outsiders is how [4] the work is. Interpreters do not translate words but meanings, and they learn to ignore whatever is [5]. Jokes are notoriously difficult. One interpreter, faced with an [6] pun, simply told the audience that the speaker had made a joke and that it would be polite to laugh. They did, and the speaker was [7].
+Machines are improving fast, but they have yet to show that kind of [8].
+1: DEMAND = demanding | 要求很高的。
+2: ATTEND = inattention | 片刻的走神，要加否定前缀。
+3: EXHAUST = exhaustion | set in 的主语是名词：疲惫感出现。
+4: SELECT = selective | 有取舍的。
+5: RELEVANT = irrelevant | 无关的，r 开头用 ir-。
+6: TRANSLATE = untranslatable | 没法翻译的双关语。
+7: DELIGHT = delighted | 人的感受用 -ed。
+8: RESOURCE = resourcefulness | 随机应变的能力。

@@ -1,0 +1,189 @@
+# Single questions for Use of English, added to the ones from version 1. tools/build_banks.mjs reads this file.
+# mcc: level | sentence | right, wrong, wrong, wrong | why      oc: level | sentence | answer/other | why
+# wf:  level | sentence | ROOT | answer/other | why              kwt: level | first sentence | WORD | second sentence | answer/other | why
+
+== mcc
+B2 | She has a good ___ of humour. | sense, feeling, mood, taste | a sense of humour：幽默感。
+B2 | The police are looking ___ the cause of the fire. | into, after, up, forward | look into：调查。
+B2 | It ___ me a while to get used to the new keyboard. | took, needed, spent, passed | it takes somebody + 时间 + to do。
+B2 | I ran ___ an old classmate at the airport. | into, off, out, up | run into somebody：偶然遇到。
+B2 | Our flight was cancelled, so we had to ___ the night at the airport. | spend, take, do, make | spend the night：过夜。
+B2 | Could you give me a ___ with these boxes? | hand, help, arm, favour | give somebody a hand：帮一把。help 不可数，不加 a。
+B2 | The recipe ___ for two eggs and a cup of flour. | calls, needs, takes, requires | call for：需要。另外三个不接 for。
+B2 | He ___ his temper when he saw the bill. | lost, missed, broke, dropped | lose one’s temper：发脾气。
+B2 | The new shopping centre has had a huge ___ on small shops. | impact, result, change, cause | have an impact on：对……有影响。
+B2 | I’m not very ___ on horror films. | keen, fond, interested, enthusiastic | keen 接 on，fond 接 of，interested 接 in，enthusiastic 接 about。
+B2 | The company has ___ more than fifty new people this year. | taken on, taken off, taken up, taken over | take on：雇用。take over 是接管。
+B2 | I can’t ___ the difference between these two photos. | tell, say, speak, look | tell the difference：看出区别。
+B2 | The exhibition opens to the ___ on Tuesday. | public, people, audience, crowd | open to the public：对公众开放。
+B2 | We set ___ early to avoid the traffic. | off, up, down, in | set off：出发。
+B2 | The doctor gave me a ___ for some tablets. | prescription, receipt, recipe, bill | prescription 处方，receipt 收据，recipe 菜谱。
+B2 | She ___ a great deal of money when her uncle died. | inherited, earned, won, gained | inherit：继承。
+B2 | Her ideas ___ from mine in several ways. | differ, change, disagree, separate | differ from；disagree 接 with。
+B2 | The shop will give you a full ___ if you keep the receipt. | refund, discount, return, reward | a full refund：全额退款。
+B2 | The match was ___ live on television. | broadcast, performed, sent, displayed | broadcast live：直播。过去分词和原形一样。
+B2 | He’s very good at ___ with difficult customers. | dealing, handling, treating, managing | deal with：应付。另外三个直接接宾语。
+C1 | The minister ___ the question by talking about something else. | dodged, escaped, ran, fled | dodge a question：回避问题。
+C1 | After years of research, the team finally made a ___. | breakthrough, outbreak, breakdown, break-up | make a breakthrough：取得突破。
+C1 | Her speech struck a ___ with young voters. | chord, tune, melody, tone | strike a chord with：引起共鸣。
+C1 | The report ___ light on why the bridge collapsed. | sheds, gives, makes, puts | shed light on：说明，使人明白。
+C1 | He has a ___ for remembering faces. | knack, touch, hand, craft | have a knack for doing：有做某事的窍门。
+C1 | Rumours are ___ that the factory is about to close. | rife, full, high, busy | rumours are rife：谣言四起。
+C1 | The talks have reached a ___; neither side is willing to move. | deadlock, closure, stop, blockage | reach a deadlock：陷入僵局。
+C1 | I was ___ away by the standard of the performances. | blown, thrown, pushed, knocked | be blown away：大为惊叹。
+C1 | Sales have exceeded even our ___ expectations. | wildest, tallest, widest, deepest | beyond one’s wildest expectations：远超想象。
+C1 | Don’t jump to ___. We haven’t heard her side of the story. | conclusions, results, decisions, answers | jump to conclusions：草率下结论。
+C1 | The rescue was ___ by thick fog. | hampered, wounded, forbidden, banned | hamper：妨碍，拖慢。
+C1 | It’s a foregone ___ that she will win the election. | conclusion, result, decision, ending | a foregone conclusion：早就注定的结果。
+C1 | For years the council ___ a blind eye to the problem. | turned, closed, shut, gave | turn a blind eye to：睁一只眼闭一只眼。
+C1 | She was given the job on the ___ of her interview. | strength, force, power, height | on the strength of：凭着。
+C1 | There is a ___ consensus that something has to change. | broad, long, heavy, thick | a broad consensus：广泛的共识。
+C1 | The actor claims that his remarks were taken out of ___. | context, meaning, content, text | out of context：断章取义。
+C1 | The old town is ___ in history. | steeped, filled, covered, packed | be steeped in：充满（历史、传统）。
+C1 | The new chief is determined to ___ out corruption. | root, dig, draw, lay | root out：根除。
+C1 | I’d take what he says with a ___ of salt. | pinch, spoon, drop, piece | with a pinch of salt：不能全信。
+C1 | The decision was made on the ___ of the moment. | spur, push, start, edge | on the spur of the moment：一时冲动。
+
+== oc
+B2 | I would rather stay in ___ go out tonight. | than | would rather A than B。
+B2 | She plays the piano as ___ as the guitar. | well | as well as：也，还有。
+B2 | “At the library,” I said, when he asked me ___ I had been. | where | 间接问句：我去哪儿了。
+B2 | My phone needs charging. There’s hardly ___ battery left. | any | hardly any：几乎没有。
+B2 | This is the first time I ___ ever eaten oysters. | have | this is the first time 后面用现在完成时。
+B2 | Would you mind ___ I opened the window? | if | would you mind if I did：介意我……吗。
+B2 | I’m tired of ___ told what to do. | being/getting | of 后面接被动的动名词。
+B2 | The shop is closed, ___ means we’ll have to come back tomorrow. | which | which 指前面整句话。
+B2 | It’s going to rain, so take an umbrella with ___. | you | take something with you：随身带上。
+B2 | They have known ___ other since primary school. | each | each other：互相。
+B2 | I haven’t decided what to wear ___. | yet | 否定句句尾用 yet。
+B2 | Nobody helped the children. They had to look after ___. | themselves | look after themselves：照顾自己。
+B2 | As ___ as I know, the office is closed on Mondays. | far | as far as I know：据我所知。
+B2 | You can borrow it as ___ as you bring it back. | long | as long as：只要。
+B2 | He’s not as tall ___ his brother. | as | not as... as：不如。
+B2 | She built the whole table ___ herself. | by/for | by herself：独自一人。
+B2 | There used to ___ a cinema on this corner. | be | there used to be：以前有。
+B2 | If I ___ you, I’d say sorry. | were/was | if I were you：要是我是你。
+B2 | He didn’t say a word, and ___ did I. | neither/nor | neither did I：我也没有，后面倒装。
+B2 | If only I ___ listened to her! | had | if only + 过去完成时：要是当时就好了。
+C1 | ___ is it that nobody noticed the mistake? | how/why | how is it that...：怎么会；why is it that 也可以。
+C1 | Rarely ___ I seen such a determined player. | have/had | rarely 放在句首，后面倒装。
+C1 | Were it ___ for the noise, this would be the perfect flat. | not | were it not for：要不是。
+C1 | The more I think about his excuse, the ___ I believe it. | less | the more... the less：越想越不信。
+C1 | He spoke so quietly ___ to be almost inaudible. | as | so... as to：到……的程度。
+C1 | Only ___ the rain stopped did we notice the view. | when/after/once | only when... did：直到……才。
+C1 | I’ve no idea ___ became of him after that. | what | what became of：……后来怎么样了。
+C1 | It’s not ___ much the price that bothers me as the quality. | so | not so much A as B：与其说 A，不如说 B。
+C1 | You might ___ well apply. You have nothing to lose. | as | might as well：不妨。
+C1 | Come ___ may, we’ll finish by Friday. | what | come what may：不管发生什么。
+C1 | He is anything ___ lazy. He works seven days a week. | but | anything but：绝不是。
+C1 | She’s every ___ as talented as her sister. | bit | every bit as... as：完全一样。
+C1 | The service left a lot to ___ desired. | be | leave a lot to be desired：很不令人满意。
+C1 | We received three complaints, none of ___ was serious. | which | none of which：其中没有一个。
+C1 | I took the job in the hope ___ learning more about the industry. | of | in the hope of doing：希望能。
+C1 | Should you ___ any questions, just ask. | have | 省略 if 的倒装：如果你有问题。
+C1 | Seldom ___ he admit that he is wrong. | does/did/will/would | seldom 放在句首，后面倒装。
+C1 | She has ___ to finish the book. She’s only halfway through. | yet | have yet to do：还没有。
+C1 | He’s not exactly rude, but he’s not polite ___. | either | 否定句里的“也”。
+C1 | They lost the match, but it was ___ fault of their own. | no | through/by no fault of one’s own：不是自己的错。
+
+== wf
+B2 | The view from the top was absolutely ___. | BREATH | breathtaking | 美得让人屏住呼吸。
+B2 | There is a wide ___ of courses to choose from. | VARY | variety | a wide variety of：各种各样的。
+B2 | I’m afraid that answer is ___. Try again. | CORRECT | incorrect | 从 try again 看出是否定。
+B2 | The bridge was closed for reasons of ___. | SAFE | safety | of 后面用名词。
+B2 | He spoke so ___ that we couldn’t hear him. | QUIET | quietly | 修饰动词，用副词。
+B2 | She gave a very ___ talk about the history of the town. | INFORM | informative | 内容丰富的。
+B2 | The food was cold and the waiter was ___. | POLITE | impolite | p 开头，否定前缀用 im-。
+B2 | Nobody knows the exact ___ of the lake. | DEEP | depth | deep 的名词，注意拼写。
+B2 | Her ___ in herself has grown since she changed schools. | BELIEVE | belief | believe 的名词，v 变 f。
+B2 | The ___ between the two cities is 300 kilometres. | DISTANT | distance | t 变 ce。
+B2 | We need a properly ___ electrician. | QUALIFY | qualified | 有资格证的。
+B2 | This course is designed for complete ___. | BEGIN | beginners | 双写 n，用复数。
+B2 | You’ll need your parents’ ___ to go on the trip. | PERMIT | permission | permit 变名词，t 变 ss。
+B2 | There has been a sharp ___ in the number of accidents. | REDUCE | reduction | 注意拼写：ce 变 ct。
+B2 | He apologised for his ___ behaviour. | CHILD | childish | childish 幼稚的，带贬义；childlike 是天真的。
+B2 | The medicine has some ___ side effects. | PLEASE | unpleasant | 副作用当然是让人不舒服的。
+B2 | Thank you for your ___. We raised over a thousand euros. | GENEROUS | generosity | 去掉 u：generosity。
+B2 | We were ___ to find a parking space right outside. | LUCK | lucky | 这里语气是正面的。
+B2 | It was an ___ good performance for a beginner. | ASTONISH | astonishingly | 修饰形容词 good，用副词。
+B2 | You can’t see the village from the road. It’s completely ___. | VISIBLE | invisible | v 开头，否定前缀用 in-。
+C1 | The treaty was signed after ___ negotiations. | LENGTH | lengthy | 冗长的。
+C1 | The instructions were so ___ that nobody could follow them. | COMPREHEND | incomprehensible | 没人看得懂，注意 d 变 s。
+C1 | The new system has greatly ___ the whole process. | SIMPLE | simplified | 使简化，has 后用过去分词。
+C1 | There is a growing ___ that the system is unfair. | AWARE | awareness | a growing awareness：越来越多的人意识到。
+C1 | His explanation was ___, and the jury did not believe it. | CONVINCE | unconvincing | 陪审团没信，所以是否定。
+C1 | The witness gave an ___ account; no two versions were the same. | CONSIST | inconsistent | 前后矛盾的。
+C1 | Scientists have warned of the ___ effects of a two-degree rise. | CATASTROPHE | catastrophic | 灾难性的。
+C1 | Despite several ___, the team completed the project on time. | SET | setbacks | setback：挫折，用复数。
+C1 | An ___ number of people applied: twice as many as ever before. | PRECEDENT | unprecedented | 史无前例的。
+C1 | The city has undergone a complete ___. | TRANSFORM | transformation | undergo a transformation：发生巨变。
+C1 | There has been a great deal of ___ about his future. | SPECULATE | speculation | 猜测，不可数。
+C1 | The copy is virtually ___ from the original. | DISTINGUISH | indistinguishable | 几乎分辨不出。
+C1 | At this rate, the use of water is simply ___. | SUSTAIN | unsustainable | 不可持续的。
+C1 | Much to his ___, the photo appeared in the local paper. | EMBARRASS | embarrassment | much to one’s + 名词：让某人很……的是。
+C1 | She has an ___ knowledge of the subject. | PARALLEL | unparalleled | 无人能比的。
+C1 | The closure of the library was met with widespread ___. | APPROVE | disapproval | 关闭图书馆，人们自然反对。
+C1 | Without ___ from the public, the hospital could not survive. | DONATE | donations | 捐款，用复数。
+C1 | He is ___ regarded as the best player of his generation. | WIDE | widely | be widely regarded as：被公认为。
+C1 | The path is ___ in winter because of the snow. | ACCESS | inaccessible | 去不了的，注意拼写 -ible。
+C1 | Her ___ to detail makes her an excellent editor. | ATTEND | attention | attention to detail：注重细节。
+
+== kwt
+B2 | It isn’t necessary for you to bring any food. | NEED | You ___ any food. | do not need to bring/need not bring | do not need to do，或 need not do。
+B2 | “I’m sorry I broke the window,” said Tom. | FOR | Tom apologised ___ the window. | for breaking/for having broken | apologise for doing。
+B2 | I started learning the piano six years ago. | BEEN | I ___ the piano for six years. | have been learning/have been playing | started... ago 改成现在完成进行时。
+B2 | The last time I ate meat was in 2020. | EATEN | I ___ 2020. | have not eaten meat since | the last time 改成 have not done since。
+B2 | Nobody in the class is taller than Marc. | TALLEST | Marc ___ the class. | is the tallest in/is the tallest person in/is the tallest student in | 比较级改成最高级。
+B2 | “Where have you put the scissors?” Ana asked me. | PUT | Ana asked me where ___ the scissors. | I had put | 间接引语：语序变陈述，时态后退一步。
+B2 | They will repair the lift tomorrow. | BE | The lift ___ tomorrow. | will be repaired/is going to be repaired | 将来时的被动。
+B2 | It was wrong of you to read her diary. | HAVE | You ___ her diary. | should not have read/ought not to have read | 对过去的批评：should not have done。
+B2 | I find it difficult to get up early. | DIFFICULTY | I ___ up early. | have difficulty getting/have difficulty in getting | have difficulty (in) doing。
+B2 | This is the most comfortable sofa I’ve ever sat on. | NEVER | I’ve ___ comfortable sofa. | never sat on a more/never sat on such a | 最高级改成 never... a more。
+B2 | Although it was raining, they finished the match. | DESPITE | They finished the match ___. | despite the rain/despite it raining | despite 后面接名词或 doing。
+B2 | I don’t want to stay here. I’d prefer to go to the beach. | RATHER | I ___ to the beach than stay here. | would rather go | would rather do A than do B。
+B2 | My sister looks and behaves like my grandmother. | AFTER | My sister ___ grandmother. | takes after my | take after：像（长辈）。
+B2 | We have no milk left. | RUN | We ___ milk. | have run out of | run out of：用完。
+B2 | Perhaps Leo forgot about the meeting. | MIGHT | Leo ___ about the meeting. | might have forgotten | 对过去的推测：might have done。
+B2 | I can’t wait to see you again. | FORWARD | I’m ___ you again. | looking forward to seeing/really looking forward to seeing | look forward to doing，to 是介词。
+B2 | They made us wait outside for an hour. | WERE | We ___ outside for an hour. | were made to wait | make 的被动要加 to。
+B2 | Lucy regrets selling her guitar. | WISHES | Lucy ___ her guitar. | wishes she had not sold | wish + 过去完成时：对过去后悔。
+B2 | The café was closed, so we went home. | BEEN | If the café ___ closed, we would not have gone home. | had not been | 第三条件句。
+B2 | It was a very long film and I fell asleep. | SUCH | It was ___ film that I fell asleep. | such a long | such a + 形容词 + 名词 + that。
+B2 | “Don’t touch the wires,” he said to us. | WARNED | He ___ touch the wires. | warned us not to | warn somebody not to do。
+B2 | Living alone still feels strange to me. | USED | I’m still ___ on my own. | not used to living | be used to doing：习惯。
+B2 | The teacher let us use our phones. | ALLOWED | We ___ our phones. | were allowed to use | let 没有被动，用 be allowed to。
+B2 | It’s a pity you can’t come to the party. | ONLY | If ___ to the party! | only you could come | if only + 过去式：要是能就好了。
+B2 | Sara is the only person who knows the code. | APART | Nobody ___ the code. | apart from Sara knows | apart from：除了。nobody 后用单数。
+B2 | She didn’t phone because she had lost her mobile. | IF | She would have phoned ___ lost her mobile. | if she had not | 第三条件句。
+B2 | People think the painting is very old. | THOUGHT | The painting ___ very old. | is thought to be | people think 改成 is thought to be。
+B2 | The price includes breakfast. | INCLUDED | Breakfast ___ the price. | is included in | be included in：包含在内。
+B2 | He started to cry when he heard the news. | BURST | He ___ when he heard the news. | burst into tears/burst out crying | burst into tears，或 burst out crying。
+C1 | He finally managed to persuade her. | SUCCEEDED | He finally ___ her. | succeeded in persuading | manage to do 改成 succeed in doing。
+C1 | If it hadn’t been for the rain, we would have won. | HAD | ___ for the rain, we would have won. | had it not been | 省略 if，had 提前。
+C1 | The company’s success is due to its staff. | DOWN | The company’s success ___ its staff. | is down to | be down to：归功于，取决于。
+C1 | I only realised how late it was when the lights went out. | DID | Only when the lights went out ___ how late it was. | did I realise/did I realize/did I notice | only when 放在句首，主句倒装。
+C1 | She has no idea how serious the problem is. | AWARE | She ___ how serious the problem is. | is not aware of/is not aware | be aware of：意识到。
+C1 | It is highly unlikely that the train will be on time. | LITTLE | There is ___ the train being on time. | little chance of/very little chance of/little likelihood of/little prospect of | there is little chance of + 名词 + doing。
+C1 | You must never mention this to anyone. | ACCOUNT | On ___ this to anyone. | no account must you mention/no account should you mention | on no account 放在句首，后面倒装。
+C1 | My parents disapproved of my leaving school. | APPROVE | My parents ___ my leaving school. | did not approve of | disapprove 等于 not approve of。
+C1 | The concert was cancelled because the singer was ill. | CALLED | The singer’s illness led to the concert ___. | being called off | lead to + 名词 + being done。
+C1 | She was so angry that she could not speak. | SO | ___ that she could not speak. | so angry was she | so + 形容词放在句首，后面倒装。
+C1 | I don’t care whether we go or stay. | DIFFERENCE | It ___ to me whether we go or stay. | makes no difference/does not make any difference/makes little difference | make no difference to：对……没有影响。
+C1 | Nobody expected the team to win, but they did. | EXPECTATIONS | The team won, ___. | contrary to all expectations/contrary to expectations/against all expectations/contrary to everyone’s expectations | contrary to expectations：出乎意料。
+C1 | I’m sure she didn’t intend to hurt you. | HAVE | She ___ to hurt you. | cannot have meant/cannot have intended/could not have meant/could not have intended | 对过去的否定推测：cannot have done。
+C1 | We never thought of asking for help. | OCCURRED | It ___ to ask for help. | never occurred to us | it occurs to somebody to do：想到。
+C1 | People say that he left the country in 2015. | SAID | He ___ the country in 2015. | is said to have left | 过去的事用 to have done。
+C1 | Please don’t smoke in here. | RATHER | I ___ smoke in here. | would rather you did not/would rather that you did not | would rather somebody did：用过去式。
+C1 | I can’t understand why she resigned. | MYSTERY | Why she resigned ___ me. | is a mystery to/remains a mystery to/is a complete mystery to | be a mystery to：让人想不通。
+C1 | The staff will only get a bonus if they work harder. | UNLESS | The staff will not ___ work harder. | get a bonus unless they/receive a bonus unless they/be given a bonus unless they | only if 改成 not... unless。
+C1 | He made a great effort, but he failed the test. | HARD | ___ tried, he failed the test. | hard as he/hard though he/however hard he/as hard as he | hard as he tried：尽管很努力。
+C1 | She gets on well with her boss. | TERMS | She ___ her boss. | is on good terms with/is on friendly terms with/is on very good terms with | be on good terms with：关系好。
+C1 | You should think about the cost before deciding. | ACCOUNT | You should ___ before deciding. | take the cost into account/take into account the cost/take account of the cost | take something into account：考虑到。
+C1 | Oil suddenly became much more expensive last week. | SUDDEN | There ___ the price of oil last week. | was a sudden increase in/was a sudden rise in | an increase in the price of。
+C1 | I regret not telling you sooner. | OUGHT | I ___ you sooner. | ought to have told | ought to have done：本该做而没做。
+C1 | He was the first person to think of the idea. | CAME | He was the one who first ___ the idea. | came up with | come up with：想出。
+C1 | The manager is responsible for training new staff. | CHARGE | The manager ___ new staff. | is in charge of training | be in charge of doing：负责。
+C1 | The government should have done something about this long ago. | HIGH | It ___ the government did something about this. | is high time/is high time that | it is high time + 过去式：早该。
+C1 | As soon as the police arrived, the crowd ran away. | ARRIVAL | On ___ police, the crowd ran away. | the arrival of the | on the arrival of：一到。
+C1 | I don’t mind whether we eat in or out. | SAME | It’s ___ whether we eat in or out. | all the same to me/just the same to me | it is all the same to me：我都行。
+C1 | They didn’t tell us about the change until yesterday. | INFORMED | It was only yesterday ___ about the change. | that we were informed/that they informed us/that we got informed | it was only... that：直到……才。

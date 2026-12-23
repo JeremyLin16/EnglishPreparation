@@ -61,13 +61,21 @@ console.log(process.exitCode ? 'SOME TESTS FAILED' : `ALL ${n} ENGINE TESTS PASS
 
 /* ---------- mixed practice and the ears-only lesson ---------- */
 {
-  const mix = await A('mix.js'), ears = await A('ears.js'); Object.assign(mix.B, { uoe: J('uoe'), grammar: J('grammar'), tests: J('tests') }); let m = 0;
+  const mix = await A('mix.js'), ears = await A('ears.js'), PLAN = await A('plan.js'); Object.assign(mix.B, { uoe: J('uoe'), grammar: J('grammar'), tests: J('tests') }); let m = 0;
   const ok2 = (name, f) => { const b = process.exitCode; ok(name, f); if (process.exitCode === b) m++; };
   store.reset(); dates.setToday('2027-02-10');
   ok2('every question in every bank can be shown and answered', () => {
     const keys = [...['mcc', 'oc', 'wf', 'kwt'].flatMap(k => mix.B.uoe[k].map((_, i) => `${k}:${i}`)), ...mix.B.grammar.flatMap(g => g.ex.map((_, i) => `g:${g.id}:${i}`)), ...mix.B.tests.placement.map((_, i) => `pl:${i}`)];
     for (const k of keys) { const q = mix.question(k); assert.ok(q && q.stem && q.skill, k); if (q.type === 'pick') { assert.ok(q.opts[q.ans] != null, k); assert.equal(new Set(q.opts).size, q.opts.length, k); assert.ok(mix.right(q, q.ans)); } else { assert.ok(q.stem.includes('___'), k); assert.ok(mix.right(q, q.ans[0]), k); } } assert.ok(keys.length >= 500, keys.length);
   });
+  ok2('whole texts: every gap becomes a sensible single sentence, and Friday texts exist', () => {
+    const plan_ = PLAN.CLOZE, all = mix.B.uoe.texts; assert.equal(all.length, 21); for (const lv of ['B2', 'C1']) assert.deepEqual([...plan_[lv]].sort(), all.filter(t => t.lv === lv).map(t => t.id).sort());
+    for (const t of all) t.gaps.forEach((g, i) => { const q = mix.question(`t:${t.id}:${i}`); assert.ok(q, t.id + i); assert.equal((q.stem.match(/___/g) || []).length, 1, t.id + i + ' ' + q.stem); assert.ok(!/\[\d\]/.test(q.stem) && q.stem.split(/\s+/).length > 3, q.stem); assert.ok(/^[“"A-Z0-9_]/.test(q.stem) && /[.?!][”"]?$/.test(q.stem), t.id + i + ' ' + q.stem); assert.ok(q.note, t.id); if (q.type === 'pick') assert.equal(q.opts[q.ans], g[0][g[1]]); });
+  });
+  ok2('Fridays from week 6 bring the next unread text at the right level', () => {
+    store.reset(); let n = 0; const seen = []; for (let d = '2027-01-25'; d < '2027-07-29'; d = dates.addDays(d, 1)) { dates.setToday(d); const s = route.stops().find(x => x.kind === 'cloze'); if (!s) continue; assert.equal(dates.weekday(d), 5, d); const id = store.S.days[d].plan.cloze; assert.ok(!seen.includes(id), id); seen.push(id); assert.ok(s.link === undefined || s.link); assert.equal(route.link(s, store.S.days[d].plan), `/cloze/${id}?stop=cloze`); store.S.readDone[id] = { at: d, ok: 5, of: 8 }; n++; } assert.equal(n, 12, 'B2 texts used: ' + n); dates.setToday('2027-08-06'); assert.equal(store.S.days['2027-08-06'], undefined); assert.equal(route.plan().cloze[0], 't'); assert.ok(PLAN.CLOZE.C1.includes(route.plan().cloze)); store.reset(); dates.setToday('2027-02-10');
+  });
+  ok2('reading tasks: answers point at existing options, one spare sentence', () => { for (const t of J('reading').tasks) { assert.ok(t.t && t.why.length === t.ans.length, t.id); if (t.kind === 'gapped') { assert.equal(t.opts.length, t.ans.length + 1); assert.equal(new Set(t.ans).size, t.ans.length); } else { assert.equal(t.qs.length, t.ans.length); t.ans.forEach(a => assert.ok(t.texts[a])); assert.equal(new Set(t.ans).size, 4, t.id + ' uses every text'); } } });
   ok2('a mix has six different questions of at least four kinds, never two of a kind in a row', () => {
     for (let d = 0; d < 60; d++) { const day = dates.addDays('2027-02-10', d); dates.setToday(day); const k = mix.pick(6, { lv: route.level(day), now: route.grammarId(day), taught: route.taught(day) }); assert.equal(new Set(k).size, 6, day); const kind = x => x.startsWith('g:') ? x.split(':').slice(0, 2).join(':') : x.split(':')[0]; assert.ok(new Set(k.map(kind)).size >= 4, day + k); for (let i = 1; i < 6; i++) assert.notEqual(kind(k[i]), kind(k[i - 1]), day + k); k.forEach(x => mix.answer(mix.question(x), Math.random() > 0.3)); }
   });

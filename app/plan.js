@@ -33,6 +33,8 @@ export const ROUTES = {
 };
 /* grammar topic per plan week; weeks without one are mixed review */
 export const WEEK_GRAMMAR = { 1: 'g01', 2: 'g02', 3: 'g03', 5: 'g04', 8: 'g05', 9: 'g06', 10: 'g07', 11: 'g08', 12: 'g09', 13: 'g10', 14: 'g11', 15: 'g12', 17: 'g13', 18: 'g14', 19: 'g15', 20: 'g16', 21: 'g17', 22: 'g18', 23: 'g19', 24: 'g20', 25: 'g21', 26: 'g22', 30: 'g23', 31: 'g24', 32: 'g25', 33: 'g26', 35: 'g27', 36: 'g28', 37: 'g29', 38: 'g30', 39: 'g31', 40: 'g32', 41: 'g33', 42: 'g34' };
+/* whole exam texts, one each Friday from week 6; the three parts take turns (data/uoe.json has the texts) */
+export const CLOZE = { B2: ['t01', 't05', 't09', 't02', 't06', 't10', 't03', 't07', 't11', 't04', 't08', 't12'], C1: ['t13', 't16', 't19', 't14', 't17', 't20', 't15', 't18', 't21'] };
 export const WRITING_ROTATION = { B2: ['essay', 'email', 'essay', 'article', 'essay', 'review', 'essay', 'report'], C1: ['essay', 'proposal', 'essay', 'report', 'essay', 'review', 'essay', 'letter'] };
 /* Saturday is exam day in miniature: one paper per week, in turn */
 export const TASK_ROTATION = ['writing', 'reading', 'speaking', 'listening'];

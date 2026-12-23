@@ -18,6 +18,15 @@ const INSTR = { mcc: '选出最合适的词', oc: '填一个词', wf: '填所给
 const ans = s => String(s).split('|');
 const choice = (key, stem, opts, a, o) => { const p = permute(opts, a, key); return { key, type: 'pick', stem, opts: p.opts, ans: p.ans, ...o }; };
 
+export const text = id => (B.uoe && B.uoe.texts || []).find(t => t.id === id) || null;
+/* first accepted answer for a gap of a whole text */
+export const gapAnswer = (t, i) => t.type === 'mcc' ? t.gaps[i][0][t.gaps[i][1]] : ans(t.type === 'wf' ? t.gaps[i][1] : t.gaps[i])[0];
+/* the sentence around one gap, with the other gaps filled in */
+export function sentence(t, i) {
+  const cap = (s, at, whole) => at === 0 || /[.!?][”"]?\s*[“"]?$/.test(whole.slice(0, at)) || /\n[“"]?$/.test(whole.slice(0, at)) ? s[0].toUpperCase() + s.slice(1) : s;
+  const l = t.text.replace(/\[(\d)\]/g, (m, n, at, whole) => +n - 1 === i ? '___' : cap(gapAnswer(t, +n - 1), at, whole)).split(/\n+|(?<=[.!?][”"]?)\s+(?=[“"A-Z0-9_])/);
+  return l.find(x => x.includes('___')) || '';
+}
 export const topic = id => (B.grammar || []).find(g => g.id === id) || null;
 export function question(key) {
   const [k, a, b] = key.split(':');
@@ -25,6 +34,10 @@ export function question(key) {
     const g = topic(a), x = g && g.ex[+b]; if (!x) return null; const o = { skill: 'gr', lv: g.lv, topic: g.id, from: g.t, note: x[x.length - 1] };
     if (x[0] === 'mcq') return choice(key, x[1], x[2], x[3], { ...o, instr: x[1].includes('___') ? INSTR.mcq : '', note: x[4] || '' });
     return { key, type: 'type', stem: x[1], ans: ans(x[2]), ...o, instr: INSTR.gap, note: x[3] || '' };
+  }
+  if (k === 't') {                                                // a gap from a whole text, asked again as a single sentence
+    const t = B.uoe && (B.uoe.texts || []).find(x => x.id === a), i = +b, g = t && t.gaps[i]; if (!g) return null; const o = { skill: t.type, lv: t.lv, from: `${SKILLS[t.type].name} ${SKILLS[t.type].part}`, note: t.why[i] }, stem = sentence(t, i);
+    return t.type === 'mcc' ? choice(key, stem, g[0], g[1], { ...o, instr: INSTR.mcc }) : { key, type: 'type', stem, ans: ans(t.type === 'wf' ? g[1] : g), ...(t.type === 'wf' ? { root: g[0] } : {}), ...o, instr: INSTR[t.type] };
   }
   if (k === 'pl') { const x = B.tests && B.tests.placement[+a]; return x ? choice(key, x[1], x[2], x[3], { skill: 'gr', lv: x[0], from: '水平测试', instr: INSTR.mcq, note: '' }) : null; }
   const x = B.uoe && B.uoe[k] && B.uoe[k][+a]; if (!x) return null; const o = { skill: k, lv: x[0], from: `${SKILLS[k].name} ${SKILLS[k].part}` };

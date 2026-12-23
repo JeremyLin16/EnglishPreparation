@@ -127,3 +127,6 @@ select.sel, input.sel { background: var(--wash); border-radius: 11px; min-height
 .searchbox { display: flex; align-items: center; gap: 10px; color: var(--text2); text-align: left; margin-top: 8px; } .searchbox .i { width: 22px; height: 22px; }
 .cal .exam:not(.ok) span { color: var(--ink); font-weight: 700; } .cal .exam::after { content: ""; position: absolute; bottom: -1px; width: 6px; height: 6px; border-radius: 50%; background: var(--now); border: 1.5px solid var(--line); }
 h3.lab { margin: 24px 0 10px; } section > .seg + .lab { margin-top: 24px; } input[type=search]::-webkit-search-cancel-button { display: none; }
+.root { font: 650 .8125rem var(--sans); letter-spacing: .03em; margin-left: 5px; color: var(--text2); }
+.why { counter-reset: w; } .why li { counter-increment: w; display: grid; grid-template-columns: 26px 1fr; padding: 13px 0; border-bottom: 1px solid var(--hair); font-size: 1rem; } .why li::before { content: counter(w); font-weight: 650; color: var(--text2); grid-row: span 2; } .why li.no::before, .why li.no b { color: var(--bad); } .why b { font-size: 1.125rem; font-weight: 600; } .why span { grid-column: 2; color: var(--text2); line-height: 1.5; }
+.letters button { display: grid; place-items: center; text-align: center; }

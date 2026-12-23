@@ -28,18 +28,27 @@ def gloss(t):
             keep.append(p)
         if keep: out.append((m.group(1) or '').replace('vt.', 'v.').replace('vi.', 'v.').strip() + ' ' + '，'.join(keep))
     return '；'.join(dict.fromkeys(x.strip() for x in out[:2]))
-want = {w for w in used if w in rows} | {w for w, r in rows.items() if r[0] <= 8000} | {forms[w] for w in used if w in forms}
+INFLECTED = re.compile(r"^\[|^([a-z]+\.\s*)?[a-z'-]+\s*的(过去式|过去分词|现在分词|复数|名词复数|第三人称|比较级|最高级)|的(比较级|最高级)[）)]?$")
+ASIDE = re.compile(r'[（(][^（）()]*(复数|过去式|分词|第三人称|单数|比较级|最高级)[^（）()]*[）)]')
+def rank(w): return rows[w][0] if rows[w][0] < 10 ** 9 or w not in forms or forms[w] not in rows else rows[forms[w]][0] * 3
+want = {w for w in used if w in rows} | {w for w in rows if rank(w) <= 8000} | {forms[w] for w in used if w in forms}
 out, irr = {}, {}
 for w in sorted(w for w in want if w in rows):
     base = forms.get(w)
-    if base and base in rows and rows[w][0] > 3000 and re.search(r'的(过去式|过去分词|现在分词|复数|第三人称|比较级|最高级)|\b(过去式|复数)\b', rows[w][2]): continue
-    if base and base in rows and base in guess(w) and w != base and rows[w][0] > 2500: continue
-    g = gloss(rows[w][2])
+    if base and base in rows and base != w:          # "walked" needs no entry of its own; "stranger" and "glasses" do, because they mean something else
+        own = [ASIDE.sub('', x) for x in re.split(r'\\n|\n', rows[w][2]) if x and '等于' not in x and not INFLECTED.search(ASIDE.sub('', x))]
+        if not own: continue
+        if base in guess(w) and rows[w][0] > 2500:
+            han = set(re.findall(r'[\u4e00-\u9fff]', ''.join(own)))
+            if len(han & set(rows[base][2])) >= 0.75 * len(han): continue
+    g = gloss(ASIDE.sub('', rows[w][2]))
     if g: out[w] = [rows[w][1].replace('ә', 'ə').replace('ɒ:', 'ɔː').replace(':', 'ː').replace("'", 'ˈ').replace(',', 'ˌ'), g]
-for w in sorted(used | {f for f in forms if rows.get(f, (10 ** 9,))[0] < 20000}):
-    if w in out or w not in forms: continue
-    b = forms[w]
-    if b in out and next((x for x in guess(w) if x in out), None) != b: irr[w] = b
+# every inflected form that the simple ending rules would send to the wrong word (cared → car) or to none (feet)
+family = {f: b for f, b in forms.items() if b in out}
+for b in out:
+    for f in re.findall(r"(?:^|/)[pdi3rts]:([a-z'-]+)", rows[b][3]): family.setdefault(f, b)
+for f, b in sorted(family.items()):
+    if f not in out and f != b and next((x for x in guess(f) if x in out), None) != b: irr[f] = b
 (D / 'dict.json').write_text(json.dumps(dict(w=out, f=irr), ensure_ascii=False, separators=(',', ':')), encoding='utf8')
 miss = [w for w in used if w not in out and w not in irr and not any(x in out for x in guess(w))]
 print(len(out), 'words,', len(irr), 'irregular forms,', (D / 'dict.json').stat().st_size // 1024, 'KB; used but missing:', len(miss), sorted(miss)[:60])

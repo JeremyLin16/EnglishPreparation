@@ -1,14 +1,15 @@
 /* short questions with instant feedback: mixed practice, grammar topics, single parts, old mistakes, dictation */
-import { html, useState, useEffect, useRef, useRedraw, useStrand, useStore, useData, Session, Page, Loading, I, Btn, Row, Bold, buzz, back, toast, useClip } from '../ui.js';
+import { html, useState, useEffect, useRef, useRedraw, useStrand, useStore, useData, Session, Page, Loading, I, Btn, Row, Seg, Bold, buzz, back, go, toast, useClip } from '../ui.js';
 import { S, set, save, answered } from '../store.js';
 import { today } from '../dates.js';
-import { plan, taught, level, week } from '../route.js';
+import { plan, taught, level } from '../route.js';
 import * as mix from '../mix.js';
 import { question, right, answerText, answer } from '../mix.js';
 import { C } from '../content.js';
 import { words, plain, rng, shuffle } from '../util.js';
 import { play } from '../audio.js';
 import { finish } from './today.js';
+import { Paper } from './exam.js';
 import { onWord } from './words.js';
 
 /* the three question files, shared by every screen below */
@@ -36,6 +37,30 @@ export function Mix({ q }) { const [ok, err, retry] = useBanks(), keys = useRef(
 export function Mistakes({ q }) { const [ok, err, retry] = useBanks(), keys = useRef(null); if (!ok) return html`<${Wait} err=${err} retry=${retry} />`; if (!keys.current) keys.current = (q.all ? mix.allMistakes() : mix.dueQuestions()).slice(0, 12); return keys.current.length ? html`<${Quiz} keys=${keys.current} onDone=${leave(q)} />` : html`<${Nothing} h="没有要重做的错题" p="答错的题会自动排到这里，隔几天再考你。" />`; }
 export function Part({ kind, q }) { const [ok, err, retry] = useBanks(), keys = useRef(null); if (!ok) return html`<${Wait} err=${err} retry=${retry} />`; if (!keys.current) keys.current = mix.partSet(kind, q.lv || level(), 8); return html`<${Quiz} keys=${keys.current} onDone=${leave(q)} />`; }
 
+/* ---------- one part of Use of English: how it works, single sentences, whole texts ---------- */
+const HOW = {
+  mcc: ['每个空给四个意思相近的词，只有一个放得进去。考搭配、短语动词和近义词的区别。', ['先不看选项，把全文读一遍。', '看空的前后：后面的介词、宾语常常能排除两个。', '拿不准就想完整的短语，不要只想单词的意思。']],
+  oc: ['每个空填一个词，没有选项。考介词、连词、代词、助动词和固定结构。', ['先判断缺的是哪一类词。', '注意整个句子，答案可能靠半句以外的词决定。', '只能填一个词，don’t 这样的缩写算两个。']],
+  wf: ['把给出的词变成合适的形式。考词性、前缀后缀和单复数。', ['先定词性：冠词后面多半是名词，修饰动词用副词。', '再看意思要不要否定，比如 un-、in-、-less。', '最后检查拼写和单复数。']],
+  kwt: ['用给出的关键词改写句子，意思不变。考语法和搭配的灵活运用，每题 2 分。', ['关键词一个字母都不能改。', 'B2 填 2 到 5 个词，C1 填 3 到 6 个词，缩写算两个词。', '原句里的每个信息都要保留。写对一半也有 1 分。']],
+};
+export function Uoe({ kind }) {
+  const [ok, err, retry] = useBanks(), [lv, setLv] = useState(level()); useStore(); const s = mix.SKILLS[kind], acc = mix.accuracy(kind); if (!s) return html`<${Page} title="没有这个题型" />`;
+  const l = ok ? mix.B.uoe.texts.filter(t => t.type === kind && t.lv === lv) : [];
+  return html`<${Page} title=${s.name} sub=${`Use of English ${s.part}。${acc != null ? `最近答对 ${Math.round(acc * 100)}%。` : ''}`}><p style="margin-top:18px">${HOW[kind][0]}</p><ol class="steps" style="margin-top:14px">${HOW[kind][1].map(t => html`<li>${t}</li>`)}</ol>
+    <div style="margin-top:22px"><${Seg} label="级别" of=${[['B2', 'B2'], ['C1', 'C1']]} at=${lv} set=${setLv} /><${Btn} style="margin-top:14px" onClick=${() => go(`/part/${kind}?lv=${lv}`)}>做 8 道单句</${Btn}></div>
+    ${!ok ? html`<${Loading} err=${err} retry=${retry} />` : l.length > 0 && html`<section><h2>整篇，和考试一样</h2><div class="rows">${l.map(t => { const r = S.readDone[t.id]; return html`<${Row} en a=${t.t} b=${html`<span style="font-family:var(--sans)">${t.zh}，8 个空</span>`} v=${r ? `${r.ok}/${r.of}` : ''} to=${`/cloze/${t.id}`} />`; })}</div></section>`}</${Page}>`;
+}
+export function Cloze({ id, q }) {
+  const [ok, err, retry] = useBanks(), f = useRedraw(), a = useRef({}).current, [ck, setCk] = useState(false), box = useRef(); useStrand('lang'); useEffect(() => { if (ck && box.current) box.current.scrollTop = 0; }, [ck]);
+  if (!ok) return html`<${Wait} err=${err} retry=${retry} />`; const t = mix.text(id); if (!t) return html`<${Nothing} h="没有这篇完形" p="回到教材里重新选一篇。" />`;
+  const n = t.gaps.filter((_, i) => String(a[i] ?? '').trim() !== '').length, qs = t.gaps.map((_, i) => question(`t:${id}:${i}`)), good = i => t.type === 'mcc' ? a[i] === t.gaps[i][1] : right(qs[i], a[i] || ''), sc = ck ? qs.filter((_, i) => good(i)).length : 0;
+  const check = () => { qs.forEach((x, i) => answer(x, good(i))); set(s => { s.readDone[id] = { at: today(), ok: qs.filter((_, i) => good(i)).length, of: 8 }; }, true); setCk(true); buzz(12); };
+  return html`<${Session} at=${ck ? 1 : n / 8} label="答题进度" scroller=${box} right=${ck && html`<span class="tag num">${sc} / 8</span>`} foot=${ck ? html`<${Btn} onClick=${() => leave(q)(sc, 8)}>完成</${Btn}>` : html`<${Btn} disabled=${!n} onClick=${check}>${n && n < 8 ? `还有 ${8 - n} 个空，先检查` : '检查答案'}</${Btn}>`}><div style="padding:12px 0 18px" onClick=${ck ? onWord() : undefined}><p class="quiet small">${t.lv} ${mix.SKILLS[t.type].name}，${t.instr}</p><h1 class="en" style="font-size:1.5rem;font-weight:600;margin:2px 0 12px">${t.t}</h1>
+    <${Paper} p=${t} lv=${t.lv} ans=${Object.fromEntries(Object.entries(a).map(([k, v]) => [t.p + ':' + k, v]))} ck=${ck} put=${(i, v) => { a[i] = v; f(); }} />
+    ${ck && html`<section><h2>为什么</h2><ol class="why">${t.why.map((w, i) => html`<li class=${good(i) ? '' : 'no'}><b class="en">${mix.gapAnswer(t, i)}</b><span>${w}</span></li>`)}</ol>${sc < 8 && html`<p class="quiet small" style="margin-top:16px">错的空过几天会以单句题再考你。</p>`}</section>`}</div></${Session}>`;
+}
+
 /* ---------- grammar ---------- */
 const Line = ({ t }) => { const two = /^(✗.+?)\s*→\s*(✓.+)$/.exec(t); if (two) return html`<${Line} t=${two[1]} /><${Line} t=${two[2]} />`; const bad = /^✗/.test(t), good = /^✓/.test(t); return html`<p class=${good || bad ? 'en' : 'quiet'} style=${`display:grid;grid-template-columns:${good || bad ? '24px 1fr' : '1fr'};gap:8px;margin-top:9px;${good || bad ? 'font-size:1.125rem;line-height:1.5' : ''}`}>${(good || bad) && html`<${I} n=${bad ? 'close' : 'check'} c=${bad ? 'bad' : ''} />`}<span><${Bold} t=${t.replace(/^[✓✗]\s*/, '')} /></span></p>`; };
 export function Grammar({ id, q }) {
@@ -45,8 +70,8 @@ export function Grammar({ id, q }) {
     ${g.pts.map(p => html`<section style="margin-top:30px"><h2 style="font-size:1.1875rem"><${Bold} t=${p[0]} /></h2>${p.slice(1).map((t, k) => k === 0 && !/^[✓✗]/.test(t) ? html`<p style="margin-top:6px"><${Bold} t=${t} /></p>` : html`<${Line} t=${t} />`)}</section>`)}${g.tip && html`<p class="note" style="margin-top:30px"><${Bold} t=${g.tip} /></p>`}</div></${Session}>`;
 }
 export function GrammarList() {
-  const [ok, err, retry] = useBanks(); useStore(); const now = plan().gid, w = week();
-  return html`<${Page} title="语法" sub="34 个考点，每个配 8 道练习。每周三学一个新的。">${!ok ? html`<${Loading} err=${err} retry=${retry} />` : ['B1', 'B2', 'C1'].map(lv => { const l = mix.B.grammar.filter(g => g.lv === lv); return html`<section><h2>${{ B1: '先补基础', B2: 'B2 考点', C1: 'C1 考点' }[lv]}</h2><div class="rows">${l.map(g => { const d = S.grammarDone[g.id]; return html`<${Row} a=${g.t} b=${html`<span class="en">${g.en}</span>`} v=${g.id === now ? '本周' : d ? `${d.ok}/${d.of}` : ''} to=${`/grammar/${g.id}`} />`; })}</div></section>`; })}${w < 0 && ''}</${Page}>`;
+  const [ok, err, retry] = useBanks(); useStore(); const now = plan().gid;
+  return html`<${Page} title="语法" sub="34 个考点，每个配 8 道练习。每周三学一个新的。">${!ok ? html`<${Loading} err=${err} retry=${retry} />` : ['B1', 'B2', 'C1'].map(lv => { const l = mix.B.grammar.filter(g => g.lv === lv); return html`<section><h2>${{ B1: '先补基础', B2: 'B2 考点', C1: 'C1 考点' }[lv]}</h2><div class="rows">${l.map(g => { const d = S.grammarDone[g.id]; return html`<${Row} a=${g.t} b=${html`<span class="en">${g.en}</span>`} v=${g.id === now ? '本周' : d ? `${d.ok}/${d.of}` : ''} to=${`/grammar/${g.id}`} />`; })}</div></section>`; })}</${Page}>`;
 }
 
 /* ---------- dictation: one missing word per line, from episodes you already know ---------- */

@@ -1,0 +1,236 @@
+# Reading tasks in the formats that version 1 did not have. tools/build_banks.mjs reads this file.
+# == id | level | part | kind | title | Chinese title
+# gapped: text with [1]..[6], then "n> missing sentence or paragraph | why" and "x> one that does not fit | why not"
+# match and cross: "intro:" and "ask:", then "@ heading" with its text, then "q LETTER | question | why"
+
+== rg1 | B2 | 6 | gapped | Six months without a supermarket | 半年不进超市
+Last January, my flatmate Eva and I made a promise that our friends thought was ridiculous. For six months we would not set foot in a supermarket. [1] It was not a protest, exactly. We simply wanted to know where our food came from, and whether it was possible to live in a big city without those bright, endless aisles.
+The first week was a disaster. We had imagined ourselves strolling from the baker to the butcher with a basket, like people in an old film. [2] By the time I got home from work, the market was closed, and we ate pasta with butter three nights in a row.
+So we made a plan. On Saturdays we would get up early, buy vegetables for the whole week and cook together in the afternoon. [3] After a month, though, it had become the best part of our week. We put on music, opened the windows and talked while we chopped onions.
+What surprised us most was the people. In ten years of using the same supermarket, I had never learned the name of a single person who worked there. [4] Mr Okoro, who sells fruit, started keeping the softest mangoes for us because he knew we liked them. The woman at the cheese stall gave Eva advice about her job interview.
+Was it cheaper? That is the question everyone asks. [5] Fresh fish cost more, but we threw almost nothing away, because we bought only what we needed. In the end we spent roughly the same amount as before.
+The six months finished in July. To celebrate, we walked into the big supermarket at the end of our street, expecting to feel relieved. [6] The lights were too bright, the tomatoes all looked the same and nobody said hello. We bought some washing powder, paid a machine and went home.
+We are not saints. When it is raining and we have run out of milk, we do what everybody else does. But on Saturday mornings you will still find us at the market, arguing about cheese.
+1> Everything we ate would have to come from markets, small shops or farms. | 前一句说半年不进超市，这句解释那吃的从哪里来。
+2> The reality was rather different. | 前面是想象（像老电影），后面是糟糕的现实，中间要一个转折。
+3> At first this felt like an extra job on top of our real ones. | 后面 though 说明前后相反：一开始像负担，后来最喜欢。this 指周六的计划。
+4> Within six weeks at the market, I knew nine. | nine 指 nine names，和“十年没记住一个名字”对比。
+5> The honest answer is yes and no. | answer 对应前面的 question，后面正好一贵一省。
+6> Instead, we wanted to leave. | Instead 对应 expecting to feel relieved，后面解释为什么想走。
+x> We decided to give up and order a pizza. | 看起来适合第 2 空，但后面说他们吃了三天意面，也没有放弃。
+
+== rg2 | B2 | 6 | gapped | Talking to strangers | 和陌生人说话
+For years I travelled to work with my headphones on, even when the battery was dead. [1] If somebody sat down next to me, I looked out of the window until one of us got off.
+Then I read about an experiment in Chicago. Researchers asked one group of commuters to start a conversation with a stranger on the train and another group to sit in silence. Before the journey, nearly everyone predicted that the silent trip would be more pleasant. [2] Those who had talked to somebody reported enjoying their journey far more than those who had not.
+I decided to try it myself for a month. My rules were simple: one conversation a day, no talking about work, and no following anybody off the train. [3] On the first Monday I chose an old man with a cello case and asked him whether it was heavy. He looked at me as though I had asked to borrow money.
+“It’s empty,” he said at last. “I’m on my way to buy the cello.” [4] By the time he got off, I had seen photographs of his grandchildren, his garden and the instrument he was going to collect.
+Not every attempt was a success. A woman in a grey suit told me, quite politely, that she was trying to sleep. [5] I learned to look for small signs, such as a smile or a book held so that I could see the cover, before I opened my mouth.
+By the end of the month I had talked to twenty-one people. [6] What has changed is the journey itself. The same forty minutes that I used to spend waiting to arrive have become a part of the day that I look forward to. I still carry my headphones, but the battery is usually full.
+1> They were there to send a message: please leave me alone. | They 指 headphones，解释为什么没电也戴着。
+2> The results showed exactly the opposite. | 和前面的 predicted 相反，后面给出结果。
+3> That last one was my mother’s idea. | That last one 指最后一条规则：不许跟着别人下车。
+4> After that, there was no stopping him. | him 指老人，后面他给我看了一大堆照片。
+5> I could hardly blame her, since I had felt the same for years. | her 指穿灰西装的女士。
+6> I have not become friends with any of them, and that was never the aim. | them 指 21 个人；后面 What has changed 说真正改变的是什么。
+x> He never did tell me how much he had paid for it. | 看起来适合第 4 空，但老人还没有买琴。
+
+== rg3 | B2 | 6 | gapped | The town that turns off its lights | 关灯的小镇
+Every year, on the last Saturday in October, the small town of Valmora does something strange. At exactly nine in the evening, somebody in the town hall presses a switch, and every street lamp goes out. [1] For two hours, the only light comes from the sky.
+The idea came from a primary school teacher, Irene Costa. One winter she asked her pupils to draw the night sky, and most of them drew four or five large yellow stars. [2] “They weren’t being lazy,” she says. “That was honestly all they had ever seen.”
+The problem is not limited to Valmora. Artificial light now hides the Milky Way from about a third of the people on the planet. [3] Birds lose their way, insects circle lamps until they die, and human beings sleep badly.
+Persuading the town was not easy. The police worried about crime, the café owners about their customers, and one man wrote to the newspaper to say that his grandmother would fall down the stairs. [4] On the first Dark Night, six hundred people lay down in the football field with blankets and flasks of hot chocolate. There were no accidents and no crimes. The cafés sold out of everything.
+Costa remembers the silence best. [5] Then a small boy pointed upwards and shouted that somebody had spilled sugar all over the sky.
+The event now attracts visitors from far away, and several towns nearby have copied it. [6] Since last year, a third of the street lamps have been switched off every night after midnight, and hardly anyone has complained. “People protect what they love,” says Costa, “but first they have to see it.”
+1> Shops and houses follow a few seconds later. | 路灯先灭，商店和住家跟着灭，所以只剩下天上的光。
+2> When she asked them why there were so few, they did not understand the question. | so few 指只画了四五颗星；后面她替孩子们解释。
+3> And it is not only our view of the stars that suffers. | not only 引出后面的鸟、昆虫和人。
+4> In the end, the mayor agreed to try it just once. | 前面是反对意见，后面已经是第一次活动，中间要有人同意。
+5> For a minute or two, nobody said a word. | 解释前面的 silence，后面 Then 打破安静。
+6> But the biggest change has happened at home. | at home 和前面的 far away、towns nearby 对比。
+x> Most of them had brought their own telescopes. | 没有一处前文能让 them 说得通，后文也没提望远镜。
+
+== rm1 | B2 | 7 | match | Starting again | 重新开始
+intro: 四个人讲他们怎么换了工作。先看问题，再回文章里找根据。
+ask: 哪一个人……
+@ Hannah
+I was a lawyer for nine years, and on paper it was perfect. The trouble was Sunday evenings: by six o’clock I already felt ill. When my firm offered me a promotion, I asked for a weekend to think about it and came back on Monday with my resignation. My parents have only just forgiven me. Now I get up at three to make bread. People imagine it is peaceful, but it is physically harder than anything I had done before, and in the first month I could barely lift my arms. I earn about a third of what I used to. What I have gained is a job that stays at work. When I lock the bakery door, I don’t think about it until the next morning.
+@ Tomás
+Football ended for me at twenty-four, when I injured my knee for the third time. I had never planned for anything else, because everybody had told me I wouldn’t need to. For a year I did very little. It was a nurse at the hospital who suggested that I would be good at her job, and I laughed. But the two jobs have more in common than you would think: you train hard, you depend on your team, and you have to stay calm when everyone is shouting. I was the oldest student on my course and one of only three men. Some patients still recognise me, and they always want to talk about one particular goal.
+@ Mei
+I didn’t leave engineering; I let it go a little at a time. I used to write stories on the train for my daughter, and one day I left my notebook on the seat. The person who found it turned out to work for a publisher. For five years I did both jobs, and I would advise anyone to do the same: never jump until you know there is water in the pool. Engineers are trained to ask what will happen if something breaks, and that is exactly how a good plot works. The part I still can’t stand is talking about myself in front of an audience.
+@ Patrick
+Everyone warned me about the pay and the paperwork, and they were right on both counts. Nobody warned me about the noise. I had run a restaurant kitchen for twelve years, so I assumed that controlling thirty children would be simple. After my first day as a teacher, I sat in the car and seriously considered driving back to the restaurant to ask for my old job. A colleague saved me. She came into my classroom every Friday, watched, and gave me one piece of advice, never more. I see my own children in the evenings now, which is the reason I changed in the first place.
+q C | got an opportunity because of something they had lost? | 笔记本落在座位上，捡到的人在出版社工作。
+q B | was not encouraged to think about life after their first career? | everybody had told me I wouldn’t need to。
+q A | said no to a more important position? | 公司给她升职，她交了辞职信。
+q C | recommends keeping one job while trying another? | For five years I did both jobs, and I would advise anyone to do the same.
+q D | expected the new job to be easier than it was? | I assumed that controlling thirty children would be simple.
+q B | is still known for what they did in the past? | 病人还认得他，总想聊某个进球。
+q A | upset their family by changing jobs? | My parents have only just forgiven me.
+q D | wanted to spend more time at home? | 晚上能见到孩子，这是换工作的原因。
+q C | still hates one part of the new job? | The part I still can’t stand 是当众讲自己。
+q D | was helped by regular suggestions from a colleague? | 同事每周五来听课，只给一条建议。
+
+== rm2 | B2 | 7 | match | How I really learned a language | 我到底是怎么学会的
+intro: 四个人讲自己学外语的办法。读的时候想一想，哪一种最像你。
+ask: 哪一个人……
+@ Nadia
+I learned Swedish from cooking programmes. They are perfect for beginners: the presenter says what she is doing while she is doing it, and she says it slowly, because the onions need time. I watched each episode three times, first with subtitles, then without, and finally with my eyes closed. After a year I could describe any dish in detail, but I couldn’t ask for directions to the station. When I finally got a job in Malmö, my colleagues found it very funny that I knew the word for “whisk” but not the word for “invoice”.
+@ Daniel
+I had studied Japanese at school for five years and never said a sentence I hadn’t prepared. Then I found Haruka online. Twice a week we talk for an hour, thirty minutes in each language, with a timer. The timer is important. Without it, we always slipped into English, because her English was better than my Japanese and neither of us wanted to be rude. We have spoken more than four hundred times, and I tell her things I don’t tell anyone else, although we have never been in the same country. I now dream in Japanese, usually about being late for our calls.
+@ Olga
+My teacher told me that I had no ear for languages, so I stopped going to her Portuguese classes and joined a choir instead. It was the best decision I ever made. When you sing, you have to copy every sound exactly, and nobody laughs if you get it wrong, because everyone is busy with their own part. I didn’t always understand what I was singing. That came later. Even today, when I’m not sure how to pronounce a word, I try to remember a song that has it in. I still couldn’t explain a single grammar rule to you.
+@ Yusuf
+People tell you that grammar is boring and that you should just listen and speak, like a baby. Well, I am forty-six, and I don’t have a baby’s free time. I bought one good German book and worked through it on the bus, ten minutes in the morning and ten in the evening, writing every mistake on a card. The cards went back into the pile until I stopped making those mistakes. It took fourteen months. When I arrived in Hamburg, I understood very little at first, because real people speak so fast. But I was never afraid of writing an email.
+q D | used a regular journey to study? | 每天在公交车上早晚各十分钟。
+q C | was discouraged by somebody who was supposed to help? | 老师说她没有语言天赋。
+q D | felt confident about writing before listening? | 一开始听不懂真人说话，但写邮件从来不怕。
+q A | learned words that were not very useful at work? | 知道“打蛋器”，不知道“发票”。
+q B | made a rule so that both languages were used equally? | 用计时器，每种语言三十分钟。
+q A | used the same material in several different ways? | 同一集看三遍：有字幕，没字幕，闭着眼睛。
+q B | has become close to somebody they have never met in person? | 说过四百多次话，但从来没在同一个国家。
+q D | kept a record of things they had got wrong? | 把每个错误写在卡片上。
+q C | uses music to remember how words sound? | 想一首有这个词的歌。
+q C | admits that they do not know the rules of the language? | couldn’t explain a single grammar rule。
+
+== rm3 | B2 | 7 | match | Somewhere different to sleep | 换个地方过夜
+intro: 四篇特别住处的评价。问题里的说法和原文不会用同样的词。
+ask: 哪一位评价者……
+@ The Lighthouse Rooms
+You reach the lighthouse on foot, along a path that disappears under the sea twice a day, so check the times before you set off. We didn’t, and spent three hours in the café on the other side. It was worth the wait. Our round bedroom had windows on every side, and the owners, who live downstairs, left fresh bread outside the door each morning. There is no television, and they are proud of it. The only thing I would change is the stairs: there are 126 of them, and our room was at the top. Bring a small bag.
+@ Carriage 9
+Sleeping in an old railway carriage sounds romantic, and for the first hour it was. The wooden walls and brass lamps are original, and our children ran up and down the corridor pretending to check tickets. Then the heating stopped. The owner was kind and brought us extra blankets, but it was November, and we all ended up in one bed. The website says that the carriage is “ideal all year round”, which is simply not true. Go in summer and you will love it. We have already booked again for July.
+@ The Quiet House
+Guests are asked not to speak between nine in the evening and nine in the morning. I had expected to hate it; my wife had booked it as a present. By the second evening I had read an entire book for the first time in years. The food is simple, everyone helps with the washing-up, and your phone stays in a box at reception unless you have a good reason. It isn’t cheap, considering that you are paying for what isn’t there. Still, I came home feeling as if I had been away for a month.
+@ Treetop Cabin 4
+If you are afraid of heights, look elsewhere: the cabin is eleven metres above the ground, and it moves when the wind blows. The photographs on the website don’t do it justice. We were woken by squirrels on the roof and had breakfast at the same level as the birds. Everything we needed was there, down to a pair of binoculars and a notebook in which earlier guests had written what they had seen. The nearest shop is an hour’s walk away. Nobody told us that, so we lived on biscuits for two days and laughed about it later.
+q B | thinks the advertising is misleading? | 网站说全年都合适，which is simply not true。
+q C | enjoyed something they had not been looking forward to? | I had expected to hate it。
+q A | arrived later than planned because of their own mistake? | 没查潮水时间，在咖啡馆等了三小时。
+q D | found the place even better than it looked in pictures? | The photographs don’t do it justice：照片没拍出它的好。
+q D | had to manage without proper meals? | 两天只吃饼干。
+q A | complains about the amount of climbing? | 126 级楼梯，房间在最上面。
+q B | plans to return at a different time of year? | 已经订了七月。
+q C | was expected to do some of the work? | everyone helps with the washing-up。
+q D | liked something that other guests had left behind? | 以前的客人写的观察笔记。
+q C | thinks the place is rather expensive? | It isn’t cheap。
+
+== rc1 | C1 | 6 | cross | Tourism and the city | 旅游和城市
+intro: 四位专家谈城市旅游。这一题考的是比较观点：先弄清每个人对同一件事的态度。
+ask: 哪一位专家……
+@ Dr Elena Marsh
+Supporters of mass tourism like to quote the total amount that visitors spend, but the total tells us little. Most of it ends up with airlines, international hotel chains and the owners of a few well-placed buildings. What residents notice is that their neighbourhood has changed its purpose. A spring festival that once belonged to a single parish is now performed four times a week, with a ticket price and a commentary in English. Meanwhile, flats that used to house families are let by the night, which is the chief reason why young people are leaving the centre. None of this is inevitable. Cities that have put a firm limit on cruise ships and hotel beds have seen the pressure fall within two or three seasons.
+@ Professor Ian Whitlock
+It has become fashionable to describe tourists as an invading army. Yet walk down any street in the old town and count the people whose wages depend on them: not only waiters and guides, but plumbers, translators, bakers and taxi drivers. Few industries spread their income so widely. Nor is it true that visitors destroy what they come to see. In several regions, crafts and songs that were close to disappearing have survived precisely because outsiders showed an interest. I do accept that the rapid growth of holiday apartments has pushed rents up, and this needs to be regulated. But putting a ceiling on arrivals is a blunt tool. The crowds simply move to the next town along the coast, which is usually less prepared for them.
+@ Dr Samira Haddad
+The question is not whether a city earns money from its visitors but who receives it, and the answer is depressingly few people. Wages in hotels and restaurants remain among the lowest in the economy, while profits leave the country. The harm done by holiday lets is equally plain: each one is a home that somebody else cannot rent. Where I differ from some of my colleagues is on culture. Dances that my grandmother’s generation had almost abandoned are being taught in schools again, because there is an audience for them. As for quotas, I have studied them in three cities and found little to recommend them. Numbers fall at the gate where they are counted and rise everywhere else.
+@ Dr Viktor Lindqvist
+Holiday flats make an easy target, but the evidence against them is weaker than the headlines suggest. Rents have climbed just as steeply in cities that hardly any tourists visit; the real cause is that we stopped building. There are better reasons to worry about tourism. The income it brings is concentrated in remarkably few hands, while the rest of the population pays for the extra cleaning, policing and transport. Worse, local customs are slowly being reshaped to suit an audience that will be gone by Sunday. Fortunately, this is a problem with a known remedy. Where timed tickets and daily maximums have been introduced, residents report that they have begun to use their own squares again.
+q B | has a different opinion from the others about how widely the income from tourism is shared? | B 说很少有行业把收入分得这么广；A、C、D 都说只有少数人拿到钱。
+q C | shares B’s opinion about what tourism does to local traditions? | B 和 C 都说传统因为有观众才活下来；A 和 D 说传统变了味。
+q A | agrees with D about whether it is useful to limit the number of visitors? | A 和 D 都说限制有效；B 和 C 说人只是换了地方。
+q D | has a different opinion from the others about the effect of holiday flats on housing? | D 说真正的原因是不再盖房；另外三人都认为短租推高了房租。
+
+== rc2 | C1 | 6 | cross | A four-day week | 一周上四天班
+intro: 四位作者谈一周工作四天。列一张小表：产出、行业、健康、政府，四个人各是什么态度。
+ask: 哪一位作者……
+@ Rosalind Kerr
+Having followed more than thirty companies through the change, I have stopped arguing about output: with fewer meetings and clearer priorities, the work gets done. My concern is what happens to the people who do it. Five days of tasks are squeezed into four, lunch is eaten at the keyboard, and the extra day is spent recovering rather than living. Nor should we pretend that the model travels well. It suits offices. A hospital ward or a bakery cannot simply close on Fridays. For that reason alone I would be wary of politicians who want to impose it. Firms know their own business, and those that gain from a shorter week will adopt it without being told.
+@ Matteo Ferri
+The forty-hour week was once dismissed as an impossible dream, and it became normal only because the law insisted on it. The same will be true of thirty-two hours. Left to themselves, most employers will admire the idea and do nothing. We already know that results do not suffer, since trial after trial has reported steady or rising output. We also know that staff sleep better, take less sick leave and see more of their children. The usual objection is that nurses, drivers and shop assistants cannot be included. But this confuses the worker with the workplace. A clinic can open six days a week while each member of staff works four; it is a matter of organising shifts.
+@ Hannele Virtanen
+I would love to believe that we can work a fifth less and produce the same. The trials that claim to prove it, however, were carried out by volunteers, over a few months, with journalists watching. Over several years I would expect output to slip. That does not mean the idea should be abandoned. A healthier and less exhausted workforce is worth paying for, and the improvements in well-being are too consistent to ignore. Nor do I see why it should be reserved for people with laptops: with careful planning, factories and care homes could benefit too. But if there is a price, those who pay it should decide. This is a matter for negotiation between employers and staff, not for parliament.
+@ Joseph Adeyemi
+What strikes me about the debate is how often it ignores the obvious. Tired people make mistakes. Give them a third day of rest and they return sharper, calmer and less likely to fall ill, which is why companies that have shortened the week have not seen their results decline. The harder question is fairness. In some occupations, from emergency medicine to farming, the hours simply cannot be cut in this way, and it would be dishonest to promise otherwise. Precisely because the benefits will be unequal, the state cannot stand aside. We need legislation that guarantees the right to shorter hours where this is possible and compensation where it is not.
+q C | has a different opinion from the others about whether a shorter week affects how much work is done? | C 认为时间长了产出会下降；另外三人都说不受影响。
+q D | shares A’s opinion about whether a shorter week would suit every kind of job? | A 和 D 都说有些行业做不到；B 和 C 说安排好就可以。
+q B | takes a similar view to D about the role of government? | B 和 D 都要立法；A 和 C 说应该由公司和员工自己决定。
+q A | has a different opinion from the others about how a shorter week affects employees’ health? | A 担心五天的活挤进四天；另外三人都说员工更健康。
+
+== rp1 | C1 | 7 | gapped | Listening to ice | 听冰的人
+When Aurelio Bassi tells people what he does for a living, they tend to assume that they have misheard. He records glaciers. More precisely, he lowers microphones into cracks in the ice, sits down on a folding chair and waits, sometimes for nine or ten hours, for something to happen.
+[1]
+The comparison is typical of a man who came to the mountains by way of the city. Bassi spent the first half of his career as a sound engineer in Turin, recording dance music in windowless rooms. He was good at it, well paid and, by his own account, bored to tears.
+[2]
+What he heard the next morning made him miss his train home. Behind the wind there was a second sound, low and regular, like somebody breathing in the next room. It took him two days to work out that it was coming from the glacier above the hut. Within a year he had sold his studio.
+[3]
+It was a doctoral student, Ingrid Solheim, who found an answer to that question. Going through hundreds of hours of Bassi’s recordings, she noticed that the clicks came faster in the days before a large block broke away. A satellite can tell you that a piece of ice has fallen. The sound, it seemed, could tell you that it was about to.
+[4]
+A warning system of this kind is now being tested on two glaciers. Twelve microphones send their signals to a computer in the valley, which has been taught to recognise the patterns Solheim described. Bassi, who distrusts computers, goes up every fortnight to listen for himself. So far, he says with some satisfaction, they have agreed on everything.
+[5]
+Reactions to these evenings vary. Some people fall asleep; a few walk out. Others stay in their seats long after the lights have come on. After a performance in Oslo, an elderly woman took Bassi’s hand and told him that it had sounded exactly like her husband’s last night in hospital.
+[6]
+Perhaps that is why he refuses to call his archive a collection of music. He prefers the word “portraits”. Next spring he will return to the hut where it all began, with better microphones and the same chair. “A portrait does not save anybody,” he says. “But at least you can say that somebody was paying attention.”
+1> What usually happens is a great deal. To the untrained ear a glacier is silent, but through Bassi’s headphones it clicks, groans and sings. Air trapped for thousands of years escapes in tiny bursts. Somewhere far below, water runs over stone. “People think of ice as dead,” he says. “It is about as dead as a railway station.” | 接住 something to happen；后面的 The comparison 指火车站这个比喻。
+2> The turning point came during a holiday he had not wanted to take. His sister, worried about his health, had dragged him to a hut high in the Aosta Valley. Unable to sleep, he hung a cheap microphone out of the window, more out of habit than curiosity, and pressed “record”. | 从厌倦到转折；后面 What he heard the next morning 接录音，the hut 也在这里第一次出现。
+3> Not everyone shared his enthusiasm. His former partners thought he had lost his mind, and the scientists to whom he wrote long letters were politely sceptical. What use, they asked, were beautiful noises? Satellites could already measure every centimetre that the ice moved. | 后面的 that question 指 What use...，A satellite can tell you 也接着这里说。
+4> The implications were obvious to anyone who lived below. In the villages of the upper valley, people still talk about the summer when a wall of ice and water destroyed eleven houses in four minutes. Half a day’s notice would have given everyone time to leave. | 声音能预告崩塌，所以能救人；后面 A warning system of this kind 接 notice。
+5> That is not to say that he regards himself as a scientist. For some years he has also been turning his recordings into concerts, held in total darkness in churches and empty factories. There are no instruments and no explanations. The audience simply sits and listens to forty minutes of a glacier’s day. | 后面 these evenings 指这些音乐会。
+6> He has never forgotten that remark, because it put into words something he had been avoiding. The recordings he made fifteen years ago cannot be made again. Two of the places where he first set down his chair are now bare rock, and the sounds that came from them exist only on a hard disk in his kitchen. | that remark 指老太太的话；后面 Perhaps that is why 接“再也录不到了”。
+x> Fortunately, the equipment he uses today is far more reliable. Batteries that once lasted an hour in the cold now survive for a week, and the microphones are no bigger than a coin. He can carry everything he needs, including the chair, in a single rucksack. | 讲设备的一段，前后都接不上：没有一处在说设备不可靠。
+
+== rp2 | C1 | 7 | gapped | The bookshop nobody needed | 没人需要的书店
+The ferry to Skarra runs on Tuesdays and Fridays, weather permitting, and the weather frequently does not permit. The island has ninety-four inhabitants, one road and, according to official figures, no shop of any kind. The official figures are wrong. At the far end of the road, in a building that used to store fishing nets, there are eleven thousand books.
+[1]
+The idea of a bookshop came from a mistake. Meaning to buy a few novels for the long evenings, she made an offer for what she believed was a single box at an auction on the mainland. A fortnight later, a lorry drove off the ferry with two hundred and sixty of them.
+[2]
+They did not, however, buy anything, and this is the part that visiting journalists find hardest to understand. On an island where everyone knows everyone, selling a neighbour something you have got for next to nothing feels wrong. So Tennant invented a different system.
+[3]
+Economists who have heard about the arrangement tend to point out that it cannot possibly work. Some people will always take more than they give. Tennant, who spent twenty years checking other people’s figures, is perfectly aware of this, and has a simple reply.
+[4]
+What she has now is difficult to define. On winter afternoons it is the only warm room on the island with its lights on. The doctor sees patients there when the road is flooded. Two couples have met between the shelves, and one of them held their wedding there, with the guests sitting on piles of encyclopaedias.
+[5]
+Tennant’s solution was characteristically direct. Visitors are still welcome, but they may take only one book, and they must read the first chapter aloud to whoever happens to be in the room. Most are horrified. A surprising number, she has noticed, stay for the second chapter.
+[6]
+I have thought about that comment often since. It was the most honest review I have ever heard, and he had charged me nothing for it. When the ferry finally came, three days late, I found that I had left my return ticket behind as a bookmark. I have a feeling I will have to go back and fetch it.
+1> They belong to Moira Tennant, a former accountant who arrived on the island eight years ago for what was supposed to be a weekend. She had never run a business, had no family there and did not, she admits, even read very much. What she had was a small inheritance and a strong dislike of her office. | They 指那一万一千本书；后面的 she 要先有人介绍。
+2> Her neighbours were amused, then curious. They helped her carry the boxes out of the rain and into the only dry building available, and since it seemed foolish to unpack a whole library just to read three novels, somebody suggested putting up shelves. By the end of that month people had begun to drop in. | the boxes 接 260 箱；后面 They did not buy anything 的 They 指来串门的人。
+3> It works like this. You take a book, and in return you leave something: a jar of jam, an hour’s work in the garden, another book. Nothing is written down. One man has been reading his way through the history section for five years and pays, every spring, by painting the door. | It 指 system；后面 the arrangement 指这个办法。
+4> “Of course they do,” she says. “My sister’s children have never paid me a penny either.” In her view, keeping accounts is what you do with people you do not trust. The moment she started counting jars of jam, she would have a shop instead of whatever it is she has now. | they do 回答 take more than they give；后面 What she has now 重复了最后一句。
+5> Success has brought problems of its own. After a short film about the place was watched several million times, visitors started to arrive with suitcases, hoping to fill them with bargains. For one alarming summer, more books left the island than came in, and the islanders stopped visiting because there was nowhere to sit. | 后面 Tennant’s solution 说明前面要有一个问题。
+6> I was no exception. The novel I chose turned out to be about a shipwreck, and my audience consisted of a retired fisherman and a dog. When I had finished, the fisherman thought for a while and said that the author had clearly never been in a boat. | no exception 接 Most are horrified；后面 that comment 和 he 指渔夫的话。
+x> The ferry company has since offered to build her a proper shop near the harbour. It would have a café, a car park and a card machine, and it would be open throughout the year. The plans are still lying on the counter, where they are used for wrapping up fish. | 看起来适合第 5 空，但它不是问题，后面的 solution 就没了着落。
+
+== rl1 | C1 | 8 | match | It didn’t work | 没有成功
+intro: 四个人讲一次失败。C1 的问题会换一种说法，留意语气和言外之意。
+ask: 哪一段的作者……
+@ The architect
+The first building I was allowed to design on my own was a small library, and it leaked. It didn’t drip; it poured. I had been so taken with the idea of a flat glass roof that I had brushed aside the engineer’s doubts, and when the local paper printed a photograph of a child reading under an umbrella, I wanted to leave the country. What saved me was the librarian. Instead of complaining, she rang me every time it rained to tell me exactly where the water was coming in, and over one winter we traced the fault together. I still use glass, but I have learned to treat the most cautious person in the room as the most valuable. The library, incidentally, has kept one of the buckets. It stands in the entrance hall, with a small brass plate on it bearing my name.
+@ The mountain guide
+We turned back two hundred metres below the summit. The clients had saved for years, the sky was blue and I couldn’t give them a reason that sounded like one. Something about the snow was wrong, that was all. They didn’t speak to me on the way down, and one of them demanded his money back. Nothing happened on the mountain that day. No avalanche came along to prove me right, and I would be lying if I said that it didn’t bother me. People love stories in which the careful person is rewarded. In my profession, if you do your job properly, there is no story at all. I have made my peace with that, more or less. I gave the man his money, though I was under no obligation to.
+@ The translator
+For eleven years a mistake of mine sat in a best-selling novel without anybody noticing. The heroine, who in the original is allergic to nuts, was in my version crazy about them, which makes her death in chapter nineteen rather puzzling. A schoolgirl in Porto finally wrote to point it out. My first instinct, I’m ashamed to say, was to look for a way of blaming the editor. Then I wrote back to thank her, and we have been exchanging letters ever since; she is studying languages now. The error was corrected in the next edition. Oddly enough, I rather miss it. It reminded me that thousands of readers had met a small absurdity and had assumed that the fault must be their own.
+@ The game designer
+I’m suspicious of the way my industry talks about failure. “Fail fast, fail often” looks wonderful on a wall, but it tends to be said by people who can afford it. When our first game sank, four of us lost our savings, and one lost his marriage. I don’t consider that a valuable lesson. I consider it a disaster, from which we happened to recover. What I would say is that it changed the order in which I do things. These days I show people the worst version of an idea as early as I can, while it is still cheap to be wrong. And I keep a list of projects I have abandoned, which is far longer than the list of those I’ve finished. New staff are given it on their first day.
+q C | describes being tempted to hold somebody else responsible? | My first instinct 是怪编辑。
+q D | questions a fashionable attitude to failure? | 对行业口号 Fail fast, fail often 表示怀疑。
+q A | regrets having ignored a colleague’s concerns? | brushed aside the engineer’s doubts，后来学会重视最谨慎的人。
+q B | admits to being troubled by a lack of proof? | 没有雪崩来证明他是对的，心里过不去。
+q C | mentions a lasting contact that began with an error? | 和那个女学生一直通信到现在。
+q D | explains how they now test ideas at an earlier stage? | 尽早把最差的版本拿给人看。
+q A | describes a reminder of their mistake being put on display? | 门厅里放着刻了他名字的水桶。
+q B | did something that nobody could have required them to do? | 退了钱，though I was under no obligation to。
+q B | suggests that good work in their field tends to go unnoticed? | if you do your job properly, there is no story at all。
+q D | mentions what a failure cost the people involved? | 四个人赔光积蓄，一个人离了婚。
+
+== rl2 | C1 | 8 | match | Where is home? | 哪里是家
+intro: 四个人谈“家”。有些答案藏在一句玩笑或者一个细节里。
+ask: 哪一段的作者……
+@ Leila
+I was eight when we left, old enough to remember the smell of the stairs and too young to have been asked. For years I told anyone who would listen that I was going back. I kept my watch on the old time until I was fourteen. When I finally returned, at thirty, I couldn’t find the street, and a taxi driver complimented me on how well I spoke my own language. I laughed, and then I sat in the hotel and cried. It was a relief, oddly. I had spent more than twenty years being loyal to a place that no longer existed, and now I was free to notice where I actually was. My children find the whole subject tedious. Home, for them, is wherever the charger is.
+@ Marek
+Everybody told me that going back would be hard; nobody told me why. I had expected the bureaucracy, the prices and the weather. What I hadn’t foreseen was that people would treat the twenty years I’d spent away as a kind of long holiday. Friends I had known since childhood would listen politely for a minute or so and then return to a conversation that had been going on without me. I don’t hold it against them. I had been just as incurious about their lives. In the end I made friends with other people who had returned, and we meet once a month to complain. It’s a strange sort of club: we have nothing in common except the places we miss.
+@ Aiko
+I’ve moved eleven times, and I’ve got it down to an art. I unpack the kitchen first, learn the name of the person who runs the nearest café, and never, ever compare. Comparing is fatal. People feel sorry for me when they hear the number, and I used to resent it until I understood that they were really talking about themselves and what they would lose. I do pay a price. I’m good at beginnings and hopeless at everything that comes after; I’ve never seen a tree I planted grow taller than me. My employer has offered me a permanent post in Lyon. I’ve had the letter on my desk for three weeks, and I notice that I’ve bought a tree.
+@ Sean
+I was born in the house I live in, and I’m used to being looked at as though this were a medical condition. Visitors ask whether I’ve never wanted to see the world, as if the world were somewhere else. In my lifetime the school has closed, the factory has become flats, and half of my neighbours speak languages I can’t identify. I haven’t moved an inch, and I live in a completely different place. I won’t pretend that staying was a decision; my father fell ill, and then it was simply Tuesday, for forty years. But I have come to think that staying takes a certain skill. You have to keep seeing what’s in front of you after it has stopped being new.
+q B | admits to having shown the same lack of interest as other people? | I had been just as incurious about their lives。
+q C | describes a routine for settling in quickly? | 先拆厨房的箱子，认识最近的咖啡馆老板，绝不比较。
+q A | found that a disappointment set them free? | 找不到老街反而 a relief，now I was free。
+q D | suggests that a place can change even if a person does not move? | I haven’t moved an inch, and I live in a completely different place。
+q C | sees other people’s sympathy as a sign of something else? | 他们其实在说自己会失去什么。
+q A | kept up a habit that connected them to the past? | 手表一直保持老家的时间，到十四岁。
+q D | says that circumstances, rather than a choice, shaped their life? | 父亲生病，留下来不是一个决定。
+q B | found company among people in a similar situation? | 和其他回国的人每月聚一次。
+q C | hints that they may be about to live differently? | 收到长期职位的信，还买了一棵树。
+q D | objects to something that visitors take for granted? | as if the world were somewhere else：好像世界在别处。
