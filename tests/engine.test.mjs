@@ -43,6 +43,29 @@ ok('light weeks, checkpoint week, exam day', () => { dates.setToday('2027-01-12'
 ok('widget forecast covers 14 days', () => { dates.setToday('2027-02-22'); const a = route.ahead(14); assert.equal(a.length, 14); assert.ok(a.every(x => x.names.length && x.mins >= 0)); });
 ok('every day of the year has a route', () => { store.reset(); for (let d = '2026-12-23'; d <= '2027-12-31'; d = dates.addDays(d, 1)) { dates.setToday(d); const s = route.stops(); assert.ok(s.length, d); assert.ok(s.every(x => x.name && (x.desc || x.en || x.kind === 'grammar')), d + JSON.stringify(s)); } });
 
+/* the drama moves on whatever kind of day you choose */
+const ears = await A('ears.js');
+const live = (from, n, mode, each = () => {}) => { store.reset(); const out = []; for (let i = 0; i < n; i++) { const d = dates.addDays(from, i); dates.setToday(d); if (mode !== 'full') route.setMode(typeof mode === 'function' ? mode(i) : mode); each(d, i); const st = route.stops(); out.push({ d, type: route.plan().type, st }); st.forEach(s => route.complete(s.id)); } return out; };
+const story = () => [store.S.story.ep, store.S.story.stage];
+ok('the first day starts the drama, whatever the weekday', () => { for (let i = 0; i < 7; i++) { const d = dates.addDays('2027-02-01', i); store.reset(); dates.setToday(d); assert.equal(route.plan().type, 'new', d); assert.equal(route.plan().ep, 1); } store.reset(); dates.setToday('2026-12-24'); assert.deepEqual([route.plan().type, route.plan().hear], ['light', 'listen']); });
+ok('ten-minute days: listen, then the script, then shadowing; never an unheard episode "again"', () => {
+  const log = live('2027-02-01', 28, 'ten'), names = log.map(x => x.st.filter(s => s.id !== 'recall').map(s => s.name).join()); const got = new Set();
+  log.forEach((x, i) => { const n = +(names[i].match(/\d+/) || [0])[0]; if (/重听/.test(names[i])) assert.ok(got.has(n), x.d + ' ' + names[i]); if (/听第/.test(names[i])) got.add(n); assert.ok(x.st.length <= 2); });
+  assert.deepEqual(names.slice(0, 5), ['听第 1 集', '精听', '重听第 1 集', '听第 2 集', '精听']); assert.ok(story()[0] >= 6, 'after four weeks: episode ' + story());
+});
+ok('ears-only every day moves two episodes a week', () => { const log = live('2027-02-01', 14, 'ears'); assert.deepEqual(log.slice(0, 7).map(x => x.type), ['new', 'second', 'grammar', 'new', 'second', 'task', 'real']); assert.deepEqual(story(), [5, 0]); });
+ok('an episode heard once is finished by an ears-only grammar day', () => { live('2027-02-01', 3, i => i === 1 ? 'five' : 'ears'); assert.deepEqual(story(), [2, 0]); assert.equal(route.dayType('2027-02-04'), 'new'); });
+ok('review-only days leave the drama where it is', () => { live('2027-02-01', 7, 'five'); assert.deepEqual(story(), [1, 0]); });
+ok('light weeks move slowly and never play one episode more than twice', () => { const n = {}; live('2026-12-24', 14, 'full', () => { const e = route.plan().ep; n[e] = (n[e] || 0) + 1; }); assert.ok(Object.keys(n).length >= 4, JSON.stringify(n)); store.reset(); const m = {}; live('2027-01-11', 14, 'full', () => { const e = route.plan().ep; m[e] = (m[e] || 0) + 1; }); assert.ok(Object.values(m).every(x => x <= 4), JSON.stringify(m)); });
+ok('the forecast on the widget is what really happens', () => { for (const [from, mode] of [['2026-12-23', 'full'], ['2027-01-20', 'full'], ['2027-02-01', 'ten'], ['2027-02-03', 'full'], ['2027-03-10', 'ears'], ['2027-07-20', 'full']]) {
+  store.reset(); dates.setToday(from); if (mode !== 'full') route.setMode(mode); const said = route.ahead(14).map(x => x.type + x.ep), real = []; for (let i = 0; i < 14; i++) { dates.setToday(dates.addDays(from, i)); const p = route.plan(); real.push(p.type + p.ep); route.stops().forEach(s => route.complete(s.id)); } assert.deepEqual(real, said, from + ' ' + mode); } });
+ok('ears-only lesson: real length, right kind, nothing repeated', () => {
+  store.reset(); const mins = []; for (let i = 0, d = '2027-02-01'; i < 42; i++, d = dates.addDays(d, 1)) {
+    dates.setToday(d); route.setMode('ears'); const s = ears.script(), p = route.plan(); mins.push(s.dur / 60); assert.equal(s.kind, { new: 'new', second: 'second', grammar: 'mixed', task: 'mixed', real: 'mixed' }[p.type], d); assert.ok(s.dur / 60 < 19.5, d + ' ' + s.dur / 60); assert.equal(route.earsMinutes(), Math.round(s.dur / 60)); assert.equal(new Set([s.ep, ...s.old]).size, 1 + s.old.length); assert.equal(new Set([...s.asked, ...s.fresh]).size, s.asked.length + s.fresh.length);
+    s.asked.forEach((id, k) => cards.grade(id, k % 8 ? 3 : 1)); s.fresh.forEach(id => store.S.cards[id] || cards.grade(id, 3)); route.stops().forEach(x => route.complete(x.id)); [s.ep, ...s.old].forEach(m => { store.S.story.done[m].r = d; }); }
+  assert.ok(mins[0] > 9, 'first day ' + mins[0]); assert.ok(mins.slice(10).every(x => x > 14), 'from the second week: ' + mins.slice(10).map(x => x.toFixed(1)).join(' '));
+});
+
 ok('version 1 data converts without losing anything', () => {
   dates.setToday('2026-12-23');
   const v1 = { v: 1, created: '2026-12-05', lastSeen: '2026-12-22', freezes: 1, settings: { route: 'c1', exams: [{ id: 'b2', name: 'B2 First', level: 'B2', date: '2027-07-29', on: true, note: 'x' }], light: [], newPerDay: 12, remind: { on: true, time: '21:15' }, commute: '07:55', voice: '', rate: 0.95, haptics: false, autoSpeak: false, guardianKey: 'k', uiHints: {}, widget: { linked: true, at: 5 } },

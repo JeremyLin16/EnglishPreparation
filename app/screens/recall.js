@@ -53,7 +53,7 @@ function Card({ c, m, open, intro, fly, onTap, onYes, onNo }) {
     const up = () => { g.removeEventListener('pointermove', move); g.removeEventListener('pointerup', up); g.removeEventListener('pointercancel', up); if (!on) { if (st.x) put(0); return; } const v = t.v, end = st.x + project(v); if (Math.abs(end) > 130 && Math.sign(end) === Math.sign(st.x)) { buzz(end > 0 ? 10 : [8, 40, 8]); out(Math.sign(end), v, end > 0 ? onYes : onNo); } else st.a = spring(st.x, 0, { v, damping: 0.8, response: 0.34, step: put }); };
     g.addEventListener('pointermove', move); g.addEventListener('pointerup', up); g.addEventListener('pointercancel', up);
   };
-  return html`<div class="card" ref=${el} onPointerDown=${down} onClick=${e => { if (!st.moved && !e.target.closest('button')) onTap(); }}>${!intro && html`<span class="verdict y">想起来了</span><span class="verdict n">没想起来</span>`}<${Face} c=${c} m=${m} open=${open} /></div>`;
+  return html`<div class="card" ref=${el} onPointerDown=${down} onClick=${e => { if (!st.moved && !e.target.closest('button')) onTap(); }}>${!intro && html`<span class="verdict y" aria-hidden="true">想起来了</span><span class="verdict n" aria-hidden="true">没想起来</span>`}<${Face} c=${c} m=${m} open=${open} /></div>`;
 }
 
 const Voice = ({ c, x = 'ex', label }) => html`<${Sound} clip=${c.audio && c.audio[x]} text=${x === 'ex' ? c.ex : c.term} label=${label} />`;

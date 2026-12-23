@@ -64,7 +64,7 @@ function Shorter({ close }) {
   return html`<p class="quiet">短线也算一天，连续天数照样加一。</p><div class="rows" style="margin-top:14px">
     <${Row} icon="line" a="完整线路" b=${`${stops().length} 站`} v=${`${full} 分钟`} onClick=${() => close()} />
     <${Row} icon="phones" a="只用耳朵听" b="锁屏也能播，走路、挤地铁都行" v=${`${earsMinutes()} 分钟`} onClick=${() => pick('ears', '/ears?stop=ears')} />
-    ${p.type !== 'light' && html`<${Row} icon="clock" a="短线" b=${p.type === 'new' ? '复习，再听新的一集' : p.type === 'second' ? '复习，再跟读' : '复习，再听一遍旧的'} v="10 分钟" onClick=${() => pick('ten')} />`}
+    ${p.type !== 'light' && html`<${Row} icon="clock" a="短线" b=${p.type === 'new' ? (p.half ? '复习，再精听昨天那集' : '复习，再听新的一集') : p.type === 'second' ? '复习，再跟读' : '复习，再听一遍旧的'} v="10 分钟" onClick=${() => pick('ten')} />`}
     <${Row} icon="layers" a="只复习" b="只看到期的短语" v="5 分钟" onClick=${() => pick('five', '/recall?stop=recall')} /></div>`;
 }
 function Arrived({ close }) {

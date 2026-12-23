@@ -75,9 +75,13 @@ const THEME = { field: ['#a3c1ad', '#153129'], page: ['#ffffff', '#000000'], was
 export const dark = () => S.settings.theme === 'dark' || (S.settings.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
 let tone = 'page';
 export function paint(t = tone) { tone = t; const d = dark(); document.documentElement.dataset.theme = d ? 'dark' : 'light'; const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = THEME[t][d ? 1 : 0]; }
+let screens = 0;
 export function Screen({ tone: t = 'page', cls = '', children }) {
-  const ref = useRef();
-  useLayoutEffect(() => { paint(t); document.body.style.background = t === 'wash' || (t === 'field' && cls === 'session') ? `var(--${t})` : ''; scrollTo(0, nav.dir === 'back' ? nav.scroll[nav.i] || 0 : 0); const el = ref.current.querySelector('h1'); if (nav.key && el) { el.tabIndex = -1; el.focus({ preventScroll: true }); } }, []);
+  const ref = useRef(), last = useRef();
+  /* when the button you pressed goes away (answer shown, next question), a keyboard or screen reader stays in the content */
+  useLayoutEffect(() => { const f = e => { last.current = e.target; }; ref.current.addEventListener('focusin', f); }, []);
+  useEffect(() => { const e = last.current; if (!e || (e.isConnected && !e.disabled) || sheets.length || document.activeElement !== document.body) return; last.current = null; const m = ref.current.querySelector('main'); if (m) { if (!m.hasAttribute('tabindex')) m.tabIndex = -1; m.focus({ preventScroll: true }); } });
+  useLayoutEffect(() => { paint(t); document.body.style.background = t === 'wash' || (t === 'field' && cls === 'session') ? `var(--${t})` : ''; scrollTo(0, nav.dir === 'back' ? nav.scroll[nav.i] || 0 : 0); const el = ref.current.querySelector('h1'); if ((nav.key || screens++) && el) { el.tabIndex = -1; el.focus({ preventScroll: true }); } }, []);
   return html`<div ref=${ref} class=${`screen ${nav.dir} t-${t} ${cls}`}>${children}</div>`;
 }
 /* a page inside a tab: back button, title that moves into the bar when you scroll */
@@ -109,7 +113,7 @@ function Sheet({ s }) {
   const run = (to, o = {}) => { if (m.current.a) m.current.a.stop(); m.current.a = spring(m.current.y, to, { step: put, ...o }); };
   useLayoutEffect(() => {
     put(el.current.offsetHeight); run(0, { response: 0.36 }); el.current.focus({ preventScroll: true });
-    s.out = () => { run(el.current ? el.current.offsetHeight + 20 : 0, { v: m.current.v || 0, response: 0.3, done: () => { shown = shown.filter(x => x !== s); drawSheets(); if (!shown.length && opener && opener.isConnected) opener.focus({ preventScroll: true }); } }); };
+    s.out = () => { run(el.current ? el.current.offsetHeight + 20 : 0, { v: m.current.v || 0, response: 0.3, done: () => { shown = shown.filter(x => x !== s); drawSheets(); if (!shown.length && opener && opener.isConnected) { document.getElementById('app').inert = false; opener.focus({ preventScroll: true }); } } }); };
   }, []);
   const down = e => { if (e.target.closest('button')) return; const t = tracker(), y0 = e.clientY - m.current.y; if (m.current.a) m.current.a.stop(); const g = e.currentTarget; g.setPointerCapture(e.pointerId); t.add(e.clientY);
     const move = x => { t.add(x.clientY); const y = x.clientY - y0; put(y < 0 ? y * 0.2 : y); };

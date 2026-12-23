@@ -2,9 +2,9 @@
    1. keeps the app itself for use without a network; an update downloads only the files that changed
    2. sends the daily reminder when Chrome wakes an installed web app (best effort)
    Audio is not handled here: the app keeps it in its own cache, "english-audio-1". */
-const CACHE = 'ed-2.0-39bfe38229';
+const CACHE = 'ed-2.0-12cac10869';
 const FILES = {
-  "app/app.css": "f30065a891",
+  "app/app.css": "bfad91e431",
   "app/audio.js": "a3e353f2eb",
   "app/cards.js": "b486da9273",
   "app/content.js": "e361c886dd",
@@ -17,24 +17,24 @@ const FILES = {
   "app/plan.js": "1f93b43d1e",
   "app/podcasts.js": "efbd03cceb",
   "app/remind.js": "9f9ac31ce9",
-  "app/route.js": "ff6b023ebd",
+  "app/route.js": "43fb419f1f",
   "app/screens/claude.js": "066b26de72",
   "app/screens/ears.js": "38e3358a87",
   "app/screens/episode.js": "f34ee72ddd",
-  "app/screens/exam.js": "4108f128f5",
+  "app/screens/exam.js": "5b8f41c1e0",
   "app/screens/library.js": "4d84ab5d0d",
   "app/screens/output.js": "0601a39ce7",
   "app/screens/pods.js": "4b75dd7f5e",
   "app/screens/practice.js": "b5a90210b1",
   "app/screens/progress.js": "27324e2dba",
   "app/screens/reading.js": "95bca9889a",
-  "app/screens/recall.js": "29c09e9706",
+  "app/screens/recall.js": "cb97fe3825",
   "app/screens/settings.js": "1ff3ab331b",
-  "app/screens/today.js": "f237ee0402",
+  "app/screens/today.js": "8f80ef8a25",
   "app/screens/words.js": "3672f42618",
   "app/speech.js": "88c5155996",
   "app/store.js": "6b68c2527c",
-  "app/ui.js": "b7d26f02c5",
+  "app/ui.js": "c180c5a173",
   "app/util.js": "260ab2e848",
   "app/version.js": "b7c7f73394",
   "data/cards.json": "17d11e8ffc",
