@@ -52,6 +52,6 @@ export async function search(term) { const r = await jsonp(`https://itunes.apple
 export function subscribe(p) { if (!show(p.id)) S.pod.subs.push(p); save(); }
 export function unsubscribe(id) { S.pod.subs = S.pod.subs.filter(p => p.id !== id); save(); }
 /* one episode to suggest: the one you started, else the newest you have not heard from a show at your level */
-export function suggest(lv = 'B2') { const order = lv === 'C1' ? ['witness', 'shortwave', 'ted', 'leftn', '6me'] : ['6me', 'leftn', 'lec', 'witness']; for (const id of order) { const c = cached(id), e = c && c.eps.find(x => !S.pod.done[x.id]); if (e) return { show: show(id), ep: e }; } return null; }
+export function suggest(lv = 'B2') { const order = lv === 'C1' ? ['witness', 'shortwave', 'ted', 'leftn', '6me'] : ['6me', 'leftn', 'lec', 'witness']; for (const id of order) { const sh = show(id), c = sh && cached(id), e = c && c.eps.find(x => !S.pod.done[x.id]); if (e) return { show: sh, ep: e }; } return null; }
 export const playerItem = (p, e, extra = {}) => ({ id: 'pod:' + e.id, kind: 'podcast', pid: e.id, title: e.t, sub: p.name, src: e.url, dur: e.dur, art: e.art || p.art || (cached(p.id) || {}).art || '', strand: 'in', from: S.pod.pos['pod:' + e.id] || S.pod.pos[e.id] || 0, show: { id: p.id, name: p.name }, ep: e, ...extra });
 export const heardEnough = e => { const h = S.pod.heard['pod:' + e.id] || S.pod.heard[e.id] || 0; return !!e.dur && h >= e.dur * 0.7; };

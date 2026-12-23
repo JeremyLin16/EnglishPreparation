@@ -16,7 +16,9 @@ CAST = {
 CARD_VOICES = ['bf_emma', 'bm_george', 'af_heart', 'bm_fable']   # accents rotate so no single voice becomes a crutch
 CUES = {
     'recall': '先复习。听到中文，马上用英语说出来。', 'listen': '新的一集。先完整听一遍，不用每个词都听懂。', 'phrases': '这一集的重点短语。',
-    'shadow': '跟读。听一句，跟着说一句。', 'again': '最后，再完整听一遍。', 'review_ep': '先重听上一集。', 'end': '到站了。打开手机，标出刚才没想起来的短语。',
+    'shadow': '跟读。听一句，跟着说一句。', 'again': '再完整听一遍。', 'quiz': '考考你。听到中文，说出刚才的短语。', 'fresh': '接下来，学几个新短语。',
+    'ask': '说一说。听完问题，用二十秒说出你的回答，再听示范。', 'sent': '跟读例句。听一句，跟着说一句。', 'last': '最后，再考一遍今天的新短语。',
+    'review_ep': '再听一集以前的。', 'end': '到站了。打开手机，标出刚才没想起来的短语。',
 }
 
 def tts_en(t):
@@ -26,9 +28,25 @@ def tts_en(t):
 def tts_term(t):
     t = re.sub(r'\(.*?\)', '', t).replace('...', ',').replace('…', ','); return re.sub(r'\s+,', ',', re.sub(r'\s+', ' ', t)).strip(' ,')
 
+# what the voice says where the printed meaning has a gap ("被……取代"): a prompt you only hear needs words in the gap
+SPOKEN = {
+    'topic:32': '对某样东西上瘾', 'topic:42': '从疾病或打击中恢复', 'topic:81': '和某人相处', 'phrasal:8': '从某件事中恢复过来', 'phrasal:33': '办理入住，或者值机', 'phrasal:36': '两个人吵翻了', 'phrasal:54': '达到期望', 'wfam:28': '允许，许可', 'wfam:31': '吸引别人', 's28:5': '查找资料',
+    'colloc:7': '对某件事负责', 'colloc:10': '对某件事有影响', 'colloc:34': '在某件事中起重要作用', 'acad:8': '超过，比另一个更重要', 'acad:32': '不但，而且', 'acad:34': '证明某件事合理',
+    'acad:43': '就某个方面而言', 'c1:18': '由几个部分组成', 'c1:38': '与某样东西相去甚远', 'c1:43': '以某件事为代价', 'c1:56': '为某件事铺平道路',
+    'fn:11': '我接受你的说法，但是', 'fn:17': '虽然某件事是事实', 'fn:21': '做某件事的原因', 'fn:31': '做某件事会是个好主意', 'fn:48': '我们先从某件事开始吧', 'fn:49': '你觉得某件事怎么样',
+    'fn:52': '这和某件事相呼应', 'fn:57': '你能告诉我某件事吗', 'fn:59': '如果您能做某件事，我将不胜感激', 'fn:67': '我会把它推荐给某一类人', 'fn:69': '根据某个故事改编',
+    's01:3': '只有，除了它什么也没有', 's04:7': '由某人决定', 's07:7': '是时候做某件事了', 's08:1': '一毕业就去做某件事', 's08:4': '被别的东西取代', 's08:6': '某人后来怎么样了',
+    's09:4': '分辨两者之间的区别', 's09:7': '早在某件事之前很久', 's11:1': '某件事一发生，就马上', 's13:3': '和某人闹翻', 's13:4': '收到某人的消息', 's14:1': '到某件事发生的时候',
+    's14:4': '尽管去做，可以随意', 's19:4': '取决于某件事，视情况而定', 's22:4': '沿路排满某样东西', 's23:0': '光是想到某件事，就', 's23:6': '就在那一刻，事情一发生就', 's24:0': '在某个地方有特殊地位',
+    's24:3': '如果我们做某件事，正式的倒装', 's24:5': '一次也没有，倒装', 's24:7': '不太算是，不擅长做某件事', 's27:1': '在去某个地方的路上', 's27:3': '比我想象的更怎么样', 's28:6': '一件事刚发生，另一件就来了，倒装',
+    's28:7': '任何我想的时候', 's29:0': '作为职业，靠某件事为生', 's29:2': '把一样东西变成另一样', 's29:4': '越怎么样，就越怎么样', 's30:1': '对某件事提出质疑', 's31:4': '需要被处理', 's32:0': '比以往任何时候都更怎么样',
+}
+SAY = {'栖息帝': '栖息地'}     # spelled by sound, because the voice reads the last character wrongly
 def tts_zh(t):
     t = t.split(' · ')[0]; t = re.sub(r'（.*?）', '', t); t = re.sub(r'[（）]', '', t); t = re.sub(r'…+|\.\.\.|-', '，', t).replace('/', '，').replace('；', '，')
-    t = re.sub(r'，+', '，', t).strip('， '); return t or '。'
+    t = re.sub(r'，+', '，', t).strip('， ')
+    for sound, word in SAY.items(): t = t.replace(word, sound)
+    return t or '。'
 
 def v1_decks():
     src = "const fs=require('fs'),vm=require('vm');const c={};vm.createContext(c);let s='';for(const f of ['wordlist','vocab'])s+=fs.readFileSync(process.argv[1]+'/'+f+'.js','utf8')+'\\n';s+=';globalThis.o=JSON.stringify(VOCAB.filter(d=>d.items.length<1000).map(d=>({id:d.id,name:d.name,items:d.items})))';vm.runInContext(s,c);console.log(c.o)"
@@ -88,7 +106,7 @@ def clips():
         v = 'bf_emma' if story_card else CARD_VOICES[n % 4]
         out.append((f"c/{c['id']}/t", 'en', v, 0.9, tts_en(tts_term(c['term']))))
         if not story_card: out.append((f"c/{c['id']}/x", 'en', v, 0.95, tts_en(c['ex'])))
-        out.append((f"c/{c['id']}/z", 'zh', 'zh3', 1.05, tts_zh(c['zh'])))
+        out.append((f"c/{c['id']}/z", 'zh', 'zh3', 1.05, tts_zh(SPOKEN.get(c['id'], c['zh']))))
     for k, t in CUES.items(): out.append((f'cue/{k}', 'zh', 'zh3', 1.0, t))
     for e, (q, _, _, m, _) in outputs().items():
         out.append((f'o/{e}/q', 'en', 'af_heart', 0.95, tts_en(q))); out.append((f'o/{e}/m', 'en', 'bm_fable' if int(e) % 2 else 'bf_emma', 0.95, tts_en(m)))

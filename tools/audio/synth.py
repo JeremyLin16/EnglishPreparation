@@ -4,7 +4,7 @@ import hashlib, os, pathlib, sys, time
 import numpy as np, onnxruntime as ort
 import items
 M = pathlib.Path(os.environ['MODELS']); CACHE = pathlib.Path(os.environ['CACHE']); CACHE.mkdir(parents=True, exist_ok=True)
-w, n = int(sys.argv[1]), int(sys.argv[2])
+w, n = (int(sys.argv[1]), int(sys.argv[2])) if __name__ == '__main__' else (0, 1)
 def key(c): return hashlib.sha1('|'.join(map(str, c[1:])).encode()).hexdigest()[:20]
 def path(c): return CACHE / (key(c) + '.npy')
 def norm_audio(a):

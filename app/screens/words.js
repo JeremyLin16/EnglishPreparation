@@ -1,6 +1,6 @@
 /* look a word up, keep it with the sentence you met it in */
 import { html, useState, useEffect, sheet, Btn, Sound, toast } from '../ui.js';
-import { load, peek } from '../content.js';
+import { C, load, peek } from '../content.js';
 import { addMine } from '../cards.js';
 import { words } from '../util.js';
 

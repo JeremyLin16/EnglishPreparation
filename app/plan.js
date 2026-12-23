@@ -11,8 +11,8 @@ export const PHASES = [
 ];
 export const LIGHT_DEFAULT = [
   { from: '2026-12-24', to: '2027-01-01', label: '圣诞和新年' },
-  { from: '2027-01-11', to: '2027-01-24', label: 'FIB 期末（1 月）' },
-  { from: '2027-06-14', to: '2027-06-27', label: 'FIB 期末（6 月）' },
+  { from: '2027-01-11', to: '2027-01-24', label: '期末周（1 月）' },
+  { from: '2027-06-14', to: '2027-06-27', label: '期末周（6 月）' },
 ];
 export const EXAMS_DEFAULT = [
   { id: 'b2', name: 'B2 First', level: 'B2', date: '2027-07-29', on: true },

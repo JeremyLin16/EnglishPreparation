@@ -1,4 +1,4 @@
-import { html, render, useEffect, useRedraw, usePlayer, nav, startNav, go, tab, Sheets, I, paint, toast, buzz, Page, Loading, sheetOpen } from './ui.js';
+import { html, render, useEffect, useRef, useRedraw, usePlayer, nav, startNav, go, tab, Sheets, I, paint, toast, buzz, Page, Loading, sheetOpen } from './ui.js';
 import { S, save, set, coverMissedDays } from './store.js';
 import { today } from './dates.js';
 import { player, prefetch } from './audio.js';
@@ -30,7 +30,8 @@ function Mini() {
 }
 const NoPage = () => html`<${Page} title="没有这个页面"><p class="quiet">链接可能是旧版本的。</p><button class="btn" style="margin-top:20px" onClick=${() => go('/', { replace: true })}>回到今天</button></${Page}>`;
 function App() {
-  const f = useRedraw(); useEffect(() => { nav.subs.add(f); return () => nav.subs.delete(f); }, []); usePlayer();
+  const f = useRedraw(), seen = useRef(); seen.current = nav.key; usePlayer();
+  useEffect(() => { nav.subs.add(f); if (nav.key !== seen.current) f(); return () => nav.subs.delete(f); }, []);   // a first screen may already have sent you elsewhere
   const [C, o, full] = match(nav.path) || [NoPage, {}, false], mini = player.item && !full;
   document.body.classList.toggle('mini-on', !!mini);
   return html`<${C} key=${nav.key} ...${o} q=${nav.q} />${mini && html`<${Mini} />`}${!full && html`<nav class="tabs" aria-label="主导航">${TABS.map(([p, i, n]) => { const on = p === '/' ? nav.path === '/' || nav.path === '/real' : p === '/me' ? MINE.test(nav.path) : !['/', '/real'].includes(nav.path) && !MINE.test(nav.path); return html`<button class=${on ? 'on' : ''} aria-current=${on ? 'page' : undefined} onClick=${() => { buzz(6); tab(p); }}><${I} n=${i} />${n}</button>`; })}</nav>`}`;
@@ -46,7 +47,7 @@ export async function start() {
   const used = coverMissedDays(); app.textContent = ''; render(html`<${App} />`, app); render(html`<${Sheets} />`, document.getElementById('sheets'));
   if (used.length) setTimeout(() => toast(`保护卡帮你补上了 ${used.length} 天`), 900);
   if (missing) widget.unlink();
-  const where = { podcasts: '/pods', words: '/recall?stop=recall', listen: `/listen/${S.story.ep}`, library: '/lib', widget: '/settings/widget' + (missing ? '?missing=1' : '') }[to]; if (where) go(where);
+  const where = { podcasts: '/pods', words: '/recall?stop=recall', listen: `/listen/${S.story.ep}`, library: '/lib', ears: '/ears', widget: '/settings/widget' + (missing ? '?missing=1' : '') }[to]; if (where) go(where);
   let day = today(); document.addEventListener('visibilitychange', () => { if (document.hidden) return; if (today() !== day) { day = today(); coverMissedDays(); if (!sheetOpen()) set(); } schedule(); });
   schedule(); mirror(); if (S.settings.remind.on) periodic(true);
   offline(); setTimeout(() => prefetch(soon()).catch(() => {}), 6000); addEventListener('online', () => prefetch(soon()).catch(() => {}));

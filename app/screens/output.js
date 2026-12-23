@@ -1,6 +1,7 @@
 /* producing English: writing with instant checks, speaking parts 1 to 4, and the way back from feedback to review cards */
 import { html, useState, useEffect, useRef, useRedraw, useStore, useData, useStrand, Session, Page, Loading, I, Btn, Row, Sound, Seg, buzz, go, toast, sheet, copyText, useClip } from '../ui.js';
 import { S, set, save, IDB } from '../store.js';
+import { C } from '../content.js';
 import { today, md } from '../dates.js';
 import { plan, level, week } from '../route.js';
 import { play, stopClip } from '../audio.js';
@@ -40,7 +41,7 @@ export function Write({ pid, q }) {
   const keep = useRef(); keep.current = () => { if (p && text != null && !saved.current) { if (text.trim()) S.drafts[p.id] = { text, sec }; else delete S.drafts[p.id]; save(); } };
   useEffect(() => { const id = setTimeout(() => keep.current(), 600); return () => clearTimeout(id); }, [text]); useEffect(() => () => keep.current(), []);
   useEffect(() => { const t = box.current; if (t) { t.style.height = 'auto'; t.style.height = Math.max(240, t.scrollHeight + 4) + 'px'; } }, [text, stage]);
-  if (!d) return html`<${Session}><${Loading} err=${err} retry=${retry} what="题目" /></${Session}>`; if (!p) return html`<${Session}><div class="empty"><h2>没有这道题</h2></div></${Session}>`;
+  if (!d) return html`<${Session}><${Loading} err=${err} retry=${retry} what="题目" /></${Session}>`; if (!p) return html`<${Session}><div class="empty"><h1>没有这道题</h1></div></${Session}>`;
   const g = d[0].genres[p.g], n = wordCount(text || ''), [lo, hi] = TARGET[p.lv], left = lim ? lim - sec : 0;
   const put = t => { const el = box.current, s = el ? el.selectionStart : text.length, a = text.slice(0, s), b = text.slice(el ? el.selectionEnd : s), x = t.replace(/[,…]+$/, m => m.includes(',') ? ',' : '').replace(/…/g, '...'), ins = (a && !/\s$/.test(a) ? ' ' : '') + x + ' '; setText(a + ins + b); setTimeout(() => { if (box.current) { box.current.focus(); box.current.selectionStart = box.current.selectionEnd = (a + ins).length; } }, 350); };
   const submit = () => { saved.current = saved.current || { id: uid(), pid: p.id, at: today(), g: p.g, lv: p.lv, title: p.title, sec }; Object.assign(saved.current, { text: text.trim(), words: n, sec }); set(s => { if (!s.essays.includes(saved.current)) s.essays.unshift(saved.current); delete s.drafts[p.id]; }); setStage('check'); };
@@ -116,7 +117,7 @@ export function Oral({ q }) { const [d, err, retry] = useData('speaking'), set1 
 
 /* after listening: say what it was about; retelling turns input into output */
 const TELL = ['The main idea was that…', 'What surprised me was…', 'According to the speaker,…', 'It made me think about…', 'I’m not sure I agree that…', 'To sum up,…'];
-export function Retell({ q }) { const items = useRef([{ part: 0, q: `In three or four sentences, tell a friend what “${q.t || 'this'}” was about.`, sec: 45, tip: '不用背原话。先说主题，再说一个让你印象深的细节，最后说你的看法。' }]).current; return html`<${Speaking} items=${items} phrases=${{ 0: TELL }} title="说说讲了什么" lv=${level()} q=${q} />`; }
+export function Retell({ q }) { const items = useRef([{ part: 0, q: q.t ? `In three or four sentences, tell a friend what “${q.t}” was about.` : 'In three or four sentences, tell a friend about the last thing you listened to or read.', sec: 45, tip: '不用背原话。先说主题，再说一个让你印象深的细节，最后说你的看法。' }]).current; return html`<${Speaking} items=${items} phrases=${{ 0: TELL }} title="说说内容" lv=${level()} q=${q} />`; }
 
 const PARTNER = lv => `You are my speaking partner and examiner for the ${lv === 'C1' ? 'C1 Advanced' : 'B2 First'} Speaking test. Let's practise by voice. Rules:
 - First ask me two short Part 1 questions, one at a time, and wait for my answer each time.

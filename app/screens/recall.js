@@ -3,7 +3,7 @@ import { html, useEffect, useLayoutEffect, useRef, useRedraw, useStrand, Session
 import { S, save, day } from '../store.js';
 import { plan, phase } from '../route.js';
 import { today, md } from '../dates.js';
-import { card } from '../content.js';
+import { C, card } from '../content.js';
 import { due, fresh, grade, preview, mode, span, load, removeMine } from '../cards.js';
 import { clone } from '../util.js';
 import { finish } from './today.js';
@@ -34,9 +34,9 @@ export function Recall({ q }) {
   const leave = (dir, fn) => { if (fly.current) fly.current(dir, fn); else fn(); };
   useEffect(() => { if (!it) { if (q.stop) finish(q.stop, { txt: '没有到期的短语' }); return; } if (!S.settings.autoplay) return; let live = true; if (intro) say(c.audio && c.audio.term, c.term).then(ok => ok && live && c.ex && say(c.audio && c.audio.ex, c.ex)); else if (m === 'hear') say(c.audio.ex); return () => { live = false; }; }, [s.key]);
   useEffect(() => { const k = e => { if (e.target.closest && e.target.closest('input,textarea,button')) return; if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); intro ? leave(1, () => met(false)) : show(); } else if (s.open && (e.key === 'ArrowRight' || e.key === '2')) leave(1, () => judge(3)); else if (s.open && (e.key === 'ArrowLeft' || e.key === '1')) leave(-1, () => judge(1)); }; addEventListener('keydown', k); return () => removeEventListener('keydown', k); });
-  if (!it) return html`<${Session} at=${1}><div class="empty"><h2>现在没有要复习的</h2><p class="quiet">到期的短语都看过了，明天再来。</p></div></${Session}>`;
+  if (!it) return html`<${Session} at=${1}><div class="empty"><h1>现在没有要复习的</h1><p class="quiet">到期的短语都看过了，明天再来。</p></div></${Session}>`;
   const p = s.open ? preview(it.id) : null;
-  return html`<${Session} tone="wash" at=${s.total ? s.over.size / s.total : 0} label="复习进度" body="height:100%" right=${html`<button class="ib" onClick=${undo} disabled=${!s.undo} aria-label="撤销上一个"><${I} n="undo" /></button>`}
+  return html`<${Session} h="复习" tone="wash" at=${s.total ? s.over.size / s.total : 0} label="复习进度" body="height:100%" right=${html`<button class="ib" onClick=${undo} disabled=${!s.undo} aria-label="撤销上一个"><${I} n="undo" /></button>`}
     foot=${intro ? html`<div class="judge"><button class="btn soft" onClick=${() => leave(1, () => met(true))}>早就会了<small>${span(preview(it.id)[3])}后再看</small></button><button class="btn" onClick=${() => leave(1, () => met(false))}>记一下<small>等会儿考你</small></button></div>`
       : s.open ? html`<div class="judge"><button class="btn soft" onClick=${() => leave(-1, () => judge(1))}>没想起来<small>等会儿再来一次</small></button><button class="btn" onClick=${() => leave(1, () => judge(3))}>想起来了<small>${span(p[2])}后再看</small></button></div>` : html`<${Btn} style="min-height:62px" onClick=${show}>看答案</${Btn}>`}>
     <div class="deck">${s.list.length > 1 && html`<div class="card next" aria-hidden="true"></div>`}<${Card} key=${s.key} c=${c} m=${m} open=${s.open || intro} intro=${intro} fly=${fly} onTap=${show} onYes=${() => intro ? met(false) : judge(3)} onNo=${() => intro ? met(false) : judge(1)} /></div></${Session}>`;

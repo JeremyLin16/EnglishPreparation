@@ -18,7 +18,7 @@ const Prose = ({ t, ctx }) => html`<div class="prose en" onClick=${onWord(ctx)}>
 export function Read({ id, q }) {
   const [d, err, retry] = useData('reading'), it = useRef(null); useStrand('in'); useEffect(() => { load('dict').catch(() => {}); }, []);
   if (!d) return html`<${Session}><${Loading} err=${err} retry=${retry} what="文章" /></${Session}>`; if (!it.current) it.current = id === 'week' ? weekly(d[0], level()) : all(d[0]).find(x => x.id === id);
-  const x = it.current; if (!x) return html`<${Session}><div class="empty"><h2>没有这篇文章</h2></div></${Session}>`;
+  const x = it.current; if (!x) return html`<${Session}><div class="empty"><h1>没有这篇文章</h1></div></${Session}>`;
   const done = (ok, of) => { set(s => { s.readDone[x.id] = { at: today(), ok, of }; }, true); finish(q.stop, { txt: `${of} 题对了 ${ok} 题` }); if (!q.stop) toast(`${of} 题对了 ${ok} 题`); };
   return html`<${{ mcq: Choice, gapped: Gapped, match: Match, cross: Match }[kindOf(x)]} x=${x} onDone=${done} />`;
 }
@@ -70,7 +70,7 @@ const SRC = {
 export function News({ src, q }) {
   const s = SRC[src], [sec, setSec] = useState(s && s.secs ? s.secs[0][0] : ''), key = src + sec, [l, setL] = useState(cache[key] || null), [err, setErr] = useState(null);
   const go1 = () => { setErr(null); if (cache[key]) { setL(cache[key]); return; } setL(null); s.list(sec).then(x => { cache[key] = x; setL(x); }, setErr); }; useEffect(() => { if (s) go1(); }, [key]);
-  if (!s) return null; return html`<${Page} title=${s.name} sub=${s.sub}>${s.secs && html`<div class="tags scroll-x" style="margin-top:16px">${s.secs.map(([k, n]) => html`<button class=${`tag ${k === sec ? 'on' : ''}`} aria-pressed=${k === sec} onClick=${() => setSec(k)}>${n}</button>`)}</div>`}
+  if (!s) return html`<${Page} title="没有这个来源" sub="回到文章列表重新选。" />`; return html`<${Page} title=${s.name} en=${/^[A-Z]/i.test(s.name)} sub=${s.sub}>${s.secs && html`<div class="tags scroll-x" style="margin-top:16px">${s.secs.map(([k, n]) => html`<button class=${`tag ${k === sec ? 'on' : ''}`} aria-pressed=${k === sec} onClick=${() => setSec(k)}>${n}</button>`)}</div>`}
     ${!l ? html`<${Loading} err=${err} retry=${go1} what="文章" />` : html`<div class="rows" style="margin-top:14px">${l.map((a, i) => html`<${Row} en a=${a.t} b=${html`<span style="font-family:var(--serif)">${a.sum}</span>`} v=${a.n ? `${Math.max(1, Math.round(a.n / 180))} 分钟` : ''} onClick=${() => go(`/article/${src}?i=${i}&s=${sec}${q.stop ? '&stop=' + q.stop : ''}`)} />`)}</div>`}</${Page}>`;
 }
 export function Article({ src, q }) {

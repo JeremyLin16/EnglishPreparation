@@ -5,7 +5,8 @@
      Wed      grammar          one topic, then old and new topics mixed
      Fri      from week 6, a whole exam text takes the place of the mixed questions
      Sat      exam task        writing, reading, speaking, listening in turn
-     Sun      real English     a podcast or an article of your choice */
+     Sun      real English     a podcast or an article of your choice
+   The very first day always starts the drama. Light weeks keep only a review and one listen. */
 import { S, save, set, day, streak, dayOk } from './store.js';
 import { today, addDays, diffDays, weekday, monday, md } from './dates.js';
 import { PLAN_START, PHASES, WEEK_GRAMMAR, WRITING_ROTATION, TASK_ROTATION, CLOZE } from './plan.js';
@@ -33,17 +34,28 @@ export const speakingPart = (d = today()) => ((Math.max(1, week(d)) - 1) >> 2) %
 
 export const nextCloze = (lv = level()) => CLOZE[lv].find(id => !S.readDone[id]) || null;
 
+/* where you are in the drama: episode, stage (0 = not heard yet, 1 = heard once) and which episodes were heard */
+const place = () => ({ ep: S.story.ep, stage: S.story.stage, done: { ...S.story.done } });
+const heardAt = r => (r && (r.r || r.b || r.a)) || '';
 /* what kind of day it is; `at` = where you are in the drama (so future days can be simulated for the widget) */
 export function dayType(d = today(), at = S.story) {
   if (exams().some(e => e.date === d)) return 'exam';
   if (light(d)) return 'light';
   const p = phase(d).id, wd = weekday(d);
   if (p === 'cp') return 'check';
+  if (at.ep === 1 && at.stage === 0) return 'new';
   if (wd === 0) return 'real'; if (wd === 3) return 'grammar'; if (wd === 6) return 'task';
   if (at.ep > C.story.length) return 'pod';
   return at.stage === 1 ? 'second' : 'new';
 }
 const CHECK = { 1: ['recall', 'placement'], 2: ['recall', 'mix'], 3: ['recall', 'mock'], 4: ['recall', 'mix'], 5: ['recall', 'timed'], 6: ['recall', 'oral'], 0: ['recall', 'choose'] };
+/* light weeks: listen twice to the first few episodes, later replay the one you have not heard for longest */
+function easy(at) {
+  const ids = Object.keys(at.done).map(Number).filter(n => n <= C.story.length);
+  if (at.stage === 1) return { ep: at.ep, hear: 'again' };
+  if (at.ep <= C.story.length && ids.length < 4) return { ep: at.ep, hear: 'listen' };
+  return { ep: ids.sort((a, b) => heardAt(at.done[a]).localeCompare(heardAt(at.done[b])) || a - b)[0] || 1, hear: 'again' };
+}
 const LINES = {
   new: ['recall', 'listen', 'study', 'mix'], second: ['recall', 'shadow', 'say', 'mix'], grammar: ['recall', 'grammar', 'mix'], task: ['recall', 'task'],
   real: ['recall', 'real'], pod: ['recall', 'real', 'mix'], light: ['recall', 'again'], exam: ['exam'],
@@ -57,12 +69,11 @@ export function link(s, p) {
 export const NAMES = { recall: '复习', listen: '听', study: '精听', shadow: '跟读', say: '说一句', mix: '练习', cloze: '完形', grammar: '语法', task: '考试任务', real: '真实材料', again: '重听', placement: '水平测试', mock: '模考', timed: '限时写作', oral: '口语模拟', choose: '选路线', exam: '考试日', ears: '只用耳朵听', arrive: '到站确认' };
 const TASKS = { writing: '写作', reading: '阅读', speaking: '口语', listening: '听力' };
 
-function makePlan(d) {
-  const type = dayType(d), waiting = due(d).length;
-  const ep = type === 'light' ? Math.max(1, S.story.stage ? S.story.ep : S.story.ep - 1) : S.story.ep;
+function makePlan(d, at = place()) {
+  const type = dayType(d, at), waiting = due(d).length, l = type === 'light' ? easy(at) : null, ep = l ? l.ep : at.ep;
   /* episode days bring 8 new phrases of their own, so only a few more are added, and only when little is waiting */
   const fresh = type === 'exam' || type === 'light' ? 0 : type === 'new' ? (waiting < 8 ? Math.min(5, load().fresh) : 0) : freshCount(waiting);
-  return { type, ep, gid: grammarId(d), task: task(d), genre: genre(d), part: speakingPart(d), lv: level(d), cloze: weekday(d) === 5 && week(d) >= 6 ? nextCloze(level(d)) : null, waiting: Math.min(waiting, load().cap), fresh, mode: 'full' };
+  return { type, ep, gid: grammarId(d), task: task(d), genre: genre(d), part: speakingPart(d), lv: level(d), cloze: weekday(d) === 5 && week(d) >= 6 ? nextCloze(level(d)) : null, waiting: Math.min(waiting, load().cap), fresh, mode: 'full', ...(l ? { hear: l.hear } : {}) };
 }
 /* today's plan is fixed the first time it is needed, so finishing a stop does not reshuffle the rest */
 export function plan(d = today()) {
@@ -73,10 +84,12 @@ export function plan(d = today()) {
 export function kinds(p, d) {
   if (p.mode === 'ears') return ['ears', 'arrive'];
   if (p.mode === 'five') return ['recall'];
-  if (p.mode === 'ten') return p.type === 'new' ? ['recall', 'listen'] : p.type === 'second' ? ['recall', 'shadow'] : ['recall', 'again'];
-  let k = p.type === 'check' ? CHECK[weekday(d)] : LINES[p.type]; if (p.cloze && p.type !== 'check') k = k.map(x => x === 'mix' ? 'cloze' : x);
+  if (p.mode === 'ten') return p.type === 'new' || p.hear === 'listen' ? ['recall', 'listen'] : p.type === 'second' ? ['recall', 'shadow'] : ['recall', 'again'];
+  let k = p.type === 'check' ? CHECK[weekday(d)] : p.hear === 'listen' ? ['recall', 'listen'] : LINES[p.type]; if (p.cloze && p.type !== 'check') k = k.map(x => x === 'mix' ? 'cloze' : x);
   return p.waiting || p.fresh ? k : k.filter(x => x !== 'recall');
 }
+/* how long the ears-only lesson really is today; ears.js knows */
+let estimate = () => S.settings.ears; export const setEstimate = f => { estimate = f; }, earsMinutes = () => estimate();
 function stop(kind, p, d) {
   const e = episode(p.ep), s = { id: kind, kind, name: NAMES[kind], desc: '', mins: 5 };
   switch (kind) {
@@ -100,7 +113,7 @@ function stop(kind, p, d) {
     case 'oral': s.desc = '口语四个部分连着练'; s.mins = 12; break;
     case 'choose': s.desc = '根据这周的结果决定考哪个'; s.mins = 3; break;
     case 'exam': { const x = exams().find(y => y.date === d); s.name = x ? x.name : '考试日'; s.desc = '带好证件，提前 30 分钟到。你准备好了。'; s.mins = 0; break; }
-    case 'ears': s.desc = '复习、听、跟读，全程不用看屏幕'; s.mins = S.settings.ears || 18; break;
+    case 'ears': s.desc = '复习、听、跟读，全程不用看屏幕'; s.mins = estimate(); break;
     case 'arrive': s.desc = '标出没想起来的短语'; s.mins = 1; break;
   }
   return s;
@@ -126,22 +139,27 @@ export function complete(id, extra = {}) {
 }
 /* an episode is new on one day and shadowed on the next */
 function advanceStory(p, got) {
-  const st = S.story; if (p.ep !== st.ep) return;
-  const ears = got.ears && got.arrive;
-  if (st.stage === 0 && p.type === 'new' && ((got.listen && got.study) || ears)) { st.stage = 1; st.done[p.ep] = { a: today() }; }
-  else if (st.stage === 1 && p.type === 'second' && (got.shadow || ears)) { st.done[p.ep] = Object.assign(st.done[p.ep] || {}, { b: today() }); st.stage = 0; st.ep++; }
+  const st = S.story, ears = got.ears && got.arrive, easy = p.type === 'light';
+  if (easy && p.hear === 'again' && (got.again || ears) && st.done[p.ep]) st.done[p.ep].r = today();
+  if (p.ep !== st.ep) return;
+  if (st.stage === 0 && (p.type === 'new' ? (got.listen && got.study) || ears : p.hear === 'listen' && (got.listen || ears))) { st.stage = 1; st.done[p.ep] = { a: today() }; }
+  else if (st.stage === 1 && (p.type === 'second' ? got.shadow || ears : p.hear === 'again' && (got.again || ears))) { st.done[p.ep] = Object.assign(st.done[p.ep] || {}, { b: today() }); st.stage = 0; st.ep++; }
 }
 /* studying an episode from the library also moves the drama forward */
 export function heardEpisode(n, stage) { const st = S.story; if (n !== st.ep) return; if (stage === 1 && st.stage === 0) { st.stage = 1; st.done[n] = { a: today() }; } else if (stage === 2 && st.stage === 1) { st.done[n] = Object.assign(st.done[n] || {}, { b: today() }); st.stage = 0; st.ep++; } save(); }
 
 /* the next days, for the week view and the home-screen widget */
 export function ahead(n = 14) {
-  const at = { ep: S.story.ep, stage: S.story.stage }, out = [], t = today();
+  const at = place(), out = [], t = today();
   for (let i = 0; i < n; i++) {
-    const d = addDays(t, i), p = i === 0 ? plan(t) : { ...makePlan(d), type: dayType(d, at), ep: at.ep };
+    const d = addDays(t, i), p = i === 0 ? plan(t) : makePlan(d, at);
     const st = kinds(p, d).map(k => stop(k, { ...p, ep: Math.min(p.ep, C.story.length) }, d));
     out.push({ d, type: p.type, ep: p.ep, names: st.map(s => s.name), mins: st.reduce((a, s) => a + s.mins, 0) });
-    if (i > 0 || !(S.days[t] && S.days[t].done)) { if (p.type === 'new') at.stage = 1; else if (p.type === 'second') { at.stage = 0; at.ep++; } }
+    if (i > 0 || !(S.days[t] && S.days[t].done)) {
+      if (p.type === 'new' || p.hear === 'listen') { at.stage = 1; at.done[at.ep] = { a: d }; }
+      else if (p.type === 'second' || (p.hear && at.stage === 1)) { at.done[at.ep] = { ...at.done[at.ep], b: d }; at.stage = 0; at.ep++; }
+      else if (p.hear) at.done[p.ep] = { ...at.done[p.ep], r: d };
+    }
   }
   return out;
 }

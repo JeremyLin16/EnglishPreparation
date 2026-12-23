@@ -53,7 +53,7 @@ const emit = () => nav.subs.forEach(f => f());
 export function startNav() {
   history.scrollRestoration = 'manual'; nav.i = (history.state && history.state.i) || 0; Object.assign(nav, parse()); history.replaceState({ i: nav.i }, '');
   addEventListener('popstate', e => {
-    const i = (e.state && e.state.i) || 0;
+    const i = (e.state && e.state.i) || 0; if (homing) { homing = false; if (parse().path !== '/') history.replaceState({ i }, '', '#/'); }
     if (sheets.length && i < nav.i) { nav.i = i; const s = sheets.pop(); s.out(); if (s.onClose) s.onClose(); if (s.then) s.then(); return; }
     nav.scroll[nav.i] = scrollY; nav.dir = i < nav.i ? 'back' : 'fwd'; nav.i = i; Object.assign(nav, parse()); nav.key++; stopClip(); emit();
   });
@@ -63,6 +63,9 @@ export function go(to, { replace = false } = {}) {
   nav.scroll[nav.i] = scrollY; if (!replace) { nav.i++; delete nav.scroll[nav.i]; } history[replace ? 'replaceState' : 'pushState']({ i: nav.i }, '', '#' + to);
   Object.assign(nav, parse(), { dir: replace ? '' : 'fwd', key: nav.key + 1 }); stopClip(); emit();
 }
+/* straight back to today, however deep you are */
+let homing = false;
+export function home() { if (nav.path === '/') return; if (nav.i > 0) { homing = true; history.go(-nav.i); } else go('/', { replace: true }); }
 export function back() { if (nav.i > 0) history.back(); else go('/', { replace: true }); }
 /* tabs: going back from any tab leads to 今天 */
 export function tab(to) { if (nav.path === to) { scrollTo({ top: 0, behavior: reduced() ? 'auto' : 'smooth' }); return; } if (to === '/') { nav.i > 0 ? back() : go('/', { replace: true }); return; } go(to, { replace: nav.path !== '/' }); }
@@ -85,17 +88,17 @@ export function Page({ title, en, sub, right, tone: t, children, cls = '' }) {
     <main class=${`wrap with-tabs ${cls}`}><div class="head" style="padding-top:2px"><h1 class=${en ? 'en' : ''}>${title}</h1>${sub && html`<p>${sub}</p>`}</div>${children}</main></${Screen}>`;
 }
 /* full-screen activity: close, progress line, content, action */
-export function Session({ at = 0, label = '', right, foot, tone: t = 'page', children, body, onClose = back, scroller }) {
+export function Session({ at = 0, label = '', h, right, foot, tone: t = 'page', children, body, onClose = back, scroller }) {
   return html`<${Screen} tone=${t} cls="session"><header class="bar" style="position:relative"><div><button class="ib" onClick=${onClose} aria-label="关闭"><${I} n="close" /></button>
     <div class="pl" role="progressbar" aria-label=${label || '进度'} aria-valuemin="0" aria-valuemax="100" aria-valuenow=${Math.round(at * 100)}><i style=${`width:${clamp(at, 0, 1) * 100}%`}></i><u style=${`left:calc(9px + (100% - 18px) * ${clamp(at, 0, 1)})`}></u></div>${right || html`<span style="width:8px"></span>`}</div></header>
-    <div class="body" ref=${scroller}><div class="wrap" style=${body || ''}>${children}</div></div>${foot && html`<footer class="foot"><div class="wrap">${foot}</div></footer>`}</${Screen}>`;
+    <main class="body" ref=${scroller} tabindex="0">${h && html`<h1 class="sr">${h}</h1>`}<div class="wrap" style=${body || ''}>${children}</div></main>${foot && html`<footer class="foot"><div class="wrap">${foot}</div></footer>`}</${Screen}>`;
 }
 export const Loading = ({ err, retry, what = '内容' }) => err ? html`<div class="empty"><h2>${what}没有加载出来</h2><p class="quiet">${navigator.onLine ? '可能是网络不稳定。' : '手机现在没有网络。'}</p><button class="btn soft" style="margin-top:18px" onClick=${retry}>重新加载</button></div>` : html`<div class="loading" role="status">正在加载${what}</div>`;
 
 /* ---------- sheets: drag down to close ---------- */
 export function sheet(view, { title = '', onClose } = {}) {
   if (!sheets.length) opener = document.activeElement;
-  sheets.push({ view, title, onClose, id: Math.random(), out() {} }); nav.i++; history.pushState({ i: nav.i, sheet: 1 }, '', location.href); shown = [...shown, sheets[sheets.length - 1]]; drawSheets(); stopClip();
+  sheets.push({ view, title, onClose, id: Math.random(), out() {} }); nav.i++; history.pushState({ i: nav.i, sheet: 1 }, '', location.href); shown = [...shown, sheets[sheets.length - 1]]; drawSheets(); stopClip(); lift();
 }
 export function closeSheet(then) { const s = sheets[sheets.length - 1]; if (!s) { if (then) then(); return; } if (then) s.then = then; history.back(); }
 export const sheetOpen = () => sheets.length > 0;
@@ -122,11 +125,13 @@ export function Sheets() {
 }
 
 /* ---------- toast ---------- */
+/* a message never covers the buttons of a sheet: while one is open it appears at the top */
+const lift = () => document.getElementById('toast').classList.toggle('up', sheets.length > 0);
 let toastTimer = null;
 export function toast(msg, action, fn, ms = 0) {
   const t = document.getElementById('toast'); t.textContent = ''; const s = document.createElement('span'); s.textContent = msg; t.append(s);
   if (action) { const b = document.createElement('button'); b.textContent = action; b.onclick = () => { t.classList.remove('on'); fn(); }; t.append(b); }
-  const foot = document.querySelector('.session .foot'); t.style.bottom = foot ? foot.offsetHeight + 8 + 'px' : ''; t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), ms || (action ? 6000 : 2600));
+  const foot = document.querySelector('.session .foot'); t.style.bottom = foot ? foot.offsetHeight + 8 + 'px' : ''; lift(); t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), ms || (action ? 6000 : 2600));
 }
 clip.offline = () => toast('没有网络，这段音频还没下载');
 
