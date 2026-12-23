@@ -1,0 +1,132 @@
+{
+"c/acad:0/t": [
+"bf_emma",
+0.85,
+"furthermore."
+],
+"c/acad:16/t": [
+"bm_george",
+0.85,
+"emphasise."
+],
+"c/acad:17/t": [
+"af_heart",
+0.95,
+"Assess!"
+],
+"c/acad:8/t": [
+"bf_emma",
+0.95,
+"outweigh."
+],
+"c/c1:16/t": [
+"am_michael",
+0.85,
+"curb."
+],
+"c/c1:19/t": [
+"bf_emma",
+0.95,
+"entail."
+],
+"c/c1:20/t": [
+"bf_emma",
+0.85,
+"hinder."
+],
+"c/fn:18/t": [
+"bm_george",
+0.85,
+"such as."
+],
+"c/phrasal:22/t": [
+"af_heart",
+0.95,
+"set up."
+],
+"c/phrasal:31/t": [
+"bm_george",
+0.85,
+"call off."
+],
+"c/s02:0/t": [
+"bm_george",
+0.85,
+"get on."
+],
+"c/s20:0/t": [
+"af_heart",
+0.85,
+"add up."
+],
+"c/s24:5/t": [
+"bm_george",
+0.85,
+"not once did."
+],
+"c/s28:0/t": [
+"bf_emma",
+0.95,
+"cope."
+],
+"c/topic:33/t": [
+"af_heart",
+0.85,
+"access."
+],
+"c/topic:45/t": [
+"af_heart",
+0.85,
+"keep fit."
+],
+"c/topic:47/t": [
+"bm_george",
+0.85,
+"injury."
+],
+"c/topic:75/t": [
+"af_heart",
+0.85,
+"debt."
+],
+"c/wfam:10/t": [
+"bm_george",
+0.85,
+"know."
+],
+"c/wfam:12/t": [
+"af_heart",
+0.85,
+"add."
+],
+"c/wfam:19/t": [
+"am_michael",
+0.85,
+"long."
+],
+"c/wfam:2/t": [
+"af_heart",
+0.85,
+"able."
+],
+"c/wfam:24/t": [
+"am_michael",
+0.85,
+"Employ!"
+],
+"c/wfam:3/t": [
+"bf_emma",
+0.85,
+"rely."
+],
+"c/wfam:38/t": [
+"bf_alice",
+0.85,
+"sense."
+],
+"c/wfam:5/t": [
+"bm_george",
+0.85,
+"compete."
+]
+}

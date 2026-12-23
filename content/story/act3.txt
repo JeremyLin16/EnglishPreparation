@@ -1,0 +1,277 @@
+# 17 | B2 | Messages from Listeners | 听众留言
+g: Which message is the most useful, and why? // 哪条留言最有用？为什么？
+N: We had expected a dozen messages. By Friday morning there were more than three hundred. // 我们本以为会收到十来条留言。到星期五早上，已经有三百多条了。
+N: I listened to every single one of them, and four of them stood out. // 我每一条都听了，其中有四条特别突出。
+V1: Hi, my name's Jean. I grew up in Eastmere, and I remember Rosa very well. // 你好，我叫琼。我在伊斯特米尔长大，对罗莎印象很深。
+V1: We kids used to make fun of her, and I've regretted it ever since. // 我们小孩子以前总取笑她，我一直为此后悔。
+V1: One day my dog ran away, and she found him just by listening. I've never forgotten that. // 有一天我的狗跑丢了，她光靠听就把它找到了。这件事我一直没忘。
+V2: Good evening. My father was the driver of the night train in nineteen ninety-eight. // 晚上好。我父亲就是 1998 年那趟夜班车的司机。
+V2: He passed away last spring, but he always said that the signalman was not to blame. // 他去年春天去世了，但他一直说，不是信号员的错。
+V2: If Mr Vaughan is listening, I'd like him to know that. // 如果沃恩先生在听，我希望他知道这一点。
+V3: Hello, this may be nothing, but my dad used to rent out garages in Station Road. // 你好，这可能没什么用，不过我爸以前在车站路出租车库。
+V3: A woman paid him for number nine, twenty years in advance, in cash. // 有个女人付现金租了九号车库，一次性预付了二十年。
+V3: When the time was up, somebody sent another cheque, so we've left it alone. // 到期之后，又有人寄来一张支票，所以我们一直没动它。
+V3: I've never had a key. I've often wondered what's in there. // 我从来没有钥匙，也经常好奇里面有什么。
+V4: I'd rather not give my name. I used to work for Linkway. // 我不想透露姓名。我以前在林克威工作。
+V4: I just wanted to say: don't take their figures for granted. // 我只想说一句：别把他们的数字当成理所当然。
+V4: Ask them when they counted the passengers. Not how many. When. // 去问他们是什么时候数的乘客。不是数了多少，是什么时候数的。
+N: I played that last message three times. // 最后那条留言我放了三遍。
+N: Then I picked up the phone and rang Idris. // 然后我拿起电话，打给了伊德里斯。
+N: "It's about the driver," I said. "I think you should hear this for yourself." // “是关于那位司机的，”我说，“我觉得你应该亲耳听听。”
+N: There was a long silence at the other end of the line. // 电话那头沉默了很久。
+* stand out = stood out | 突出，引人注目
+* make fun of | 取笑，嘲笑
+* pass away = passed away | 去世（委婉说法）
+* be to blame = was not to blame | 应受责备，负有责任
+* in advance | 提前，预先
+* leave something alone = left it alone | 不去动它，不管它
+* take something for granted = take their figures for granted | 想当然，视为理所当然
+* for yourself = hear this for yourself | 亲自
+? What does Jean regret? | *Being unkind to Rosa as a child | Losing her dog | Leaving Eastmere @used to make fun of her
+? What did the driver believe? | *The accident wasn't Idris's fault. | Idris had been asleep. | The company was right. @the signalman was not to blame
+? What is strange about garage number nine? | *It has been paid for but never opened. | It belongs to Linkway. | Its key was stolen. @I've never had a key
+? What does the last caller suggest? | *The timing of the passenger count is suspicious. | Linkway counted too many people. | The podcast should stop. @when they counted the passengers
+
+# 18 | B2 | A Difficult Conversation | 一场艰难的谈话
+g: Why is Tom upset, and how do they solve the problem? // 汤姆为什么不高兴？他们是怎么解决的？
+N: Tom, there you are! Did you hear the episode? // 汤姆，原来你在这儿！你听那期节目了吗？
+T: I heard it. So did my manager. // 我听了。我的经理也听了。
+N: Oh. Is that bad? // 哦。这很糟吗？
+T: She called me in this morning. Apparently, staff aren't allowed to talk to the media. // 她今天早上把我叫过去了。看来员工不允许和媒体说话。
+N: But I never mentioned your name. // 可我从来没提过你的名字啊。
+T: You said "a ticket inspector on the 8:10". There's only one, Nora. It's me. // 你说的是“8 点 10 分那趟车的查票员”。那只有一个，诺拉，就是我。
+N: I'm so sorry. It didn't even cross my mind. // 真对不起，我根本没想到这一点。
+T: That's what annoys me. You were so busy telling a good story that you forgot there were real people in it. // 让我生气的就是这个。你一心想讲个好故事，却忘了故事里都是真实的人。
+N: You're right. I should have checked with you first. // 你说得对。我应该先跟你确认的。
+T: Yes, you should. // 对，你是应该。
+N: Are you going to lose your job? // 你会丢掉工作吗？
+T: I've been given a written warning. One more, and I'm out. // 我收到了一份书面警告。再来一次，我就得走人。
+N: Is there anything I can do to put it right? // 我能做点什么来弥补吗？
+T: You can start by leaving me out of it from now on. // 从现在起，你可以先别把我扯进来。
+N: Of course. I'll take that sentence out this afternoon, and I'll write to your manager. // 当然。我今天下午就把那句话删掉，还会给你的经理写信。
+T: Please don't write to my manager. // 请千万别给我的经理写信。
+N: Okay. No letters. I promise. // 好的，不写信，我保证。
+T: Look, I'm not saying you should stop. My gran takes that train to the hospital twice a week. // 听着，我不是说你应该停下来。我奶奶每周坐两次那趟火车去医院。
+T: I want you to win. I just can't be seen to be helping you. // 我希望你们赢。只是我不能让人看到我在帮你。
+N: I understand. And I really do appreciate you being honest with me. // 我理解。真的很感谢你对我说实话。
+T: Good. Now, purely by accident, I'm about to leave this timetable on the seat. // 那就好。现在，纯属偶然，我会把这份时刻表落在座位上。
+T: Somebody has circled the dates when the passengers were counted. No idea who. // 有人把统计乘客的日期圈了出来。不知道是谁圈的。
+* cross someone's mind = cross my mind | （念头）闪过，想到
+* should have done = should have checked | 本应该做（却没做）
+* check with someone = checked with you | 跟某人确认
+* put something right = put it right | 纠正，弥补
+* leave someone out of it = leaving me out of it | 别把某人扯进来
+* be seen to do something = be seen to be helping | 被人看到、被认为在做
+* appreciate someone doing something = appreciate you being honest | 感激某人做某事
+* by accident | 偶然，不小心
+? Why did Tom's manager speak to him? | *People could tell who he was from the podcast. | He had been late for work. | He had asked for more money. @There's only one, Nora
+? What does Tom criticise Nora for? | *Not thinking about how the story affects people | Telling a boring story | Hiding the truth @forgot there were real people
+? What does Tom ask Nora not to do? | *Contact his manager | Continue the investigation | Take the train @Please don't write to my manager
+? How does Tom help Nora at the end? | *He lets her see some useful information. | He gives her a free ticket. | He introduces her to his gran. @circled the dates
+
+# 19 | B2 | The Spokesperson | 发言人
+g: How does Claire avoid giving clear answers? // 克莱尔是怎么避免正面回答的？
+M: Claire Denholm is the regional director of Linkway Trains. Ms Denholm, thank you for your time. // 克莱尔·登霍姆是林克威铁路公司的地区总监。登霍姆女士，感谢您抽出时间。
+C: It's a pleasure. // 不客气。
+M: Let's get straight to the point. Has the decision to close the Eastmere line already been made? // 我们直奔主题吧。关闭伊斯特米尔线的决定是不是已经做出了？
+C: Not at all. We're consulting local people, and we take their views extremely seriously. // 完全没有。我们正在征求当地居民的意见，并且非常重视他们的看法。
+M: So there's a real chance that it'll stay open? // 那么，它确实有可能保留下来？
+C: What I can say is that every option is still on the table. // 我能说的是，所有选项都还在考虑之中。
+M: You've said that passenger numbers are low. How low? // 您说过客流量很低。有多低？
+C: On an average day, fewer than four hundred people use the whole line. // 平均每天，整条线的乘客不到四百人。
+M: When were those people counted? // 这些人是什么时候统计的？
+C: I don't have the exact dates in front of me, but the method we use is standard across the industry. // 具体日期我手边没有，不过我们使用的方法是行业标准。
+M: Could you send them to us? // 您能把日期发给我们吗？
+C: I'll certainly look into it. // 我一定会去了解一下。
+M: Some of our listeners say they can't get to work, or to hospital, without this train. What would you say to them? // 我们有些听众说，没有这趟火车，他们就没法去上班或者去医院。您会对他们说什么？
+C: I completely understand their concerns. That's why we would provide a replacement bus. // 我完全理解他们的担忧。所以我们会提供替代巴士。
+M: Which takes twice as long. // 而它要花两倍的时间。
+C: It takes slightly longer, depending on traffic. // 时间稍微长一点，要看交通状况。
+M: One last question. In nineteen ninety-eight, there was an accident on that line, and a signalman was blamed. // 最后一个问题。1998 年，那条线上发生过一起事故，一名信号员被追究了责任。
+M: Do you believe that he was treated fairly? // 您认为他受到了公平的对待吗？
+C: With respect, that was long before my time, and I don't think it's relevant. // 恕我直言，那是我任职之前很久的事了，我觉得和这件事无关。
+M: If new evidence came to light, would the company look at it again? // 如果有新的证据出现，公司会重新调查吗？
+C: If there were any new evidence, which I very much doubt, we would naturally consider it. // 如果真有新证据，虽然我非常怀疑，我们自然会加以考虑。
+M: Thank you. I'll hold you to that. // 谢谢。您这话我可记住了。
+* get straight to the point = get straight to the point | 开门见山，直奔主题
+* take something seriously = take their views extremely seriously | 认真对待，重视
+* on the table | （方案等）在考虑之中，可供讨论
+* look into | 调查，了解
+* depending on | 取决于，视……而定
+* with respect = With respect | 恕我直言（正式的不同意）
+* come to light = came to light | 被发现，曝光
+* hold someone to something = hold you to that | 要某人兑现（承诺）
+? What does Claire say about the closure? | *No final decision has been taken. | It will definitely happen next year. | Local people have agreed to it. @every option is still on the table
+? How does Claire respond to the question about dates? | *She avoids answering it directly. | She gives the exact dates. | She says nobody was counted. @I don't have the exact dates
+? How do Maya and Claire disagree about the bus? | *Over how much longer it takes | Over how much it costs | Over whether it exists @Which takes twice as long
+? What does Claire promise to do? | *Consider new evidence if there is any | Apologise to the signalman | Reopen the case next week @we would naturally consider it
+
+# 20 | B2 | The Numbers Don't Add Up | 数字对不上
+g: What is wrong with Linkway's figures? // 林克威的数字有什么问题？
+D: Come and have a look at this. I've put Tom's dates into a table, and the numbers just don't add up. // 过来看看这个。我把汤姆给的日期做成了一张表，数字根本对不上。
+N: They're not Tom's dates. We don't know anybody called Tom. // 那不是汤姆给的日期。我们不认识叫汤姆的人。
+D: Right, sorry. The mystery dates. So, Linkway counted passengers on just five days last year. // 对，抱歉。是神秘日期。总之，林克威去年只在五天里统计了乘客。
+N: Only five? Out of three hundred and sixty-five? // 只有五天？三百六十五天里就五天？
+D: That's not unusual in itself. What matters is which five. // 这本身并不奇怪。重要的是哪五天。
+D: Two of them were in August, when the schools and the university are closed. // 其中两天在八月，那时中小学和大学都放假。
+N: So there wouldn't be any students. // 所以根本不会有学生。
+D: One was a public holiday. And on the other two, half the trains were cancelled because of engineering work. // 有一天是公共假日。另外两天，一半的列车因为施工取消了。
+N: You're joking. // 你在开玩笑吧。
+D: I wish I were. If you leave out those days, you're left with nothing at all. // 我倒希望是。如果去掉这几天，就什么都不剩了。
+N: So what's the real figure? // 那真实的数字是多少？
+D: That's where it gets interesting. Do you remember the sealed box in the sound archive? // 有意思的就在这里。你还记得声音档案馆里那个密封的箱子吗？
+N: Rosa's box? It was full of notebooks. I thought they were shopping lists. // 罗莎的箱子？里面全是笔记本，我还以为是购物清单。
+D: They're passenger counts. Every single day, for nine years, in pencil. // 是乘客人数统计。九年来每一天，用铅笔记的。
+D: In the nineties, there were about eleven hundred passengers a day, nearly three times what the company claimed. // 九十年代，每天大约有一千一百名乘客，差不多是公司宣称的三倍。
+N: They did exactly the same thing back then! // 他们那时候干的就是同一回事！
+D: It looks that way. But her numbers are almost thirty years out of date, so we can't use them on their own. // 看起来是这样。但她的数字差不多过时三十年了，不能单独拿来用。
+N: Then we'll have to count them ourselves. // 那我们就得自己数。
+D: Every train, every day, for a month? There are only three of us. // 每趟车、每天、数一个月？我们只有三个人。
+N: Three of us, and three hundred listeners. // 我们三个，再加上三百位听众。
+D: You know, for somebody who's been here six weeks, you're terrifying. // 你知道吗，对一个才来了六个星期的人来说，你真有点可怕。
+* add up = add up | （数字）合理，对得上
+* in itself | 本身
+* what matters is = What matters is | 重要的是
+* leave out | 省略，不包括
+* be left with = left with nothing | 剩下，只剩
+* be full of = full of notebooks | 装满，充满
+* back then | 那时候，当时
+* out of date = out of date | 过时的
+? What is suspicious about the days Linkway chose? | *They were days when few people travel. | They were all at weekends. | They were too close together. @when the schools and the university are closed
+? What did Nora think the notebooks were? | *Lists of things to buy | Lists of sounds | Letters to Grace @shopping lists
+? Why can't they simply use Rosa's figures? | *They are too old. | They are difficult to read. | They are not accurate. @almost thirty years out of date
+? What does Nora suggest? | *Getting listeners to help with a new count | Asking Linkway for better figures | Hiring three more people @three hundred listeners
+
+# 21 | B2 | Storm Warning | 风暴警报
+g: Why does the storm change people's minds about the train? // 为什么这场暴风雨改变了人们对火车的看法？
+N: The rain started on a Sunday, and by Tuesday it still hadn't let up. // 雨从一个星期天开始下，到了星期二还没有停。
+N: On the news, they kept showing the same map, with our part of the country coloured red. // 新闻里反复播放同一张地图，我们这一带被标成了红色。
+N: At four in the afternoon, the river burst its banks, and the main road into Eastmere disappeared under a metre of water. // 下午四点，河水决堤，通往伊斯特米尔的主路被淹在一米深的水下。
+N: The buses stopped running. So did everything else on wheels. // 公共汽车停运了，其他带轮子的也全停了。
+N: Everything except the train. // 除了火车。
+N: You see, whoever built that line in eighteen forty-seven knew what they were doing. // 你看，1847 年修建那条线的人很清楚自己在做什么。
+N: They put it on a bank, three metres above the fields, and it has never once flooded. // 他们把铁轨修在路堤上，比田地高出三米，它从来没有被淹过。
+N: I was on the 17:42 that evening, and I'll never forget it. // 那天傍晚我坐的是 17 点 42 分的车，我永远忘不了。
+N: There was water on both sides, as far as the eye could see, and we were crossing it as if we were on a ship. // 两边都是水，一望无际，我们像坐船一样从上面穿过。
+N: The carriage was packed. There were nurses, a farmer with two wet dogs, and a woman holding a baby that was four days old. // 车厢里挤满了人。有护士，有一位带着两条湿漉漉的狗的农夫，还有一位抱着出生才四天的婴儿的女士。
+N: The ambulance couldn't get through, so the train had stopped at a farm crossing to pick them up. // 救护车过不来，所以火车在一个农场道口停下来接上了他们。
+N: Tom was handing out blankets and hot tea, and nobody was asked for a ticket. // 汤姆在给大家分发毯子和热茶，没有查任何人的票。
+N: Someone at the back started singing, and before long the whole carriage had joined in. // 后面有人唱起了歌，没过多久整个车厢都跟着唱了起来。
+N: I had my recorder with me, of course. I always do these days. // 我当然带着录音机。这些天我总是带着。
+N: The next morning, we put out an episode without any music, and without a single word from us. // 第二天早上，我们发布了一期节目，没有音乐，我们自己一个字也没说。
+N: It was just the rain, the wheels, and forty strangers singing out of tune. // 只有雨声、车轮声，和四十个陌生人跑调的歌声。
+N: By the end of the week, half a million people had heard it. // 到周末，已经有五十万人听过了。
+* let up = let up | （雨、风）减弱，停止
+* burst its banks | （河水）决堤，漫出河岸
+* as far as the eye can see = as far as the eye could see | 一望无际
+* be packed = was packed | 挤满了人
+* hand out = handing out | 分发
+* before long | 不久
+* join in = joined in | 加入，一起参与
+* out of tune | 走调，跑调
+? Why was the railway still working? | *It had been built above the level of the fields. | It had been repaired that week. | The river didn't reach Eastmere. @three metres above the fields
+? What had happened to the woman with the baby? | *An ambulance had been unable to reach her. | She had missed her bus. | She worked at the hospital. @The ambulance couldn't get through
+? What was unusual about Tom's behaviour? | *He didn't check any tickets. | He sang to the passengers. | He stopped the train twice. @nobody was asked for a ticket
+? What was special about the next episode? | *It contained only recorded sounds. | It was longer than usual. | It included an interview with Tom. @without a single word from us
+
+# 22 | B2 | Garage Number Nine | 九号车库
+g: What is in the envelope, and what do they find with it? // 信封里是什么？他们用它找到了什么？
+N: Idris came to the studio on a Thursday, in a suit and tie. // 星期四，伊德里斯来到录音室，穿着西装，打着领带。
+N: He sat down in front of the envelope and looked at it for a very long time. // 他在信封前坐下，盯着它看了很久很久。
+N: "I was too proud," he said at last. "That's the truth of it." // “是我太要强了，”他终于开口说，“这就是实话。”
+N: Then he took a knife out of his pocket and cut it open. // 然后他从口袋里掏出小刀，把信封割开。
+N: A key fell out on to the table. // 一把钥匙掉在桌上。
+N: There was a note as well, only three lines long. // 还有一张字条，只有三行字。
+N: "Idris. The bell didn't ring. I have it on tape. Garage nine, Station Road. Make them listen." // “伊德里斯。铃没有响。我录在磁带上了。车站路九号车库。让他们听。”
+N: Nobody knew what to say. // 谁也不知道该说什么。
+N: He had been carrying the answer around for twenty-eight years. // 二十八年来，他一直把答案带在身边。
+N: An hour later, the four of us were standing in front of a rusty green door. // 一小时后，我们四个人站在一扇生锈的绿色大门前。
+N: The key was stiff, but after a couple of tries, it turned. // 钥匙有点涩，但试了几次之后，转动了。
+N: I don't know what I'd been expecting, but it certainly wasn't this. // 我不知道自己原本期待什么，但肯定不是眼前这样。
+N: The walls were lined with shelves, from floor to ceiling, and every shelf was full of tapes. // 四面墙从地板到天花板全是架子，每个架子上都摆满了磁带。
+N: Each one was labelled in the same blue handwriting, with a date, a time, and a place. // 每一盘都用同样的蓝色字迹贴着标签，写着日期、时间和地点。
+N: "Snow on platform two." "The last steam train." "Idris laughing." // “二号站台的雪。”“最后一趟蒸汽火车。”“伊德里斯在笑。”
+N: He picked that one up and held it as though it might break. // 他拿起那一盘，捧在手里，好像它会碎掉似的。
+N: It was Daniel who found the one we were looking for. // 找到我们要的那盘的，是丹尼尔。
+N: It was on a shelf by itself, wrapped in a piece of cloth. // 它单独放在一层架子上，用一块布包着。
+N: The label said: "Signal box. Eighteenth of December. Do not lose this one." // 标签上写着：“信号楼。12 月 18 日。这一盘不能丢。”
+* at last | 终于，最后
+* fall out = fell out | 掉出来
+* carry around = carrying the answer around | 随身带着
+* after a couple of tries | 试了几次之后
+* be lined with = lined with shelves | 沿……排满
+* from floor to ceiling | 从地板到天花板
+* as though = as though | 好像，仿佛
+* by itself | 单独，独自
+? Why hadn't Idris opened the envelope before? | *His pride had stopped him. | He had lost it. | He was afraid of the police. @I was too proud
+? What did the note tell him? | *Rosa had proof that he was right. | Rosa was coming back. | Rosa wanted her tapes back. @I have it on tape
+? How were the tapes organised? | *They had labels with details of each recording. | They were in boxes by year. | They were not organised at all. @a date, a time, and a place
+? How did Idris treat the tape called "Idris laughing"? | *Very carefully | Angrily | With no interest @as though it might break
+
+# 23 | C1 | The Night Before the Hearing | 听证会前夜
+g: What advice does Maya give Nora about speaking in public? // 关于公开发言，玛雅给了诺拉什么建议？
+M: You've been staring at that page for twenty minutes. Talk to me. // 你盯着那一页看了二十分钟了。跟我说说吧。
+N: I can't do it, Maya. The very thought of standing up in front of all those people makes me feel sick. // 我做不到，玛雅。光是想到要在那么多人面前站起来，我就想吐。
+M: You talk to half a million people every week. // 你每周都对着五十万人说话。
+N: I talk to a microphone. It doesn't stare back. // 我是对着麦克风说话，它不会盯着我看。
+M: Fair point. So, what is it that you're actually afraid of? // 有道理。那么，你真正害怕的到底是什么？
+N: That I'll let everyone down. Idris has finally agreed to come. If I get it wrong, he'll have gone through all of this for nothing. // 怕我让所有人失望。伊德里斯终于答应来了。如果我搞砸了，他经历的这一切就都白费了。
+M: Okay. First of all, it doesn't all rest on your shoulders. // 好。首先，这一切并不是都压在你一个人肩上。
+M: Daniel will deal with the figures, and Idris can speak for himself. // 丹尼尔负责数据，伊德里斯可以自己说。
+M: Your job is simply to make them want to listen. And that, as it happens, is what you do best. // 你要做的只是让他们愿意听。而这恰好是你最擅长的。
+N: But what if they ask me something I can't answer? // 可万一他们问我答不上来的问题呢？
+M: Then you say, "I don't know, but I'll find out." You'd be amazed how much people respect that. // 那你就说：“我不知道，但我会去弄清楚。”你会惊讶人们有多尊重这样的回答。
+M: Whatever you do, don't read it out word for word. The moment you start reading, you'll lose them. // 不管怎样，千万别照着稿子逐字念。你一开始念稿，听众就走神了。
+N: What did you do, the first time you had to speak in public? // 你第一次公开讲话的时候是怎么做的？
+M: I threw up in a plant pot. // 我吐在了一个花盆里。
+N: Seriously? // 真的假的？
+M: Hand on heart. And then I went out and gave the best talk of my life. // 发誓是真的。然后我走上台，做了我这辈子最好的一次演讲。
+M: Being nervous isn't a sign that you're not ready. It's a sign that it matters. // 紧张并不表示你没准备好，而是说明这件事很重要。
+N: Rosa would probably tell me to stop looking and start listening. // 罗莎大概会叫我别再看了，开始听。
+M: She'd be right. When you get up there, take a breath, and wait until you can hear the room. // 她说得对。你站到台上，先深吸一口气，等到你能听见整个房间。
+M: Then tell them what you've heard. That's all there is to it. // 然后把你听到的告诉他们。就这么简单。
+* the very thought of = The very thought of | 光是想到……就
+* let someone down = let everyone down | 让人失望
+* for nothing | 白白地，徒劳
+* rest on someone's shoulders = rest on your shoulders | （责任）落在某人肩上
+* speak for oneself = speak for himself | 自己表达，为自己说话
+* word for word | 逐字逐句地
+* the moment = The moment you start | 一……就……
+* that's all there is to it = That's all there is to it | 就这么简单，仅此而已
+? What worries Nora most? | *Disappointing the people who rely on her | Forgetting her own name | Being recorded @let everyone down
+? How does Maya try to reassure her? | *By pointing out that others will share the work | By offering to speak instead of her | By telling her nobody will come @it doesn't all rest on your shoulders
+? What does Maya warn her against? | *Reading from a script | Admitting that she doesn't know something | Speaking too quietly @don't read it out word for word
+? According to Maya, what does being nervous show? | *That you care about what you're doing | That you haven't prepared enough | That you should wait @It's a sign that it matters
+
+# 24 | C1 | The Hearing | 听证会
+g: How do the three speakers try to persuade the audience? // 三位发言人分别怎样说服听众？
+C: Good morning. Linkway has never claimed that this is an easy decision. // 早上好。林克威从未说过这是一个容易的决定。
+C: Nobody would deny that the Eastmere line has a special place in local history. // 没有人会否认，伊斯特米尔线在本地历史上有着特殊的地位。
+C: Nevertheless, we cannot run a railway on nostalgia alone. // 然而，我们不能仅靠怀旧来经营铁路。
+C: On average, fewer than four hundred people a day use this service, and it loses money every time a train leaves the station. // 平均每天使用这条线的人不到四百，每开出一趟车都在亏钱。
+C: Were we to invest the same amount in buses, far more people would benefit. // 如果我们把同样的钱投到公交车上，受益的人会多得多。
+N: My name's Nora Blake, and I take the 8:10 every morning. // 我叫诺拉·布莱克，每天早上坐 8 点 10 分的车。
+N: Before I say anything else, I'd like us all to sit quietly for ten seconds. // 在说别的之前，我想请大家安静地坐十秒钟。
+N: Thank you. What did you hear? I heard a clock, some rain, and about three hundred people who took the day off to be here. // 谢谢。你们听到了什么？我听到了钟声、雨声，还有大约三百位专门请假来到这里的人。
+N: Ms Denholm told you that fewer than four hundred people use this line. // 登霍姆女士告诉大家，使用这条线的人不到四百。
+N: Not once did she mention that those people were counted in August, on a public holiday, and on days when half the trains were cancelled. // 她一次也没提到，那些人是在八月、在公共假日，以及在一半列车取消的日子里统计的。
+N: Over the past four weeks, our listeners have counted every passenger on every train. // 过去四个星期里，我们的听众数了每一趟车上的每一位乘客。
+N: The real figure is one thousand, two hundred and sixty. // 真实的数字是一千二百六十人。
+N: And this isn't the first time it has happened, which is why I'd like to hand over to someone who has waited a long time to be heard. // 而且这不是第一次发生了，所以我想把时间交给一位等了很久才有机会被听见的人。
+I: I'm not much of a speaker, so I'll keep it short. // 我不太会说话，所以就长话短说。
+I: In nineteen ninety-eight, this company told everybody that I had fallen asleep. // 1998 年，这家公司对所有人说我睡着了。
+I: I let them say it, because I had no proof, and after a while I almost believed it myself. // 我任由他们说，因为我没有证据，过了一段时间，连我自己都快相信了。
+I: This is the sound of my signal box, on the night of the storm. I'd ask you to listen for a bell. // 这是暴风雨那天晚上，我那座信号楼里的声音。请大家听一听有没有铃声。
+I: You can listen as long as you like. You won't hear one. // 你们想听多久就听多久。你们不会听到的。
+* have a special place in = has a special place in | 在……中有特殊地位
+* nevertheless = Nevertheless | 然而，尽管如此
+* on average = On average | 平均来说
+* were we to do something = Were we to invest | 如果我们……（正式的虚拟倒装）
+* take the day off = took the day off | 请一天假
+* not once did = Not once did | 一次也没有……（倒装强调）
+* hand over to = hand over to | 把发言权交给，移交给
+* not much of a = not much of a speaker | 不太算是，不擅长做……
+? What is Claire's main argument? | *The money would help more people if it were spent on buses. | The line has no historical value. | The trains are dangerous. @far more people would benefit
+? Why does Nora begin with ten seconds of silence? | *To make the audience pay attention | Because she has forgotten her speech | To show respect for someone who died @What did you hear
+? What does Nora accuse Linkway of? | *Leaving out important information about its figures | Losing the passenger records | Cancelling trains on purpose @Not once did she mention
+? What does Idris want the recording to show? | *The warning bell never rang. | He was awake all night. | The storm was very loud. @You won't hear one

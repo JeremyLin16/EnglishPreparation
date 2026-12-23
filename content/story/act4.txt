@@ -1,0 +1,269 @@
+# 25 | C1 | What the Tape Proved | 磁带证明了什么
+g: How can Daniel be sure that the recording is genuine? // 丹尼尔怎么能确定录音是真的？
+M: Daniel, since the hearing, Linkway has suggested that the tape could have been edited. Could it? // 丹尼尔，听证会之后，林克威暗示磁带可能被剪辑过。有这种可能吗？
+D: It's a perfectly reasonable question, and it's the first one I asked myself. // 这个问题完全合理，也是我问自己的第一个问题。
+D: But no, I'm as certain as I can be that nobody has tampered with it. // 但是不会，我可以非常肯定，没有人动过手脚。
+M: How can you tell? // 你怎么知道的？
+D: Electricity hums. The mains supply in this country vibrates about fifty times a second, and it gets into every recording made near a power socket. // 电是会嗡嗡响的。这个国家的交流电每秒大约振动五十次，凡是在插座附近录的音，里面都会有它。
+D: You'd hardly notice it, but it's there, rather like a watermark in a banknote. // 你几乎注意不到，但它确实在，就像钞票里的水印。
+D: Crucially, it's never perfectly steady. It speeds up and slows down by a tiny amount, depending on demand. // 关键在于，它从来不会完全稳定。它会随着用电需求稍微变快或变慢。
+M: And that pattern is unique? // 而这种变化规律是独一无二的？
+D: Like a fingerprint. If somebody had cut out even two seconds, the pattern would jump. // 就像指纹。哪怕有人剪掉两秒钟，这个规律都会出现跳跃。
+D: I've been through all four hours of it, and there isn't a single break. // 我把整整四个小时都检查过了，没有一处中断。
+M: So the bell can't have rung. // 所以铃不可能响过。
+D: Not in that room, it can't. And there's something else, which I almost overlooked. // 至少在那个房间里不可能。还有一点，我差点忽略了。
+D: At about twenty past nine, you hear footsteps, and then a man's voice saying, "I'll sort out that wire in the morning." // 大约九点二十分，你能听到脚步声，然后是一个男人的声音说：“那根线我明天早上再处理。”
+M: Meaning what, exactly? // 这到底是什么意思？
+D: Meaning that somebody must have known the bell was faulty, two hours before the tree came down. // 意思是，在树倒下来之前两个小时，就有人知道那个铃有故障。
+M: Whose voice is it? // 那是谁的声音？
+D: Idris recognised it immediately. It was the engineer who later signed the report. // 伊德里斯马上就认出来了。就是后来在报告上签字的那位工程师。
+M: The report that put the blame on Idris. // 就是把责任推给伊德里斯的那份报告。
+D: The very same. He died some years ago, so we'll never know whether he was ashamed of it. // 正是同一份。他几年前已经去世了，所以我们永远不会知道他有没有为此感到羞愧。
+D: But he ought to have said something, and he can't have forgotten. // 但他本应该说出来，而且他不可能忘记。
+* tamper with = tampered with | （恶意地）改动，做手脚
+* hardly notice = You'd hardly notice | 几乎注意不到
+* by a tiny amount | 以极小的幅度
+* cut out = cut out | 剪掉，删去
+* can't have done = can't have rung | 不可能做过（对过去的否定推测）
+* sort out = sort out | 处理，解决
+* put the blame on = put the blame on | 把责任推给
+* ought to have done = ought to have said | 本应该（却没有）
+? What does Daniel say about the sound of electricity? | *It leaves a unique pattern in recordings. | It makes old recordings hard to hear. | It can be removed with software. @Like a fingerprint
+? What would show that the tape had been edited? | *A sudden change in the background pattern | A loud click | A missing label @the pattern would jump
+? What did Daniel almost miss? | *A conversation about a fault in the system | The sound of the tree falling | Rosa's own voice @I'll sort out that wire
+? What does the recording suggest about the engineer? | *He knew about the problem before the accident. | He was not in the building. | He tried to help Idris. @known the bell was faulty
+
+# 26 | C1 | The Voice on the Phone | 电话里的声音
+g: Who is really calling, and why can't she speak to Nora directly? // 真正打电话来的是谁？她为什么不能直接和诺拉说话？
+N: The phone rang at ten to midnight, and I knew before I picked it up that something was different. // 电话在差十分钟到午夜时响起，还没接起来，我就知道有什么不一样。
+N: There was no voice at the other end, just waves, and beneath them a slow, heavy bell. // 电话那头没有人说话，只有海浪声，海浪下面是一口缓慢而低沉的钟。
+N: I remembered what Grace had told us about her birthdays, so I said the only thing I could think of. // 我想起格蕾丝讲过的生日电话，于是说出了我唯一能想到的话。
+N: "Thank you, Rosa." // “谢谢你，罗莎。”
+N: For a moment, nothing happened. Then somebody coughed. // 有一会儿，什么也没发生。然后有人咳嗽了一声。
+B: Er, hello? Is that Nora Blake? My name's Ben. I live next door to Rosa. // 呃，你好？是诺拉·布莱克吗？我叫本，住在罗莎隔壁。
+N: She's there? She's actually there with you? // 她在那儿？她真的就在你旁边？
+B: She's sitting right beside me. She asked me to hold the phone out of the window. // 她就坐在我旁边。她让我把电话伸到窗外去。
+N: Could I talk to her? // 我能和她说话吗？
+B: You could, but I'm afraid she wouldn't hear you. She's been completely deaf for six years. // 可以，但恐怕她听不见你说话。她完全失聪已经六年了。
+N: I didn't know what to say. All that time, I had imagined her listening to us. // 我不知道该说什么。这么久以来，我一直想象着她在听我们的节目。
+B: She reads the transcripts, mind you. Every episode, twice. I print them out for her at work. // 不过她会读文字稿。每一期都读两遍。我在单位帮她打印出来。
+B: She says your editing is good, but that you leave the pauses too short. // 她说你剪得不错，但停顿留得太短。
+N: That does sound like her. // 这听起来确实像她。
+B: Hang on, she's writing something down. She wants me to read it out to you. // 等一下，她在写东西。她让我念给你听。
+B: "I saw what you did for Idris. I should have done it myself, a long time ago." // “我看到了你为伊德里斯做的事。那本来是我自己早就该做的。”
+B: "There is one recording left, but I can't make it on my own." // “还剩最后一段录音，但我一个人没法完成。”
+B: "Come to Saltby, and bring the old man with you, if he'll come." // “来索尔特比吧，把那个老头也带来，如果他愿意来的话。”
+B: And then she's written, "Tell him I'll make the coffee, and there won't be any milk in it." // 然后她还写着：“告诉他，咖啡我来泡，不会放牛奶。”
+* pick up = picked it up | 接（电话）
+* at the other end | （电话）那一头
+* the only thing I could think of | 我唯一能想到的
+* out of the window | 伸到窗外
+* mind you | 不过，话说回来（口语补充）
+* print out = print them out | 打印出来
+* write something down = writing something down | 写下来
+* on my own | 独自，靠自己
+? Why did Nora say "Thank you, Rosa"? | *She recognised a habit that Grace had described. | Ben had told her to. | She had been expecting the call. @what Grace had told us about her birthdays
+? What did Nora learn about Rosa? | *She had lost her hearing. | She had never heard of the podcast. | She was living with Ben's family. @completely deaf for six years
+? How has Rosa been following the podcast? | *By reading what was said | By listening with a neighbour | By watching videos @She reads the transcripts
+? What does Rosa ask Nora to do? | *Visit her with Idris | Delete one of the episodes | Send her the tapes @Come to Saltby
+
+# 27 | C1 | A House by the Sea | 海边的房子
+g: How do Rosa and Idris greet each other after so many years? // 这么多年以后，罗莎和伊德里斯是怎样打招呼的？
+N: Idris said barely a word on the way to Saltby. // 去索尔特比的路上，伊德里斯几乎一句话也没说。
+N: He had polished his shoes, and he was holding the tape called "Idris laughing" on his knees. // 他把鞋子擦得发亮，膝上捧着那盘叫作“伊德里斯在笑”的磁带。
+N: The house stood at the very end of the road, facing the water, with paint peeling off the door. // 房子在路的尽头，面朝大海，门上的油漆一片片剥落。
+N: I raised my hand to knock, and then realised how pointless that would be. // 我抬起手想敲门，随即意识到这毫无意义。
+N: But the door opened anyway. // 可门还是开了。
+N: She must have felt our footsteps through the floor. // 她一定是从地板的震动感觉到了我们的脚步。
+N: Rosa was smaller than I had pictured, with short white hair and an enormous green jumper. // 罗莎比我想象的瘦小，留着短短的白发，穿着一件宽大的绿色毛衣。
+N: She looked at me first, then past me, and her face changed completely. // 她先看了看我，又看向我身后，神情一下子变了。
+N: For a long while, neither of them moved. // 很长一段时间，两个人都没有动。
+N: Then Idris took a notebook out of his coat and wrote something down, slowly, in capital letters. // 然后伊德里斯从大衣里掏出一个笔记本，慢慢地用大写字母写下几个字。
+N: It said: "I NEVER OPENED IT. I'M SORRY." // 上面写着：“我一直没打开。对不起。”
+N: She read it twice, took the pen out of his hand, and wrote underneath. // 她读了两遍，从他手里拿过笔，在下面写了几个字。
+N: "Stubborn old fool. Come in, you're letting the heat out." // “倔老头。快进来，暖气都跑掉了。”
+N: We spent the whole afternoon passing that notebook round the kitchen table. // 整个下午，我们就围着厨房的桌子传递那个笔记本。
+N: You would think a conversation like that would feel awkward, but it was quite the opposite. // 你也许以为这样的交谈会很尴尬，但恰恰相反。
+N: Nobody interrupted, nobody raised their voice, and nobody said anything they didn't mean. // 没有人打断，没有人提高嗓门，也没有人说言不由衷的话。
+N: At one point, Idris held out the tape, and she shook her head and tapped her ear. // 有一刻，伊德里斯把磁带递过去，她摇摇头，点了点自己的耳朵。
+N: So he put it into her old machine, pressed play, and laid her hand flat against the speaker. // 于是他把磁带放进她那台旧机器，按下播放键，把她的手平放在扬声器上。
+N: I watched her feel him laughing. // 我看着她用手掌感受他的笑声。
+* barely a word | 几乎一句话也没有
+* on the way to | 在去……的路上
+* peel off = peeling off | 剥落
+* than I had pictured | 比我想象的要……
+* write down = wrote something down | 写下
+* quite the opposite | 恰恰相反
+* raise one's voice = raised their voice | 提高嗓门
+* at one point = At one point | 有一刻，曾经一度
+? How did Rosa know that they had arrived? | *She felt them through the floor. | She had been waiting outside. | Nora knocked loudly. @felt our footsteps
+? What did Idris want to tell her first? | *That he regretted not opening her envelope | That he had been right all along | That he had missed her coffee @I NEVER OPENED IT
+? What does Nora say about their conversation? | *Writing made it more sincere. | It was slow and uncomfortable. | They argued a great deal. @nobody said anything they didn't mean
+? What happened at the end of the visit? | *Rosa experienced a recording through touch. | Rosa asked Idris to leave. | The machine broke down. @laid her hand flat against the speaker
+
+# 28 | C1 | Why She Left | 她为什么离开
+g: What does Rosa regret, and what doesn't she regret? // 罗莎后悔什么？不后悔什么？
+R: This is the sixth recording, and the hardest one to make. // 这是第六段录音，也是最难录的一段。
+R: Six weeks before the storm, a doctor told me that I was losing my hearing. // 暴风雨来临的六个星期前，一位医生告诉我，我正在失去听力。
+R: It might take ten years, he said, or it might take twenty, but there was nothing to be done. // 他说，可能要十年，也可能要二十年，但没有任何办法。
+R: Had I been a painter, or a baker, I might have coped. // 假如我是个画家，或者面包师，也许还能应付得来。
+R: But sound was the only thing I had ever been any good at. // 可声音是我唯一擅长过的东西。
+R: I didn't tell a soul. I was too ashamed, as though it were somehow my own fault. // 我没有告诉任何人。我觉得太丢脸了，好像这是我自己的错似的。
+R: Then came the storm. When I played the tape back, I knew exactly what it meant for Idris. // 接着就是那场暴风雨。我回放磁带的时候，很清楚它对伊德里斯意味着什么。
+R: I took it to the company the very next day, and I was told, very politely, to mind my own business. // 第二天我就把它交给公司，他们非常客气地叫我别多管闲事。
+R: If I made any trouble, they said, the line would be the first to go. // 他们说，如果我惹麻烦，这条线就会第一个被关掉。
+R: So I wrote to Idris, I sent him the key, and I got on a train. // 于是我给伊德里斯写了信，把钥匙寄给他，然后上了一趟火车。
+R: I took it for granted that he would open it. It never occurred to me that he wouldn't. // 我理所当然地以为他会拆开。我从没想过他不会。
+R: It was only last year, when I read about the line, that I looked up his name and saw the truth. // 直到去年，我读到关于这条线的消息，查了他的名字，才看到真相。
+R: He had never been cleared. // 他的名誉从未得到恢复。
+R: No sooner had I read it than I started packing up the recorder. // 我一读完，就开始收拾那台录音机。
+R: I regret not knocking on his door. I regret every birthday call that I was too frightened to speak on. // 我后悔没有去敲他的门。我后悔每一次生日电话里，自己都害怕得不敢开口。
+R: What I don't regret is listening. // 我不后悔的，是倾听。
+R: People feel sorry for me, but they needn't. // 人们同情我，其实大可不必。
+R: I've got forty years of sounds in my head, and I can play any of them whenever I like. // 我脑子里存着四十年的声音，想听哪一段就能播放哪一段。
+* cope = I might have coped | 应付，对付得来
+* not tell a soul = didn't tell a soul | 没有告诉任何人
+* play back = played the tape back | 回放
+* mind one's own business = mind my own business | 别多管闲事
+* it occurs to someone = It never occurred to me | （念头）出现，想到
+* look up = looked up his name | 查找
+* no sooner ... than = No sooner had I read it than | 一……就……（倒装）
+* whenever I like | 任何我想……的时候
+? Why was Rosa so upset by the doctor's news? | *Her whole life had been built around sound. | She had just started a new job. | She couldn't afford treatment. @the only thing I had ever been any good at
+? How did the company react to the tape? | *They warned her not to cause problems. | They offered her money. | They promised to investigate. @mind my own business
+? What mistake did Rosa make about Idris? | *She assumed he had read her message. | She thought he had moved away. | She believed he was guilty. @took it for granted that he would open it
+? How does Rosa feel about being deaf now? | *She doesn't want people to pity her. | She is angry with her doctor. | She hopes to be cured. @they needn't
+
+# 29 | C1 | The Science of Silence | 寂静的科学
+n: 这是故事里的讲座。用瞳孔大小测量“倾听负荷”、大脑会对缺失的声音作出反应，都是真实的研究方向；但“每天二十分钟、五个星期”的实验是为剧情虚构的。
+g: What does Dr Osei say about how the brain listens? Listen for the missing words. // 奥塞医生怎么说大脑是如何听的？边听边找缺少的词。
+O: Good morning. My name is Amara Osei, and I'm an audiologist, which means that I study hearing for a living. // 早上好。我叫阿玛拉·奥塞，是一名听力学家，也就是说，研究听力是我的工作。
+O: I'd like to begin by getting rid of a common misunderstanding. // 首先我想消除一个常见的误解。
+O: We tend to think that we hear with our ears, but strictly speaking, we hear with our brains. // 我们往往认为自己是用耳朵听，但严格来说，我们是用大脑听。
+O: The ear merely collects vibrations. It's the brain that turns them into meaning. // 耳朵只是收集振动，是大脑把它们变成意义。
+O: This explains why listening to a foreign language can be so exhausting. // 这就解释了为什么听外语会那么累。
+O: Your ears are working perfectly well, but your brain has to guess, and guessing uses up an enormous amount of energy. // 你的耳朵工作得非常好，但大脑必须去猜，而猜测会消耗大量精力。
+O: We call this listening effort, and we can actually measure it, by looking at the size of a person's pupils. // 我们把这叫作“倾听负荷”，而且可以测量，方法是观察一个人瞳孔的大小。
+O: The harder the brain is working, the wider they open. // 大脑工作得越费力，瞳孔就张得越大。
+O: Now, here is the encouraging part. With practice, that effort goes down, even when hearing itself doesn't improve at all. // 下面是鼓舞人心的部分。只要练习，这种负荷就会下降，哪怕听力本身完全没有改善。
+O: In one study, volunteers trained for just twenty minutes a day over a period of five weeks. // 在一项研究中，志愿者每天只训练二十分钟，持续五个星期。
+O: What made the difference wasn't how long they practised, but how regularly. // 起决定作用的不是练了多久，而是有没有坚持。
+O: Those who skipped days and tried to make up for it at the weekend gained remarkably little. // 那些平时缺练、想在周末补回来的人，收获少得惊人。
+O: Let me finish with something rather surprising about silence. // 最后，我想讲一个关于寂静的、相当令人意外的发现。
+O: When a sound that we expect fails to arrive, the brain responds just as strongly as it does to a real one. // 当我们期待的声音没有出现时，大脑的反应和听到真实声音时一样强烈。
+O: In other words, we don't simply hear what is there. We also hear what ought to be. // 换句话说，我们不仅听见存在的东西，也听见本该存在的东西。
+O: A retired sound recordist once told me that this was the third layer of listening. // 一位退休的录音师曾经告诉我，这就是倾听的第三层。
+O: She had worked it out for herself, forty years before the rest of us caught up. // 她自己悟出了这一点，比我们其他人早了四十年。
+* for a living | 作为职业，以……为生
+* strictly speaking | 严格来说
+* turn something into = turns them into | 把……变成
+* use up = uses up | 耗尽，用完
+* the harder ..., the wider ... = The harder the brain is working, the wider | 越……越……
+* make up for = make up for it | 弥补
+* fail to do something = fails to arrive | 未能，没有
+* in other words = In other words | 换句话说
+_ Dr Osei says that, strictly speaking, we hear with our ___. | brains / brain @hear with our brains
+_ Researchers measure listening effort by looking at people's ___. | pupils / eyes @pupils
+_ In one study, volunteers trained for ___ minutes a day. | twenty / 20 @twenty minutes a day
+_ The training lasted for ___ weeks. | five / 5 @five weeks
+_ Success depended on how ___ people practised. | regularly @how regularly
+_ The brain also responds when an expected sound fails to ___. | arrive @fails to arrive
+
+# 30 | C1 | The Decision | 决定
+g: What exactly has Linkway decided? // 林克威究竟做了什么决定？
+J: Campaigners are celebrating tonight, after Linkway Trains announced that the Eastmere line will remain open. // 今晚，活动人士正在庆祝，此前林克威铁路公司宣布伊斯特米尔线将继续运营。
+J: The company had been widely expected to go ahead with the closure in spite of growing public opposition. // 此前外界普遍预计，尽管公众的反对声越来越大，公司仍会推进停运。
+J: However, following a hearing at which serious doubts were raised about its figures, it has been forced to think again. // 然而，在听证会上，其数据受到严重质疑，公司不得不重新考虑。
+J: Services will now run for a trial period of three years, during which passenger numbers will be monitored by an independent body. // 列车将先试运行三年，期间客流量由独立机构监测。
+J: In a statement, the regional director, Claire Denholm, admitted that the original survey had been, in her words, less than ideal. // 地区总监克莱尔·登霍姆在声明中承认，最初的调查，用她的话说，“不太理想”。
+C: We got this wrong, and we should have listened sooner. // 我们弄错了，我们本该早点倾听大家的意见。
+C: I would also like to apologise, on behalf of the company, to Mr Idris Vaughan. // 我还想代表公司，向伊德里斯·沃恩先生道歉。
+C: The record of the nineteen ninety-eight accident will be corrected with immediate effect. // 1998 年事故的记录将立即更正。
+J: Mr Vaughan, who is seventy-six, was greeted by cheering crowds at Eastmere station this afternoon. // 今天下午，七十六岁的沃恩先生在伊斯特米尔站受到了人群的欢呼迎接。
+J: Mr Vaughan, how does it feel to have your name cleared at last? // 沃恩先生，终于恢复了名誉，感觉怎么样？
+I: Late. It feels late. But I'll take it. // 迟了。感觉来得太迟了。不过我接受。
+I: Don't thank me, though. Thank the lass who couldn't leave a recorder alone. // 不过别谢我。要谢就谢那个放不下一台录音机的姑娘。
+J: Not everybody is satisfied, however. // 不过，并不是所有人都满意。
+J: Some passengers have pointed out that three years is not a guarantee, and that ticket prices are likely to rise. // 有乘客指出，三年并不是保证，而且票价很可能上涨。
+J: As for the podcast that started it all, its young presenter was nowhere to be found. // 至于引发这一切的那档播客，它年轻的主持人却不见踪影。
+J: According to a colleague, she was, and I quote, "on a train, listening to something". // 据她的一位同事说，她当时——我引用原话——“正在火车上听东西”。
+* in spite of | 尽管
+* raise doubts about = serious doubts were raised about | 对……提出质疑
+* think again | 重新考虑
+* on behalf of | 代表
+* with immediate effect | 立即生效
+* point out = pointed out | 指出
+* as for = As for | 至于
+* nowhere to be found | 哪儿也找不到
+? Why did Linkway change its mind? | *Its evidence had been seriously questioned. | It had received money from the government. | The trains had become profitable. @serious doubts were raised
+? What does Claire admit? | *The first survey was not good enough. | The company knew Idris was innocent. | The buses were too slow. @less than ideal
+? How does Idris react? | *He is pleased, but feels it has taken too long. | He refuses the apology. | He is not interested at all. @It feels late
+? What are some passengers still worried about? | *The arrangement is not permanent. | There will be fewer trains. | The station will be moved. @three years is not a guarantee
+
+# 31 | C1 | The Seventh Recording | 第七段录音
+g: What is the last recording, and why does Rosa need Nora? // 最后一段录音是什么？罗莎为什么需要诺拉？
+N: We're on the beach at Saltby. It's ten to six in the morning, and it's absolutely freezing. // 我们在索尔特比的海滩上。现在是早上五点五十分，冷得要命。
+N: Rosa's next to me. She's reading what I say on a tablet, and Ben's going to speak her answers. // 罗莎在我旁边。她在平板电脑上读我说的话，她的回答由本来念。
+N: So, Rosa, you said you couldn't make this one on your own. What are we recording? // 那么，罗莎，你说过你没法一个人完成这段录音。我们要录什么？
+B: She says, "You tell me. I can't hear a thing." // 她说：“你来告诉我吧，我什么也听不见。”
+N: Oh. You want me to describe it. // 哦，你想让我描述出来。
+B: "In as much detail as you can. Don't say it's beautiful. Tell me what's there." // “越详细越好。别说它很美，告诉我有什么。”
+N: Okay. Well, the waves are coming in at an angle, so each one starts on the left and runs away to the right, like someone tearing paper very slowly. // 好的。嗯，海浪是斜着涌来的，所以每一道都从左边开始，往右边跑开，就像有人在很慢很慢地撕纸。
+N: Underneath that, there are little stones being dragged back, and they rattle, as if they're complaining. // 在那下面，小石子被水往回拖，哗啦哗啦地响，好像在抱怨。
+B: "Good. Further out." // “很好。再远一点。”
+N: There's the bell. It's slower than it was last time, so the sea must be calmer. // 有那口钟。它比上次慢，所以海面一定更平静。
+N: And behind us, there's a gate that needs oiling. // 我们身后，还有一扇需要上油的门。
+B: She's laughing. She says that gate has needed oiling since two thousand and three. // 她在笑。她说那扇门从 2003 年起就该上油了。
+N: Rosa, may I ask you something? Why seven recordings? Why not just write a letter? // 罗莎，我能问你一件事吗？为什么要七段录音？为什么不直接写封信？
+B: "Because a letter tells you what somebody thinks. I wanted to find someone who would learn to hear for themselves." // “因为信只能告诉你别人怎么想。我想找到一个愿意自己学会去听的人。”
+B: "If you'd been given the answer on the first day, you would have handed it in and forgotten about it." // “如果第一天就把答案给你，你会把它交上去，然后忘得一干二净。”
+N: That's probably true. // 大概是真的。
+B: She says, "Now let the tape run for a minute, and don't say anything at all." // 她说：“现在让录音再转一分钟，什么也别说。”
+N: So this is the seventh recording. // 所以，这就是第七段录音。
+N: It isn't a message, and there isn't a clue. It's just a morning, with nothing missing. // 它不是留言，也没有线索。它只是一个早晨，什么也不缺。
+* can't hear a thing = I can't hear a thing | 什么也听不见
+* in detail = In as much detail as you can | 详细地
+* at an angle | 斜着，成一定角度
+* further out = Further out | 更远处（海面、外面）
+* need doing = needs oiling | 需要被……
+* for themselves = learn to hear for themselves | 亲自，靠自己
+* forget about it = forgotten about it | 忘掉这件事
+* not ... at all = don't say anything at all | 一点也不，完全不
+? What does Rosa want Nora to do? | *Describe the sounds in words | Record her voice | Explain how the tablet works @You want me to describe it
+? What does Rosa not want? | *A general opinion about the scene | A long description | Any mention of the bell @Don't say it's beautiful
+? How does Nora know that the sea is calmer? | *From the speed of the bell | From the colour of the water | From what Ben tells her @It's slower than it was last time
+? Why did Rosa hide seven recordings instead of writing a letter? | *She wanted the finder to develop a skill. | She was afraid of being found. | She didn't like writing. @learn to hear for themselves
+
+# 32 | C1 | The 8:10, One Year Later | 8:10，一年以后
+g: What does Nora do with the recorder, and why? // 诺拉怎样处理那台录音机？为什么？
+N: The 8:10 to Cambridge is never empty, and these days it's fuller than ever. // 8 点 10 分开往剑桥的火车从来不空，如今更是比以往任何时候都挤。
+N: Tom isn't on it any more. He passed his final exams in June, and he's helping to design signals that nobody will ever have to doubt. // 汤姆已经不在这趟车上了。他六月通过了期末考试，现在正参与设计再也不会让人怀疑的信号系统。
+N: Idris is on it every Thursday, on his way to the sound archive, where he has been put in charge of the railway collection. // 伊德里斯每个星期四都坐这趟车去声音档案馆，他现在负责那里的铁路收藏。
+N: He complains about it constantly, and he has never been late. // 他整天抱怨，却从来没有迟到过。
+N: Grace drives down to Saltby whenever she can, and she has learned to sign faster than any of us. // 格蕾丝一有空就开车去索尔特比，她的手语学得比我们谁都快。
+N: And Rosa, who once told me that sounds don't last for ever, has filled another two notebooks with other people's descriptions of them. // 而罗莎，那个曾经告诉我声音不会永远存在的人，又用两个笔记本记满了别人对声音的描述。
+N: People ask me what I've learned from all this, and I never know quite how to put it. // 人们问我从这一切中学到了什么，我总是不太知道该怎么说。
+N: I used to think that being good at listening meant catching every word. // 我以前觉得，听力好就是能听清每一个词。
+N: If I missed something, I'd panic, and then I'd miss the next thing as well. // 要是漏听了什么，我就会慌，接着连后面的也漏掉。
+N: Now I let it go, and I carry on, and more often than not, the meaning catches up with me. // 现在我会放过它，继续往下听，而意思往往会自己跟上来。
+N: You don't get there in a week. You get there a few minutes at a time, on an ordinary train, on an ordinary morning. // 这不是一个星期就能做到的。你是在一趟普通的火车上，在一个个普通的早晨，每次几分钟，慢慢走到那里的。
+N: Which brings me to today. // 说到这里，就要说到今天了。
+N: It's twenty-five to nine, and we've just crossed the river. // 现在是八点三十五分，我们刚刚过了河。
+N: In my bag there's a small silver recorder with new batteries, and in my hand there's a piece of paper. // 我的包里有一台换了新电池的银色小录音机，手里有一张纸条。
+N: I spent all weekend wondering what to write on it, and in the end I decided not to change a word. // 我整个周末都在想该在上面写什么，最后决定一个字也不改。
+N: "If found, please listen." // “如果捡到，请听。”
+N: We're pulling in now. I'm going to stand up, and I'm going to leave something behind. // 火车正在进站。我要站起来了，我要落下一样东西。
+N: Seat fourteen, by the window. // 14 号座位，靠窗。
+N: I hope that you'll be curious. // 我希望你会好奇。
+* than ever = fuller than ever | 比以往任何时候都……
+* be in charge of = put in charge of | 负责，主管
+* whenever she can | 一有机会就
+* how to put it | 怎么说，怎么表达
+* carry on = I carry on | 继续
+* more often than not | 往往，多半
+* at a time = a few minutes at a time | 每次，一次
+* in the end = in the end | 最后，终于
+? What is Idris doing now? | *Looking after recordings of the railway | Working in the signal box again | Living in Saltby with Rosa @put in charge of the railway collection
+? How has Nora's idea of listening changed? | *She no longer tries to understand every word. | She now takes notes on everything. | She prefers reading to listening. @Now I let it go
+? What does Nora believe about improving? | *It happens gradually, through regular practice. | It depends on natural talent. | It takes about a week. @a few minutes at a time
+? What is Nora about to do at the end? | *Leave the recorder for a stranger to find | Give the recorder back to Rosa | Hand it in to lost property @leave something behind

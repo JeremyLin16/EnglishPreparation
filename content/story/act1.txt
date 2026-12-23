@@ -1,0 +1,290 @@
+# 01 | B2 | The Recorder on Seat 14 | 14 号座位上的录音机
+g: What does Nora find, and what does she decide to do with it? // 诺拉发现了什么？她决定怎么处理？
+N: The 8:10 to Cambridge is never empty, but that Monday there was one free seat. // 8 点 10 分开往剑桥的火车从来不空，但那个星期一还剩一个空位。
+N: It was seat fourteen, by the window, and I soon found out why nobody had taken it. // 是靠窗的 14 号座位，我很快就知道了为什么没人坐。
+N: Somebody had left something behind. // 有人落下了东西。
+N: It was a small silver recorder, the kind journalists used to carry around before everybody had a smartphone. // 是一台银色的小录音机，就是人人都有智能手机之前，记者随身带的那种。
+N: There was a piece of paper stuck to the back, and on it, in neat blue handwriting, were just five words. // 背面贴着一张纸条，上面用工整的蓝色字迹写着短短五个词。
+N: "If found, please listen. Rosa." // “如果捡到，请听。罗莎。”
+N: I looked around the carriage. // 我环顾了一下车厢。
+N: A man was reading the news, two students were half asleep, and nobody was paying any attention to me. // 一个男人在看新闻，两个学生半睡半醒，没有人注意我。
+N: I should explain that I'm not normally the sort of person who touches other people's things. // 我得说明一下，我平时不是那种会乱碰别人东西的人。
+N: But it was my first day in a new job, I was nervous, and I needed something to take my mind off it. // 可那天是我新工作的第一天，我很紧张，需要点什么来转移注意力。
+N: So I plugged in my headphones and pressed play. // 于是我插上耳机，按下了播放键。
+N: At first there was nothing but the sound of a train. // 一开始只有火车的声音。
+N: Not my train, though. // 但不是我坐的这一趟。
+N: It was slower and heavier, and I could make out a whistle in the distance. // 它更慢、更沉，我还能听出远处有一声汽笛。
+N: Then a woman began to speak. // 接着，一个女人开始说话。
+N: Her voice was calm, and she sounded as if she were smiling. // 她的声音很平静，听起来像是在微笑。
+N: "You're sitting in seat fourteen," she said. "Good. I was hoping somebody curious would turn up." // “你正坐在 14 号座位上，”她说，“很好。我一直希望会有个好奇的人出现。”
+N: I took the headphones off straight away and looked behind me. // 我立刻摘下耳机，回头看了看。
+N: Of course, there was nobody there. // 当然，后面没有人。
+N: By the time we pulled into Cambridge, I had made up my mind. // 火车驶进剑桥站的时候，我已经打定了主意。
+N: I would hand the recorder in to the lost property office after work. // 下班以后，我会把录音机交到失物招领处。
+N: But first, I was going to listen to the rest. // 但在那之前，我要把剩下的听完。
+* leave something behind = left something behind | 落下，遗留
+* pay attention to = paying any attention to | 注意，关注
+* take someone's mind off something = take my mind off it | 转移注意力，让人暂时不去想
+* nothing but | 只有，除了……什么也没有
+* make out | （勉强）听清，辨认出
+* turn up | 出现，露面
+* make up one's mind = made up my mind | 下定决心，打定主意
+* hand in = hand the recorder in | 上交，提交
+? Why was Nora nervous that morning? | *She was starting a new job. | She was late for an exam. | She had got on the wrong train. @my first day in a new job
+? What did the sound on the recording tell her at first? | *It had been made on a different train. | The recorder was broken. | Her own train was too loud. @Not my train
+? What surprised Nora about the speaker? | *She seemed to know where Nora was sitting. | Nora recognised her voice. | She sounded frightened. @You're sitting in seat fourteen
+? What does Nora plan to do in the end? | *Hear everything before giving it back | Give it to one of the students | Put it back on the seat @listen to the rest
+
+# 02 | B2 | If Found, Please Listen | 如果捡到，请听
+g: What does Rosa ask the listener to do? // 罗莎请听的人做什么？
+R: Hello. My name is Rosa, and I'm very glad you picked this up. // 你好。我叫罗莎，很高兴你把它捡了起来。
+R: I don't know who you are, of course, or when you're listening to this. // 当然，我不知道你是谁，也不知道你是什么时候听到这段录音的。
+R: But if you're the kind of person who presses play, we'll probably get on. // 但如果你是那种会按下播放键的人，我们大概合得来。
+R: Let me tell you a little about myself. // 让我简单介绍一下自己。
+R: I've spent most of my life recording sounds that nobody else bothers to notice. // 我这一辈子，大部分时间都在录那些没人在意的声音。
+R: Not music, and not famous people. // 不是音乐，也不是名人。
+R: Doors. Footsteps. Rain on a station roof. // 门。脚步声。雨打在车站屋顶上的声音。
+R: People think sounds last for ever, but they don't. // 人们以为声音会永远都在，其实不会。
+R: They disappear every day, and hardly anyone notices until it's too late. // 它们每天都在消失，几乎没有人注意到，等注意到时已经太晚了。
+R: So, over the years, I hid seven recordings along this railway line. // 所以这些年来，我在这条铁路沿线藏了七段录音。
+R: Each one leads to the next, a bit like a treasure hunt. // 每一段都通向下一段，有点像寻宝游戏。
+R: I'm afraid there's no gold at the end of it. // 恐怕尽头没有金子。
+R: But I promise you it will be worth the effort. // 但我保证，这番功夫不会白费。
+R: Now, before you start, there are two rules. // 开始之前，有两条规则。
+R: Rule number one: don't rush. If you're in a hurry, put this back and leave it for somebody else. // 第一条：别急。如果你赶时间，就把它放回去，留给别人。
+R: Rule number two: don't rely on your eyes. // 第二条：别依赖你的眼睛。
+R: Whenever you get stuck, stop looking and start listening. // 每当你卡住的时候，就别再看了，开始听。
+R: Right. Here is your first clue. // 好了，这是你的第一条线索。
+R: In Cambridge, not far from the river, there's a bell that is always two minutes late. // 在剑桥，离河不远的地方，有一口钟总是晚两分钟。
+R: Everybody complains about it, but nobody has ever got round to fixing it. // 每个人都在抱怨，却从来没有人抽空去修。
+R: Find the bell, sit down, and wait for it to ring. // 找到那口钟，坐下来，等它响。
+R: You'll be surprised how much you can hear in two minutes. // 你会惊讶于两分钟里能听到多少东西。
+* get on (with someone) = get on | （与人）合得来
+* bother to do something = bothers to notice | 费心去做，肯花力气去做
+* hardly anyone | 几乎没有人
+* be worth the effort | 值得花这番功夫
+* be in a hurry = in a hurry | 赶时间，匆忙
+* rely on | 依赖，依靠
+* get stuck | 卡住，遇到困难无法继续
+* get round to doing something = got round to fixing | 终于抽出时间去做
+? What kind of sounds does Rosa like to record? | *Ordinary ones that people ignore | The voices of well-known people | Music played at stations @nobody else bothers to notice
+? What does Rosa say about the treasure hunt? | *It isn't about finding anything valuable. | It will take about seven days. | Only one person has finished it. @no gold at the end
+? What should the listener do when they have a problem? | *Pay attention to what they can hear | Look around more carefully | Ask somebody for help @start listening
+? What is unusual about the bell? | *It never rings at the right time. | It rings for two minutes. | It can only be heard from the river. @two minutes late
+
+# 03 | B2 | Lost Property | 失物招领处
+g: Why doesn't Nora leave the recorder at the office? // 诺拉为什么没有把录音机留在失物招领处？
+T: Morning. Sorry about the queue. What have you lost? // 早上好。抱歉让你排队了。你丢了什么？
+N: Nothing, actually. I've found something. It was on the 8:10 on Monday. // 其实我没丢东西，是捡到了东西。是星期一在 8 点 10 分那趟车上捡到的。
+T: Oh, that's my train. I'm Tom. I check the tickets, and on Wednesdays I look after this place as well. // 哦，那是我跟的车。我叫汤姆，负责查票，星期三也顺便看着这里。
+N: I'm Nora. I've just moved to Eastmere, so I'll be on it every day from now on. // 我叫诺拉。我刚搬到伊斯特米尔，所以从现在起每天都会坐这趟车。
+T: Poor you. So, what have we got? // 那可辛苦你了。让我看看是什么？
+N: It's an old recorder. It was on seat fourteen. // 一台旧录音机，放在 14 号座位上。
+T: Seat fourteen? Are you sure? // 14 号座位？你确定吗？
+N: Positive. Why, what's wrong with seat fourteen? // 非常确定。怎么了，14 号座位有什么问题？
+T: Nothing's wrong with it. It's just that regular passengers tend to avoid it. // 没什么问题。只是常坐这趟车的人往往会避开它。
+T: There used to be a woman who sat there every single morning, years before my time. // 以前有位女士每天早上都坐那里，那是我来之前很多年的事了。
+T: People say she had a microphone with her, and she never spoke to anyone. // 大家说她总带着一个麦克风，从不跟任何人说话。
+N: Was her name Rosa, by any chance? // 她会不会碰巧叫罗莎？
+T: No idea. You'd have to ask Idris. He worked on this line for forty years. // 不知道。你得去问伊德里斯，他在这条线上干了四十年。
+T: Anyway, if you fill in this form, we'll keep it for three months. // 总之，你填一下这张表，我们会保管三个月。
+N: And what happens after that? // 那之后呢？
+T: To be honest, most things get thrown away. // 老实说，大多数东西都会被扔掉。
+T: You wouldn't believe what we end up with. Umbrellas, mainly, but last year somebody left a wedding dress. // 你都想不到我们最后会收到些什么。主要是雨伞，但去年有人落下了一件婚纱。
+N: A wedding dress? Did anybody come back for it? // 婚纱？有人回来拿吗？
+T: Nobody ever did. I still feel sorry for whoever it belonged to. // 一直没有。我到现在还替它的主人难过。
+N: Tom, would you mind if I held on to this for a few days? // 汤姆，你介意我把这个再留几天吗？
+T: Strictly speaking, I'm not supposed to let you. // 严格来说，我不应该同意。
+T: But then again, I haven't seen any recorder. Have you? // 不过话说回来，我可没见过什么录音机。你见过吗？
+* look after = look after | 照看，负责管理
+* from now on | 从现在起
+* tend to do something = tend to avoid | 往往会，倾向于
+* by any chance | 碰巧，会不会（礼貌询问）
+* fill in | 填写
+* end up with | 最终得到，落得
+* hold on to = held on to | 保留，留着
+* be supposed to do something = supposed to let you | 应该，按规定要
+? What do we learn about Tom? | *He has more than one job for the railway. | He has worked there for forty years. | He lives in Cambridge. @look after this place as well
+? Why do people avoid seat fourteen? | *They connect it with a woman who used to sit there. | The seat is damaged. | It is reserved for staff. @There used to be a woman
+? What normally happens to things that nobody collects? | *Most of them are thrown away. | They are sold after three months. | Staff take them home. @most things get thrown away
+? What does Tom mean at the end? | *He will pretend he knows nothing about it. | He has lost the recorder. | He thinks Nora is lying. @I haven't seen any recorder
+
+# 04 | B2 | First Week at Fen Street | 芬街的第一周
+g: How does Maya react to Nora's idea? // 玛雅对诺拉的想法有什么反应？
+M: So, Nora, how are you settling in? // 诺拉，你适应得怎么样？
+N: Really well, thanks. Everybody's been very patient with me. // 很好，谢谢。大家对我都很有耐心。
+M: Good. Fen Street Audio is a small place, so you'll get to do a bit of everything. // 那就好。芬街音频是个小地方，所以你什么都有机会做一点。
+M: Editing, recording, making coffee. Mostly making coffee. // 剪辑、录音、泡咖啡。主要是泡咖啡。
+N: I don't mind. I'm here to learn. // 没关系，我就是来学习的。
+M: That's what I like to hear. Now, did you have a chance to go through the old episodes? // 我就爱听这话。对了，你有时间把以前的节目听一遍吗？
+N: I did. I listened to them on the train. I loved the one about the disappearing accents. // 听了，在火车上听的。我很喜欢讲正在消失的口音的那一集。
+M: That one took us six months, and it nearly drove me crazy. // 那一集花了我们六个月，差点把我逼疯。
+N: Can I ask you something? How do you come up with ideas for the show? // 我能问个问题吗？节目的点子你们是怎么想出来的？
+M: Honestly? Most of our ideas come from people who can't keep something to themselves. // 说实话？我们大多数点子都来自那些憋不住话的人。
+M: And right now, you look exactly like one of those people. // 而你现在看起来正像那样的人。
+N: Is it that obvious? // 有那么明显吗？
+M: You've been carrying that thing in your hand since you walked in. What is it? // 你从进门起就一直把那东西拿在手里。那是什么？
+N: I found it on the train. There's a woman on it, and she's hidden seven recordings along the line. // 我在火车上捡到的。里面有个女人的声音，她在铁路沿线藏了七段录音。
+N: I know it might turn out to be a joke, but I can't stop thinking about it. // 我知道最后可能只是个玩笑，但我就是忍不住一直想。
+M: Play it to me. // 放给我听听。
+N: Now? Don't you have a meeting at ten? // 现在？你十点不是有个会吗？
+M: It can wait. Go on. // 会可以等。放吧。
+M: Wow. Okay. Whoever she is, she knows exactly how to use a microphone. // 哇。好吧。不管她是谁，她很懂怎么用麦克风。
+N: So you don't think it's a waste of time? // 所以你不觉得这是浪费时间？
+M: Look, I can't pay you to chase a mystery. Not yet, anyway. // 听着，我不能付你钱去追一个谜。至少现在还不行。
+M: But what you do in your lunch break is up to you. // 但你午休时间做什么，由你自己决定。
+M: And if you find that bell, I want to be the first to know. // 还有，如果你找到了那口钟，我要第一个知道。
+* settle in = settling in | 适应（新环境、新工作）
+* get to do something = get to do | 有机会做
+* go through | 仔细看（听）一遍，逐一检查
+* drive someone crazy = drove me crazy | 把人逼疯
+* come up with | 想出，提出（主意）
+* keep something to oneself = keep something to themselves | 不告诉别人，保密
+* turn out to be | 结果是，原来是
+* be up to someone = up to you | 由……决定
+? What does Maya say about working at Fen Street? | *Nora will do many different kinds of work. | Nora should stop making coffee. | The company is about to grow. @a bit of everything
+? What does Maya say about the episode on accents? | *It was very hard work to make. | It was not popular. | Nora should make another one. @nearly drove me crazy
+? What impresses Maya about the recording? | *The speaker's skill with sound | The age of the recorder | The story of the treasure hunt @how to use a microphone
+? What does Maya agree to? | *Nora can look into it in her own time. | Nora can work on it all day. | Nora will be paid extra. @in your lunch break
+
+# 05 | B2 | The Bell That Is Always Late | 总是迟到的钟
+g: How does Nora find the next recording? // 诺拉是怎么找到下一段录音的？
+N: Finding a bell in Cambridge is a bit like looking for sand on a beach. // 在剑桥找一口钟，有点像在沙滩上找沙子。
+N: There are dozens of them, and at midday they all go off at once. // 这里有几十口钟，到了中午就一齐响起来。
+N: On Tuesday I walked round the centre with a map, and got nowhere. // 星期二我拿着地图在市中心转了一圈，毫无进展。
+N: On Wednesday it poured with rain, and I ate my sandwiches under a tree. // 星期三下起倾盆大雨，我在一棵树下吃了三明治。
+N: By Thursday, I was about to give up. // 到星期四，我差不多要放弃了。
+N: Then I remembered Rosa's second rule: don't rely on your eyes. // 这时我想起了罗莎的第二条规则：别依赖你的眼睛。
+N: So I put the map away, sat down on a bench near the river, and shut my eyes. // 于是我收起地图，坐在河边的一张长椅上，闭上了眼睛。
+N: At twelve o'clock, the bells began. // 十二点，钟声响了起来。
+N: First the big ones, then the small ones, until the whole city seemed to be ringing. // 先是大钟，然后是小钟，直到整座城市仿佛都在鸣响。
+N: Little by little, they died away, and everything went quiet. // 钟声一点一点地消散，一切都安静下来。
+N: I kept listening. // 我继续听着。
+N: I heard ducks, bicycles, and a couple arguing about lunch. // 我听到了鸭子、自行车，还有一对情侣在为午饭争吵。
+N: And then, just behind me, a single thin bell began to ring, all on its own. // 然后，就在我身后，一口声音单薄的钟独自响了起来。
+N: I checked my phone. It was two minutes past twelve. // 我看了看手机，十二点零二分。
+N: The sound was coming from a tiny church that I had walked past at least three times. // 声音来自一座小小的教堂，我至少从它旁边走过三次。
+N: Inside, it was cold and smelled of candles, and there was nobody about. // 里面很冷，有股蜡烛的味道，一个人也没有。
+N: Next to the door there was an old wooden box for people to leave messages in. // 门边有个旧木箱，供人留言用。
+N: I felt a bit silly, but I put my hand in and felt around at the bottom. // 我觉得有点傻，但还是把手伸了进去，在箱底摸索。
+N: My fingers touched something small and square, wrapped in a plastic bag. // 我的手指碰到了一个又小又方的东西，用塑料袋包着。
+N: It was a memory card. // 是一张存储卡。
+N: Written on it, in the same blue handwriting, was a number two. // 上面用同样的蓝色字迹写着数字“2”。
+N: I have to admit that I laughed out loud, all by myself, in an empty church. // 我得承认，我一个人在空荡荡的教堂里笑出了声。
+* go off | （闹钟、警报等）响起
+* get nowhere = got nowhere | 毫无进展
+* be about to do something = about to give up | 正要，差点就要
+* put away = put the map away | 收起来
+* little by little | 一点一点地，逐渐
+* die away = died away | （声音）逐渐消失
+* on its own | 独自，单独
+* feel around = felt around | 摸索
+? What happened on Nora's first two days of searching? | *She made no progress at all. | She found the wrong bell. | She lost her map. @got nowhere
+? What helped Nora find the bell? | *Closing her eyes and listening | Asking people near the river | Looking at the map again @shut my eyes
+? What surprised her about the church? | *She had already passed it several times. | It was much bigger than she expected. | It was full of people. @walked past at least three times
+? How did Nora feel when she put her hand in the box? | *Slightly foolish | Extremely frightened | Rather angry @a bit silly
+
+# 06 | B2 | Five Passengers | 五位乘客
+g: Why does each person take the 8:10? // 这五个人分别为什么坐 8:10 的火车？
+P1: I've been getting this train for eleven years, and I'd be lost without it. // 这趟火车我坐了十一年，没有它我真不知道该怎么办。
+P1: I've got three kids under ten, so home is not exactly peaceful. // 我有三个不到十岁的孩子，所以家里可说不上安静。
+P1: For thirty-five minutes a day, nobody asks me for anything. It's the only time I have to myself. // 每天有三十五分钟，没有人找我要这要那。这是我唯一属于自己的时间。
+P2: I used to drive, but parking in Cambridge costs a fortune. // 我以前开车，但在剑桥停车贵得要命。
+P2: When I worked it out, I was spending more on the car than on my rent. // 我算了一下，花在车上的钱比房租还多。
+P2: The train isn't cheap either, mind you, but I'm better off by about two hundred pounds a month. // 当然，火车也不便宜，但我每个月能省下大约两百英镑。
+P3: I'm doing my final exams this summer, and I can't concentrate at home. // 我今年夏天要参加毕业考试，在家里没法集中精神。
+P3: There's always a phone or a fridge or a bed to distract me. // 总有手机、冰箱或者床来让我分心。
+P3: Here I've got no excuse, so I get through a whole chapter before we arrive. // 在这里我没有借口，所以到站之前能看完整整一章。
+P4: To tell you the truth, I retired two years ago, so I don't need to be anywhere. // 说实话，我两年前就退休了，所以哪儿也不用去。
+P4: But I missed the faces. You see the same people every day, and they become part of your life. // 但我想念那些面孔。每天看到同样的人，他们就成了你生活的一部分。
+P4: On Fridays, a few of us bring cakes, and we all catch up. // 每到星期五，我们几个人会带蛋糕来，大家聊聊近况。
+P5: I can't drive because of my eyesight, so there isn't really any other option. // 我因为视力问题不能开车，所以其实没有别的选择。
+P5: There's a bus, but it takes twice as long and it's forever breaking down. // 有公共汽车，但要多花一倍时间，还老是抛锚。
+P5: If they ever got rid of this train, I'd have to give up my job. It's as simple as that. // 如果他们哪天取消了这趟火车，我就得辞掉工作。就这么简单。
+* have time to oneself = time I have to myself | 有属于自己的时间
+* cost a fortune = costs a fortune | 贵得要命
+* work out = worked it out | 算出来，弄清楚
+* be better off = better off | 经济上更宽裕，情况更好
+* get through | 完成，读完（大量工作）
+* catch up | 叙旧，聊聊近况
+* break down = breaking down | （车辆、机器）出故障
+* get rid of = got rid of | 去掉，摆脱
+= Speaker 1 | enjoys a break from family life
+= Speaker 2 | wanted to save money
+= Speaker 3 | uses the journey to study
+= Speaker 4 | likes the company of other passengers
+= Speaker 5 | has no realistic alternative
+=x prefers trains for environmental reasons
+=x is planning to move house
+=x is writing a book about the line
+
+# 07 | B2 | A Notice on the Platform | 站台上的通知
+g: What is going to happen to the line, and who could stop it? // 这条铁路会怎么样？谁能阻止？
+A: Good morning. The 8:10 service to Cambridge is delayed by approximately fifteen minutes. We apologise for any inconvenience. // 早上好。8 点 10 分开往剑桥的列车大约晚点十五分钟。给您带来不便，我们深表歉意。
+N: Tom! What's going on? Why is everybody standing around that sign? // 汤姆！怎么了？为什么大家都围着那块牌子？
+T: You haven't seen it yet? Linkway put it up last night. Have a look. // 你还没看到？林克威昨晚贴上去的。你看看。
+N: "Linkway Trains is reviewing the future of the Eastmere line. Due to low passenger numbers, services may be withdrawn next year." // “林克威铁路公司正在评估伊斯特米尔线的未来。由于客流量低，明年可能停运。”
+N: Low passenger numbers? I had to stand all the way on Friday! // 客流量低？我星期五可是一路站着的！
+T: Tell me about it. // 可不是嘛。
+N: Can they really just close it, without asking anyone? // 他们真的可以不问任何人，就这样把它关掉？
+T: Not quite. They have to carry out a public consultation first. // 不完全是。他们必须先进行公众咨询。
+T: People can send in their opinions, and then there's a hearing in the spring. // 大家可以提交意见，春天还会有一场听证会。
+N: And does that ever make any difference? // 那有用吗？
+T: Sometimes. They tried to shut this line down once before, in the nineties, and it didn't go ahead. // 有时候有用。九十年代他们就想关过这条线，后来没关成。
+N: What happened? // 发生了什么？
+T: I'm not sure. There was some kind of accident, and then a big argument about whose fault it was. // 我不太清楚。好像出了什么事故，然后就为了谁的责任大吵了一场。
+T: Idris won't talk about it. He just changes the subject. // 伊德里斯不肯谈这件事，总是岔开话题。
+N: What about you? If the line closes, what will you do? // 那你呢？如果这条线关了，你怎么办？
+T: I'd rather not think about it. I'm halfway through my engineering course, and this job pays for it. // 我宁愿不去想。我的工程课程才上到一半，学费就靠这份工作。
+N: There must be something we can do. // 我们一定能做点什么。
+T: Well, you work for a podcast, don't you? // 嗯，你不是在一家做播客的公司上班吗？
+T: Maybe it's time somebody told people what's going on here. // 也许是时候有人告诉大家这里发生了什么。
+* put up = put it up | 张贴，挂起来
+* due to = Due to | 由于，因为
+* carry out | 进行，实施
+* make a difference = make any difference | 有影响，起作用
+* go ahead = go ahead | 进行，（按计划）实施
+* change the subject = changes the subject | 转移话题
+* would rather not = I'd rather not | 宁愿不
+* it's (high) time (that) = it's time somebody told | 是时候……了（后接过去式）
+? What reason does Linkway give for closing the line? | *Not enough people use it. | The trains are too old. | There have been too many delays. @Due to low passenger numbers
+? What does Tom mean when he says "Tell me about it"? | *He agrees with Nora. | He wants more details. | He is surprised by her story. @Tell me about it
+? What happened when the company tried to close the line before? | *The plan was not carried out. | It was closed for a year. | Idris was in charge of the hearing. @it didn't go ahead
+? Why is Tom worried about losing his job? | *He needs the money for his studies. | He has just bought a house. | He has never done anything else. @this job pays for it
+
+# 08 | B2 | The Signalman | 信号员
+g: What does Idris tell Nora about Rosa? // 关于罗莎，伊德里斯告诉了诺拉什么？
+N: Mr Vaughan? I'm Nora. Tom told me I might find you here. // 沃恩先生？我是诺拉。汤姆说我也许能在这里找到您。
+I: Did he now? That boy talks too much. // 是吗？那小子话太多。
+N: I brought you a coffee. I wasn't sure how you take it. // 我给您带了杯咖啡，不知道您喜欢怎么喝。
+I: Black. You've put milk in it. Never mind, sit down before you fall over. // 黑咖啡。你加了牛奶。算了，坐下吧，别站着摔倒了。
+N: You worked in the signal box, didn't you? // 您以前在信号楼工作，对吗？
+I: Forty-one years. I started when I was sixteen, straight out of school. // 四十一年。我十六岁开始干，一毕业就来了。
+I: In those days, one mistake in that box could cost lives, so you learned to concentrate. // 那时候，信号楼里一个失误就可能出人命，所以你得学会全神贯注。
+N: I wanted to ask you about somebody who used to travel on the 8:10. Her name was Rosa. // 我想向您打听一个以前坐 8 点 10 分那趟车的人。她叫罗莎。
+I: Where did you hear that name? // 你从哪儿听到这个名字的？
+N: I found something that belongs to her. Could I play it to you? // 我捡到了她的东西。能放给您听听吗？
+I: No. Thank you. I know what she sounds like. // 不用了，谢谢。我知道她的声音是什么样的。
+N: So you did know her. // 所以您确实认识她。
+I: Everybody thought she was strange, but she had a good heart. // 大家都觉得她古怪，但她心地善良。
+I: She used to come up to the signal box and record the bells and the levers. // 她以前常到信号楼上来，录铃声和拉杆的声音。
+I: She said that one day they'd be replaced by computers, and nobody would remember what they sounded like. // 她说总有一天它们会被电脑取代，再也没有人记得它们是什么声音。
+I: I laughed at her. As it happens, she was right. // 我还笑话她。结果她说对了。
+N: What became of her? // 她后来怎么样了？
+I: She left. December, nineteen ninety-eight. One night there was a terrible storm, and by the next morning she'd gone. // 她走了。1998 年 12 月。有天晚上来了一场可怕的暴风雨，第二天早上她就不见了。
+I: She didn't say goodbye, and she never got in touch. // 她没有告别，也再没联系过。
+N: Did anybody try to find her? // 有人试着找过她吗？
+I: I've already said more than I meant to. // 我已经说得比我打算的多了。
+I: Thank you for the coffee, young lady. Next time, no milk. // 谢谢你的咖啡，小姑娘。下次别加牛奶。
+* fall over | 摔倒，跌倒
+* straight out of school | 一毕业就……
+* cost lives | 造成人员死亡，出人命
+* belong to = belongs to | 属于
+* be replaced by = be replaced by | 被……取代
+* as it happens = As it happens | 碰巧，事实上
+* what became of = What became of | ……后来怎么样了
+* get in touch = got in touch | 联系，取得联系
+? What does Idris say about his work? | *It required great care. | He found it boring. | He started it after university. @learned to concentrate
+? Why does Idris refuse to hear the recording? | *He says he doesn't need to. | He can't hear very well. | He doesn't believe Nora. @I know what she sounds like
+? Why did Rosa record the signal box? | *She believed its sounds would disappear. | Idris had asked her to. | She was writing a book. @replaced by computers
+? What do we learn about the night Rosa left? | *The weather was extremely bad. | Idris drove her to the station. | She told everyone her plans. @a terrible storm
