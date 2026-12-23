@@ -1,119 +1,102 @@
-# English Daily · 剑桥英语每日 20 分钟
+# English Daily
 
-一个装在手机桌面上的网页 App（PWA），陪你在 2027 年底前考下 **Cambridge B2 First**，冲 **C1 Advanced**。
+每天 20 分钟，准备剑桥 B2 First 和 C1 Advanced 的手机网页 App。界面是中文，学的是英语。
 
-- **今天**：每天自动排好约 20 分钟的通勤任务（单词 + 两项轮换练习），做完自动打勾、记连胜。
-- **计划**：全年 5 个阶段、每周主题、考试日期倒计时、考试介绍。
-- **资源**：做完任务想多学时用。包括播客（App 内播放，息屏 / 后台继续）、单词、语法、Use of English、阅读、听写、写作、口语、模考和水平测试。
-- **我的**：错题本、写作和录音记录、模考成绩、提醒、轻量周、备份。
+打开就能用：**https://jeremylin16.github.io/EnglishPreparation/**
 
-不需要账号，也没有服务器。所有记录都存在你手机的浏览器里。
+没有账号，没有服务器，也没有广告。学习记录只存在你手机的浏览器里。
 
----
+## 里面有什么
 
-## 1. 放到网上（只需一次）
+- **今天**：一条线路，三到四站，约 20 分钟。复习、听、精听、跟读、练习轮流来，走完就算今天学过了。
+- **只用耳朵听**：手机把当天的内容拼成一整段音频，锁屏放进口袋也能学。先听中文，停几秒让你说英语，再放答案，中间有广播剧、跟读和问答。
+- **广播剧**：为这个 App 写的 32 集连续剧，约 50 分钟，每集教 8 个短语。文字稿跟着声音走，点哪句放哪句。
+- **短语**：694 个，都带例句、中文和声音，什么时候复习由 FSRS 算法决定。
+- **考试练习**：剑桥 Reading and Use of English 的各种题型、34 个语法主题、阅读、写作、口语、听写、水平测试和模考。
+- **真实材料**：8 个播客节目，在 App 里直接播放；还有 Wikipedia 和 The Guardian 的文章，点单词就能查。
+- **进度**：从今天到考试那天的全程图、连续天数、四种练习的比例。
 
-手机要能「安装」这个 App，它必须放在一个 **https** 网址上。代码已经在这个仓库里了，只差打开 GitHub Pages：
+为什么这样教，每条方法的证据有多强，写在 App 的「设置 → 这个 App 怎么教」里。
 
-1. 免费账号只能给**公开**仓库开 Pages。仓库现在是私有的：**Settings → General →** 最下面 **Danger Zone → Change visibility → Make public**。
-2. **Settings → Pages**：Source 选 **Deploy from a branch**，Branch 选 `main`，文件夹选 `/ (root)`，点 **Save**。
-3. 等 1–2 分钟，网址是 **https://jeremylin16.github.io/EnglishPreparation/**。
+## 装到手机上
 
-> 仓库公开只意味着别人能看到 App 的代码和题目，你的学习记录只在手机上，不会上传。代码里有 FIB 期末周和一些巴塞罗那例句，但没有你的名字。
+用 Android 手机的 **Chrome** 打开上面的网址。
 
-不想公开仓库的话，也可以用 [Netlify Drop](https://app.netlify.com/drop)（把整个文件夹拖进去，注册登录后网址长期保留）或 Cloudflare Pages（直接上传）。
+1. 点右上角的三个点，选「添加到主屏幕」，再点「安装」。
+2. 小米手机（HyperOS）还要做一步，否则锁屏后声音会断：系统设置 → 应用管理 → Chrome，打开「自启动」，省电策略选「无限制」。English Daily 自己的图标也这样设置一次。
 
----
+第一次打开后，文字教材和今明两天的声音会自动存到手机里，没信号也能学。全部声音约 30 MB，连上 Wi-Fi 时自动下载，也可以在「设置」里手动下载或删除。播客、维基和新闻需要联网。
 
-## 2. 装到 POCO F7（HyperOS）
+## 桌面小组件和提醒
 
-1. 用 **Chrome** 打开上面的网址。这个 App 是按 Chrome 设计和测试的，小米自带浏览器对安装、后台播放和通知的支持不一定完整。
-2. 点右上角 **⋮ → 添加到主屏幕 → 安装**。桌面上会出现 English Daily 图标，打开后是全屏的，和普通 App 一样。
-3. **让它在后台不被杀掉**（息屏听播客、收提醒都靠这一步）：
-   - 设置 → 应用设置 → 应用管理 → **English Daily** → 省电策略选 **无限制**，打开 **自启动**。
-   - 对 **Chrome** 也做同样的设置（网页 App 实际上跑在 Chrome 里）。
-   - 打开最近任务，把 English Daily 的卡片**下拉锁定**。
-4. 第一次打开时允许**通知**，然后去「我的 → 学习提醒」打开每日提醒。
-5. **长按桌面图标**会出现「今日任务 / 播客 / 单词」三个快捷入口。
-6. 想要**桌面小组件**：见下一节。
+网页放不了 Android 桌面小组件，所以另外有一个很小的原生 App（64 KB），显示今天的线路、连续天数和考试倒计时。当天没学的话，它在你定的时间发通知，比网页通知准时得多。
 
-App 里「我的 → 安装到手机」有同样的图文步骤。
+在 App 里打开「设置 → 桌面小组件」，按页面上的步骤下载、安装、连接。已经装过旧版的，直接安装新版就行，不用先卸载。
 
----
+它不联网，数据由 English Daily 交给它：每天走完线路，关掉「今天到站了」时自动更新一次，屏幕会闪一下。一次带上 14 天的内容，几天没打开也不会显示错。
 
-## 3. 桌面小组件和准时提醒
+源代码和构建方法在 [`android-widget/`](android-widget/README.md)。
 
-网页 App 自己不能放 Android 桌面小组件，所以另外做了一个很小的原生 App：**English Daily 小组件**（`downloads/english-daily-widget.apk`，约 96 KB）。
+## 备份
 
-- **小组件**（4×2，可缩小成 2×2）：🔥 连胜天数、今天学了没有、今天的任务、考试倒计时，还有「开始今天的 20 分钟」和「播客」两个按钮。点它直接打开 English Daily。
-- **准时提醒**：到了提醒时间（默认 20:30）还没学，就像 Duolingo 一样发通知，可以点「今天已经学过」或「1 小时后提醒」。如果有连胜，2 小时后（最晚 23:30）还没学会再提醒一次「连胜快断了」。原生 App 的闹钟比网页通知准时得多，所以连接后提醒由它负责，English Daily 自己不再重复提醒。
+清除 Chrome 的网站数据，学习记录也会一起删掉。每个月在「设置 → 备份」存一份文件，换手机时用「恢复」读回来。第一版的备份文件也能用。
 
-**安装（一次）**：在 English Daily 里打开「我的 → 桌面小组件」，按页面上的 4 步做：
+## 修改和更新
 
-1. 下载 APK；
-2. 允许 Chrome 安装未知应用后安装；
-3. 点「连接小组件」，然后允许通知、添加到桌面；
-4. 给它打开自启动，省电策略选「无限制」；通知管理里打开「悬浮通知」和「锁屏通知」（小米默认关闭，不开的话通知只会安静地出现在通知栏里）。
+没有构建步骤，改完文件直接就是网站。每次改完做三件事：
 
-**怎么更新**：小组件 App 读不到网页 App 的数据，所以由 English Daily 把数据「交」给它。每天完成任务后，关掉「今天的目标完成了」时会自动同步（点「好的」、点空白处或下滑都可以）：屏幕会闪一下切到小组件 App 再回来，这是正常的。同步一次会带上之后 14 天的任务，所以就算几天没打开 App，小组件也会显示正确的任务，到第二天会自动变回「今天还没学」。如果做完了但没同步（比如直接关了 App），「今天」页会出现「更新小组件」的提示，点一下就好。改了提醒时间或考试日期后，在「学习提醒」页点一次「同步到小组件」。
+1. 重新生成离线文件清单。手机靠它发现新版本。
 
-**另外两个提醒办法**：
+   ```bash
+   node tools/build_sw.mjs
+   ```
 
-- 「学习提醒」页可以把每日提醒和通勤提醒加到 Google 日历或下载 .ics 文件。
-- 长按 App 图标有三个快捷入口。
+2. 跑一遍学习引擎的测试，几秒钟。
 
-小组件 App 的源代码在 `android-widget/`，构建和测试方法见那里的 README。
+   ```bash
+   node tests/engine.test.mjs
+   ```
 
----
+3. 在真的浏览器里把所有页面走一遍，约 4 分钟，需要装好 Playwright。后面加几个字可以只跑名字里有这些字的测试。
 
-## 4. 日常使用
+   ```bash
+   node tests/e2e.mjs
+   ```
 
-- **通勤路上**：打开 App →「今天」→ 按顺序点开 3 项。听力可以锁屏听，听满 70% 自动打勾。
-- **还有时间**：看「今天」页底部的「还想多学？」，或者去「资源」。
-- **写作 / 口语**：写完或录完以后点 **Claude 批改**。App 会把题目和你的答案整理成提示词，打开 claude.ai，按剑桥评分标准打分、改错、给升级表达。
-- **期末 / 假期**：在「我的 → 轻量周」设日期，那几天每天只要 10 分钟。
-- **阶段测评（2027 年 3 月 22–28 日）**：App 会自动换成测评安排，周日根据分数帮你选路线：先 B2 再 C1、直接冲 C1，或者稳拿 B2。
-- 配套的 Excel（`英语备考学习表_2026_2027_新版.xlsx`）是全年概览，和 App 里的计划一致。
+推送到 `main` 后一两分钟网站就更新。手机上再打开 App 会提示「有新版本」，点「更新」。
 
----
+想看某一天的样子，在网址后面加 `?today=2027-03-24`。
 
-## 5. 备份
+教材不直接改 `data/` 里的文件，改 `content/` 里的文本再生成：
 
-记录存在 Chrome 的网站数据里。**清除 Chrome 数据或卸载会把进度一起删掉。** 建议每个月去「我的 → 备份与恢复 → 导出」存一份 .json 文件；换手机时导入这份文件就能恢复。
+| 改什么 | 源文件 | 生成 |
+|---|---|---|
+| 广播剧和短语 | `content/story/`、`content/cards/` | 先用 `python3 tools/story.py` 检查剧本，再用 `tools/audio/` 里的 `synth.py` 和 `build.py` 生成声音和数据（需要 Kokoro 模型） |
+| 题目、阅读、写作、口语 | `content/banks/`、`content/legacy/` | `node tools/build_banks.mjs` |
+| 离线词典 | ECDICT 的 CSV 文件 | `python3 tools/build_dict.py` |
 
----
+## 文件
 
-## 6. 修改和更新（可选）
+```
+index.html, manifest.webmanifest, sw.js   入口、安装信息、离线缓存（sw.js 是生成的）
+app/                                      程序：route.js 排每天的线路，fsrs.js 算复习日期，
+                                          ears.js 和 audio.js 拼通勤音频，screens/ 是各个页面
+data/                                     教材（生成的）
+audio/                                    广播剧和短语的声音，约 30 MB，用到时才下载
+content/                                  教材的源文本
+tools/                                    生成教材、声音、图标和 sw.js 的脚本
+tests/                                    引擎测试和浏览器测试
+downloads/                                小组件安装包
+android-widget/                           小组件的 Java 源代码和测试
+docs/DESIGN.md                            设计说明
+```
 
-- 改了任何文件以后，把 `sw.js` 第 3 行的 `VERSION` 改成一个新值（例如 `ed-2027-01-10-1`），再重新上传。手机上打开 App 会提示「有新版本」，点一下就更新。
-- 预览某一天的样子：在网址后面加 `?today=2027-03-24`。这只影响显示，不会改你的记录。
-- 文件结构：
+## 来源和许可
 
-  ```
-  index.html            入口
-  sw.js                 离线缓存 + 后台提醒
-  manifest.webmanifest  安装信息、图标、长按快捷方式
-  css/app.css           苹果风格界面
-  js/core.js            存储、工具、朗读
-  js/engine.js          计划引擎：今天该做什么
-  js/player.js          播客和播放器（锁屏控制）
-  js/activities.js      各种练习页面
-  js/screens.js         四个标签页
-  js/widget.js          桌面小组件：同步、下载页
-  js/main.js            提醒、安装、备份、启动
-  js/data/*.js          计划、题库、词库、阅读、写作、口语、模考
-  downloads/            小组件 App 安装包（APK）
-  android-widget/       小组件 App 源代码（Java）、构建脚本和测试
-  ```
-
----
-
-## 7. 内容来源和许可
-
-- **播客**：从 Apple Podcasts 目录和各节目的官方 RSS 实时读取，音频直接从 BBC、TED、NPR 等发布方播放，App 不存储音频。
-- **词库**：B2/C1 话题词、短语动词和搭配是为本 App 整理的。扩展的「考试词汇」词库由 [ECDICT](https://github.com/skywind3000/ECDICT) 生成（MIT License，许可全文见 `js/data/ECDICT-LICENSE.txt`）。
-- **阅读**：Wikipedia 今日特色条目（CC BY-SA）、The Guardian Open Platform（默认使用公共测试 key，可在「我的 → 阅读来源」换成你自己的免费 key）。
-- **查词**：Free Dictionary API（dictionaryapi.dev）、MyMemory 翻译。
-- **字体**：Inter（SIL Open Font License，见 `fonts/OFL-Inter.txt`）。
-- **题目**：语法、Use of English、阅读、写作题目、范文、口语题和模考都是**按剑桥题型原创的练习**，不是真题。
-- Cambridge English、B2 First、C1 Advanced 是 Cambridge University Press & Assessment 的商标。本 App 是个人学习工具，与剑桥没有关联。
+- 广播剧、例句、练习题、阅读、写作题和范文是为这个 App 写的，按剑桥考试的格式编写，**不是官方题**。
+- 声音由 [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) 合成（Apache 2.0），不是真人录音。
+- 词典来自 [ECDICT](https://github.com/skywind3000/ECDICT)（MIT，全文见 `data/ECDICT-LICENSE.txt`）。
+- 短语难度参考了 [CEFR-J 和 Octanove 词表](https://github.com/openlanguageprofiles/olp-en-cefrj)（Octanove 部分为 CC BY-SA 4.0）。
+- 复习算法 [FSRS](https://github.com/open-spaced-repetition)，界面库 [Preact 和 htm](https://github.com/developit/htm)（MIT、Apache 2.0），英文字体 [Literata](https://github.com/googlefonts/literata)（SIL OFL 1.1）。
+- 播客来自 Apple Podcasts 目录和各节目的公开订阅，由发布方的服务器播放，这里不存。Wikipedia 文章是 CC BY-SA 4.0，新闻来自 The Guardian Open Platform，英文释义来自 Free Dictionary API。
+- Cambridge English、B2 First 和 C1 Advanced 是 Cambridge University Press & Assessment 的商标。这个项目和剑桥没有关系。

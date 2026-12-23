@@ -13,7 +13,7 @@ import android.widget.Toast;
 
 import java.util.List;
 
-/** Opens the English Daily web app (preferring the installed Chrome WebAPK) at ?go=today|listen|library. */
+/** Opens the English Daily web app (preferring the installed Chrome WebAPK) at ?go=today|ears|podcasts|library. */
 public class LaunchActivity extends Activity {
 
     static PendingIntent pending(Context c, String go) {
@@ -26,7 +26,12 @@ public class LaunchActivity extends Activity {
     static Uri appUri(Context c, String go) {
         Core.Payload p = Store.payload(c);
         String base = p != null ? p.url : Core.DEFAULT_URL;
-        return Uri.parse(base).buildUpon().appendQueryParameter("go", go).build();
+        return Uri.parse(base).buildUpon().appendQueryParameter("go", go).appendQueryParameter("w", String.valueOf(version(c))).build();
+    }
+
+    /** Sent along so that the web app can tell when there is a newer companion to download. */
+    static int version(Context c) {
+        try { return c.getPackageManager().getPackageInfo(c.getPackageName(), 0).versionCode; } catch (PackageManager.NameNotFoundException e) { return 0; }
     }
 
     /** The WebAPK Chrome minted when the web app was installed (package org.chromium.webapk.*), if any. */

@@ -2,12 +2,12 @@
 <resources>
     <bool name="light_bars">false</bool>
     <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/bg</item>
-        <item name="android:statusBarColor">@color/bg</item>
-        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowBackground">@drawable/window_bg</item>
+        <item name="android:statusBarColor">@color/field</item>
+        <item name="android:navigationBarColor">@color/page</item>
         <item name="android:windowLightStatusBar">@bool/light_bars</item>
         <item name="android:windowLightNavigationBar">@bool/light_bars</item>
-        <item name="android:colorAccent">@color/blue</item>
-        <item name="android:colorPrimary">@color/bg</item>
+        <item name="android:colorAccent">@color/line</item>
+        <item name="android:colorPrimary">@color/field</item>
     </style>
 </resources>

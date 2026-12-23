@@ -1,0 +1,1 @@
+package androidx.annotation; public @interface Nullable { int api() default 0; int otherwise() default 0; String codename() default ""; int parameter() default 0; int lambda() default 0; int extension() default 0; int PRIVATE = 2; int NONE = 5; int PACKAGE_PRIVATE = 3; int PROTECTED = 4; }

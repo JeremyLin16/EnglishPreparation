@@ -22,7 +22,7 @@ final class Notify {
         NotificationManager nm = c.getSystemService(NotificationManager.class);
         if (nm.getNotificationChannel(CHANNEL) != null) return;
         NotificationChannel ch = new NotificationChannel(CHANNEL, "每日学习提醒", NotificationManager.IMPORTANCE_HIGH);
-        ch.setDescription("今天还没完成 20 分钟英语时提醒你");
+        ch.setDescription("当天还没学英语时提醒你");
         nm.createNotificationChannel(ch);
     }
 
@@ -45,7 +45,7 @@ final class Notify {
         Icon icon = Icon.createWithResource(c, R.drawable.ic_stat);
         Notification n = new Notification.Builder(c, CHANNEL)
                 .setSmallIcon(R.drawable.ic_stat)
-                .setColor(c.getColor(R.color.blue))
+                .setColor(c.getColor(R.color.line))
                 .setContentTitle(title)
                 .setContentText(body)
                 .setStyle(new Notification.BigTextStyle().bigText(body))

@@ -10,7 +10,8 @@ export const appURL = () => location.origin + location.pathname.replace(/index\.
    Chrome only follows such a link right after a tap. Once connected it also takes over the daily reminder, because it
    can set exact alarms and a web app cannot. ---------- */
 export const widget = {
-  APK: 'downloads/english-daily-widget.apk',
+  APK: 'downloads/english-daily-widget.apk', NOW: 3,           // the version in downloads/; the app tells its own when it opens this page
+  old() { return this.linked() && (S.settings.widget.v || 0) < this.NOW; },
   android: () => /Android/i.test(navigator.userAgent), linked: () => !!S.settings.widget.linked,
   payload(ask) {
     const t = today(), s = streak(), days = {}; for (const x of ahead(14)) days[x.d] = { t: x.names, m: x.mins };

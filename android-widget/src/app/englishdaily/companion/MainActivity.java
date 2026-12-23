@@ -59,32 +59,27 @@ public class MainActivity extends Activity {
     }
 
     private void onConnected() {
-        Toast.makeText(this, "已连接 English Daily ✓", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "已连接 English Daily", Toast.LENGTH_SHORT).show();
         if (!Notify.allowed(this)) askNotifications();
     }
 
     private void bind() {
         Core.View v = Store.view(this);
         long at = Store.syncedAt(this);
-        text(R.id.streak, "🔥 " + v.streak);
-        if (!v.linked) {
-            text(R.id.status, "还没连接");
-            text(R.id.sync, "在 English Daily →「我的」→「桌面小组件」点「连接」");
-        } else {
-            text(R.id.status, v.done ? "今天完成了 ✓" : v.atRisk ? "今天还没学 · 别断了连胜" : "今天还没学");
-            text(R.id.sync, "上次同步：" + DateUtils.getRelativeTimeSpanString(at, System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS));
-        }
-        text(R.id.tasks, v.tasks != null ? "今天：" + v.tasks : "");
-        findViewById(R.id.tasks).setVisibility(v.tasks != null ? View.VISIBLE : View.GONE);
-        text(R.id.exam, v.examLine != null ? v.examLine : "");
-        findViewById(R.id.exam).setVisibility(v.examLine != null ? View.VISIBLE : View.GONE);
+        text(R.id.lead, v.lead);
+        text(R.id.sub, v.sub);
+        boolean stops = !v.stops.isEmpty() && !v.examDay;
+        text(R.id.tasks, stops ? v.stopNames() : "");
+        findViewById(R.id.tasks).setVisibility(stops ? View.VISIBLE : View.GONE);
+        text(R.id.sync, !v.linked ? "" : System.currentTimeMillis() - at < DateUtils.MINUTE_IN_MILLIS ? "刚刚更新过" : "上次更新：" + DateUtils.getRelativeTimeSpanString(at, System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS));
+        findViewById(R.id.sync).setVisibility(v.linked ? View.VISIBLE : View.GONE);
 
         boolean on = Store.remindOn(this);
         int[] t = Core.hm(Store.remindTime(this)), late = Core.lateAt(t[0], t[1]);
-        text(R.id.remind, on ? "每天 " + Store.remindTime(this) + "，今天还没学就提醒你" + (late != null ? String.format(java.util.Locale.US, "；有连胜时 %02d:%02d 再提醒一次", late[0], late[1]) : "") : "提醒已关闭（在 English Daily 里打开）");
+        text(R.id.remind, on ? "每天 " + Store.remindTime(this) + "，当天还没学才提醒。" + (late != null ? String.format(java.util.Locale.US, "连续学习的日子，%02d:%02d 再提醒一次。", late[0], late[1]) : "") : "提醒关着。在 English Daily 的设置里可以打开。");
         boolean allowed = Notify.allowed(this);
         Button notif = findViewById(R.id.notif);
-        notif.setText(allowed ? "通知：已允许 ✓" : "允许通知");
+        notif.setText(allowed ? "通知已经允许" : "允许通知");
         notif.setEnabled(!allowed);
         findViewById(R.id.exact).setVisibility(Alarms.canExact(this) ? View.GONE : View.VISIBLE);
         findViewById(R.id.pin).setVisibility(WidgetProvider.ids(this).length == 0 ? View.VISIBLE : View.GONE);
@@ -95,7 +90,7 @@ public class MainActivity extends Activity {
         if (m != null && m.isRequestPinAppWidgetSupported()) {
             m.requestPinAppWidget(new ComponentName(this, WidgetProvider.class), null, null);
         } else {
-            Toast.makeText(this, "这个桌面不支持一键添加：请长按桌面空白处 → 小部件 → English Daily", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "这个桌面不支持直接添加。长按桌面空白处，选「小部件」，找到 English Daily。", Toast.LENGTH_LONG).show();
         }
     }
 
@@ -117,7 +112,7 @@ public class MainActivity extends Activity {
         Core.View v = Store.view(this);
         String[] t = Core.reminder(v, Core.today());
         if (!Notify.show(this, t[0], t[1])) {
-            Toast.makeText(this, "通知被关闭了，先点「允许通知」", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "通知关着，先点「允许通知」", Toast.LENGTH_SHORT).show();
             askNotifications();
         }
     }

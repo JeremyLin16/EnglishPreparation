@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the status bar strip has the colour of the header, the rest is the page -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><color android:color="@color/page" /></item>
+    <item android:gravity="top|fill_horizontal" android:height="180dp"><shape android:shape="rectangle"><solid android:color="@color/field" /></shape></item>
+</layer-list>

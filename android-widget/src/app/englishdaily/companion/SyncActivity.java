@@ -8,7 +8,7 @@ import android.widget.Toast;
 
 /**
  * Receives the web app's state via englishdaily://sync?d=<json> (sent from an intent:// link when you finish the
- * day or tap "连接 / 同步"). Saves it, refreshes the widget and alarms, then gets out of the way.
+ * day or tap "连接" or "更新小组件"). Saves it, refreshes the widget and alarms, then gets out of the way.
  */
 public class SyncActivity extends Activity {
 
@@ -34,7 +34,7 @@ public class SyncActivity extends Activity {
             startActivity(new Intent(this, MainActivity.class).putExtra(MainActivity.EXTRA_CONNECTED, true)
                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP));
         } else {
-            Toast.makeText(this, ok ? "已同步到桌面小组件 ✓" : "同步失败，请在 English Daily 里再点一次「同步」", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, ok ? "桌面小组件更新了" : "没有更新成功。在 English Daily 的设置里点「更新小组件」再试一次", Toast.LENGTH_SHORT).show();
         }
         finish();
         overridePendingTransition(0, 0);

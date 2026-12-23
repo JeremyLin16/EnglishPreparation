@@ -27,11 +27,12 @@ for layout in ('widget_medium', 'widget_small'):
     if bad: problems.append(f'{layout}: views not allowed in a widget: {bad}')
 
 wp = (SRC / 'WidgetProvider.java').read_text(encoding='utf8')
-for method, layout in (('medium', 'widget_medium'), ('small', 'widget_small')):
+arrays = {n: re.findall(r'R\.id\.(\w+)', b) for n, b in re.findall(r'int\[\] (\w+) = \{([^}]*)\}', wp)}
+for method, layout, used in (('medium', 'widget_medium', ('CELL', 'DOT', 'LINK', 'NAME')), ('small', 'widget_small', ('DOT', 'LINK'))):
     body = method_body(wp, method)
     if f'R.layout.{layout}' not in body: problems.append(f'WidgetProvider.{method}() does not inflate {layout}')
     have, _ = ids(layout)
-    for i in sorted(set(re.findall(r'R\.id\.(\w+)', body))):
+    for i in sorted(set(re.findall(r'R\.id\.(\w+)', body)) | {'stops'} | {x for a in used for x in arrays[a]}):
         if i not in have: problems.append(f'WidgetProvider.{method}() uses R.id.{i}, missing in {layout}.xml')
 
 main_ids, _ = ids('activity_main')

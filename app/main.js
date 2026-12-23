@@ -1,6 +1,7 @@
 import { html, render, useEffect, useRef, useRedraw, usePlayer, nav, startNav, go, tab, Sheets, I, paint, toast, buzz, Page, Loading, sheetOpen } from './ui.js';
-import { S, save, set, coverMissedDays } from './store.js';
+import { S, save, set, coverMissedDays, streak } from './store.js';
 import { today } from './dates.js';
+import { plan } from './route.js';
 import { player, prefetch } from './audio.js';
 import * as content from './content.js';
 import { widget, schedule, periodic, mirror } from './remind.js';
@@ -38,16 +39,17 @@ function App() {
 }
 
 export async function start() {
-  const q = new URLSearchParams(location.search), to = q.get('go'), missing = q.has('missing');
-  if (to || q.has('source')) { for (const k of ['go', 'source', 'missing']) q.delete(k); const s = q.toString(); history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '') + location.hash); }
+  const q = new URLSearchParams(location.search), to = q.get('go'), missing = q.has('missing'), wv = +q.get('w') || 0;
+  if (to || q.has('source')) { for (const k of ['go', 'source', 'missing', 'w']) q.delete(k); const s = q.toString(); history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '') + location.hash); }
   startNav(); paint('field');
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => paint());
   const app = document.getElementById('app');
   try { await content.boot(); } catch (e) { render(html`<div class="wrap" style="padding-top:30vh"><${Loading} err=${e} what="教材" retry=${() => location.reload()} /></div>`, app); return; }
   const used = coverMissedDays(); app.textContent = ''; render(html`<${App} />`, app); render(html`<${Sheets} />`, document.getElementById('sheets'));
   if (used.length) setTimeout(() => toast(`保护卡帮你补上了 ${used.length} 天`), 900);
-  if (missing) widget.unlink();
-  const where = { podcasts: '/pods', words: '/recall?stop=recall', listen: `/listen/${S.story.ep}`, library: '/lib', ears: '/ears', widget: '/settings/widget' + (missing ? '?missing=1' : '') }[to]; if (where) go(where);
+  if (missing) widget.unlink(); if (wv && S.settings.widget.v !== wv) { S.settings.widget.v = wv; save(); }
+  const line = !streak().done && !['exam', 'check'].includes(plan().type) ? '?stop=ears' : '';
+  const where = { podcasts: '/pods', words: '/recall?stop=recall', listen: `/listen/${S.story.ep}`, library: '/lib', ears: '/ears' + line, widget: '/settings/widget' + (missing ? '?missing=1' : '') }[to]; if (where) go(where);
   let day = today(); document.addEventListener('visibilitychange', () => { if (document.hidden) return; if (today() !== day) { day = today(); coverMissedDays(); if (!sheetOpen()) set(); } schedule(); });
   schedule(); mirror(); if (S.settings.remind.on) periodic(true);
   offline(); setTimeout(() => prefetch(soon()).catch(() => {}), 6000); addEventListener('online', () => prefetch(soon()).catch(() => {}));

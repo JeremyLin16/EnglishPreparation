@@ -2,8 +2,8 @@
 <!-- English Daily companion: home-screen widget + reliable daily reminder for the English Daily web app. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="app.englishdaily.companion"
-    android:versionCode="2"
-    android:versionName="1.1">
+    android:versionCode="3"
+    android:versionName="2.0">
 
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
 

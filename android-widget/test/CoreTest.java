@@ -80,39 +80,45 @@ public final class CoreTest {
     static void views() {
         String json = "{\"u\":\"https://x.github.io/EnglishPreparation/\",\"sd\":\"2026-12-06\",\"s\":2,\"fz\":0,"
                 + "\"ex\":[{\"n\":\"C1 Advanced\",\"d\":\"2027-11-13\"},{\"n\":\"B2 First\",\"d\":\"2027-07-29\"}],"
-                + "\"days\":{\"2026-12-07\":{\"t\":[\"单词\",\"听力\",\"句型转换\"],\"m\":17}}}";
+                + "\"days\":{\"2026-12-07\":{\"t\":[\"复习\",\"听第 3 集\",\"精听\"],\"m\":17}}}";
         Core.Payload p = payload(json);
         Core.View v = Core.view(p, "2026-12-07", null);
         ok("linked", v.linked);
         eq("streak", 2, v.streak);
         ok("at risk", v.atRisk);
         ok("not done", !v.done);
-        eq("tasks line", "单词 · 听力 · 句型转换 · 约 17 分钟", v.tasks);
-        eq("next exam is the nearer one", "B2 First · 234 天", v.examLine);
-        eq("exam short", "B2 · 234 天", v.examShort);
+        eq("stops", "复习、听第 3 集、精听", v.stopNames());
+        eq("lead", "今天 3 站，17 分钟", v.lead);
+        eq("lead, 2x2", "今天 3 站", v.leadShort); eq("sub, 2x2", "17 分钟", v.subShort);
+        eq("sub names the nearer exam", "已连续 2 天，离 B2 First 还有 234 天", v.sub);
+        eq("exam short", "离 B2 还有 234 天", v.examShort);
+        v = Core.view(p, "2026-12-07", "2026-12-07");
+        eq("done", "今天到站了", v.lead); eq("done counts today", "已连续 3 天", v.streakLine);
         v = Core.view(p, "2026-12-08", null);
-        eq("no schedule for the day", null, v.tasks);
+        ok("no schedule for the day", v.stops.isEmpty());
+        eq("lead without a schedule", "今天的 20 分钟", v.lead); eq("no streak", null, v.streakLine); eq("sub without a streak", "离 B2 First 还有 233 天", v.sub);
         eq("streak broken after a missed day", 0, v.streak);
         v = Core.view(p, "2027-07-29", null);
-        eq("exam day", "今天考 B2 First，加油！", v.examLine);
+        eq("exam day", "今天考 B2 First", v.lead); ok("exam day flag", v.examDay);
         v = Core.view(p, "2027-08-01", null);
-        eq("after B2 shows C1", "C1 Advanced · 104 天", v.examLine);
-        eq("C1 short", "C1 · 104 天", v.examShort);
+        eq("after B2 shows C1", "离 C1 Advanced 还有 104 天", v.sub);
+        eq("C1 short", "离 C1 还有 104 天", v.examShort);
         v = Core.view(p, "2027-12-01", null);
-        eq("no exams left", null, v.examLine);
+        eq("no exams left", null, v.examShort); eq("sub without exam", "走完这条线，就是第 1 天", v.sub);
         v = Core.view(null, "2026-12-07", null);
-        ok("unlinked view", !v.linked && v.tasks == null && v.examLine == null);
+        ok("unlinked view", !v.linked && v.stops.isEmpty() && v.examShort == null); eq("unlinked lead", "还没连接", v.lead);
+        eq("short name", "跟读", Core.shortName("跟读第 12 集")); eq("short name keeps the rest", "听第 12 集", Core.shortName("听第 12 集"));
     }
 
     static void reminders() {
-        Core.Payload p = payload("{\"sd\":\"2026-12-06\",\"s\":4,\"ex\":[{\"n\":\"B2 First\",\"d\":\"2027-07-29\"}],\"days\":{\"2026-12-07\":{\"t\":[\"单词\",\"听力\"],\"m\":13}}}");
+        Core.Payload p = payload("{\"sd\":\"2026-12-06\",\"s\":4,\"ex\":[{\"n\":\"B2 First\",\"d\":\"2027-07-29\"}],\"days\":{\"2026-12-07\":{\"t\":[\"复习\",\"精听\"],\"m\":13}}}");
         boolean allNonEmpty = true, streakMentioned = false;
         for (int i = 0; i < 6; i++) {
             String day = Core.addDays("2026-12-07", i);
             Core.View v = Core.view(p, day, null);
             String[] r = Core.reminder(v, day);
             allNonEmpty &= r[0].length() > 0 && r[1].length() > 0;
-            if (v.streak > 0 && (r[0].contains("连胜"))) streakMentioned = true;
+            if (v.streak > 0 && (r[0].contains("连续 4 天"))) streakMentioned = true;
         }
         ok("reminder texts non-empty", allNonEmpty);
         ok("streak reminder used", streakMentioned);
@@ -149,7 +155,7 @@ public final class CoreTest {
         eq("late morning", "10:00", fmt(Core.lateAt(8, 0)));
         Core.View v = Core.view(payload("{\"sd\":\"2027-01-09\",\"s\":6}"), "2027-01-10", null);
         String[] t = Core.lateReminder(v, 90);
-        eq("late title", "⏰ 6 天连胜快断了", t[0]);
+        eq("late title", "连续 6 天，今天还差一步", t[0]);
         ok("late body hours", t[1].contains("约 2 小时"));
     }
 

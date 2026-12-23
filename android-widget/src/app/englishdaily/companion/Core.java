@@ -91,15 +91,15 @@ final class Core {
 
     static String[] lateReminder(View v, int minutesToMidnight) {
         int h = Math.max(1, Math.round(minutesToMidnight / 60f));
-        return new String[]{"⏰ " + v.streak + " 天连胜快断了", "今天还没打卡，离午夜还有约 " + h + " 小时。现在做完今天的任务就能保住连胜。"};
+        return new String[]{"连续 " + v.streak + " 天，今天还差一步", "离午夜还有约 " + h + " 小时。只复习 5 分钟，也算走完今天。"};
     }
 
     /* ---------------- payload sent by the web app ---------------- */
 
     /**
-     * Compact JSON from the web app (see js/widget.js there):
+     * Compact JSON from the web app (see app/remind.js there):
      * {v, u: app url, sd: last day counted in the streak (today if done) or null, s: streak, fz: freezes, b: best,
-     *  r: {on, t: "20:30"}, ex: [{n, d}], days: {"yyyy-mm-dd": {t: ["单词","听力",...], m: 17}}, ask: 1 on manual connect}
+     *  r: {on, t: "20:30"}, ex: [{n, d}], days: {"yyyy-mm-dd": {t: ["复习","听第 3 集",...], m: 17}}, ask: 1 on manual connect}
      */
     static final class Payload {
         String url = DEFAULT_URL;
@@ -143,15 +143,26 @@ final class Core {
 
     static final class View {
         boolean linked;
-        boolean done;          // today's core tasks are done
+        boolean done;          // today's line is finished
+        boolean examDay;       // the exam is today
         int streak;            // streak as it stands today
         boolean atRisk;        // streak > 0 and not done yet today
-        String tasks;          // "单词 · 听力 · 句型转换 · 约 17 分钟", or null if unknown
-        String examLine;       // "B2 First · 234 天" / "今天考 B2 First，加油！" / null
-        String examShort;      // "B2 · 234 天" / null
-        int examDays = -1;
+        final List<String> stops = new ArrayList<String>();   // today's stops, empty if unknown
+        int mins;
         String examName;
+        int examDays = -1;
+        String lead;           // "今天 4 站，17 分钟"
+        String sub;            // "已连续 12 天，离 B2 First 还有 218 天"
+        String leadShort;      // the same for the 2x2 widget: "今天 4 站"
+        String subShort;       // "17 分钟"
+        String streakLine;     // "已连续 12 天", or null
+        String examShort;      // "离 B2 还有 218 天", or null
+
+        String stopNames() { StringBuilder b = new StringBuilder(); for (String x : stops) b.append(b.length() > 0 ? "、" : "").append(x); return b.toString(); }
     }
+
+    /** Under a station there is room for about five characters. */
+    static String shortName(String s) { return s.replaceAll("^(跟读|重听)第 \\d+ 集$", "$1"); }
 
     /** Streak today, using the same rules as the web app (missed days are covered by freezes one by one). */
     static int[] streakNow(Payload p, String today, String manualDone) {
@@ -176,42 +187,54 @@ final class Core {
             JSONObject d = p.days.optJSONObject(today);
             if (d != null) {
                 JSONArray t = d.optJSONArray("t");
-                StringBuilder b = new StringBuilder();
-                if (t != null) for (int i = 0; i < t.length(); i++) {
-                    if (b.length() > 0) b.append(" · ");
-                    b.append(t.optString(i));
-                }
-                int m = d.optInt("m", 0);
-                if (m > 0) b.append(b.length() > 0 ? " · " : "").append("约 ").append(m).append(" 分钟");
-                if (b.length() > 0) v.tasks = b.toString();
+                if (t != null) for (int i = 0; i < t.length(); i++) if (t.optString(i).length() > 0) v.stops.add(t.optString(i));
+                v.mins = Math.max(0, d.optInt("m", 0));
             }
-            String[] next = null;
             for (String[] e : p.exams) {
-                if (diffDays(today, e[1]) >= 0 && (next == null || e[1].compareTo(next[1]) < 0)) next = e;
-            }
-            if (next != null) {
-                v.examName = next[0];
-                v.examDays = diffDays(today, next[1]);
-                v.examLine = v.examDays == 0 ? "今天考 " + next[0] + "，加油！" : next[0] + " · " + v.examDays + " 天";
-                String shortName = next[0].contains("C1") ? "C1" : next[0].contains("B2") ? "B2" : next[0];
-                v.examShort = v.examDays == 0 ? "今天考试！" : shortName + " · " + v.examDays + " 天";
+                int n = diffDays(today, e[1]);
+                if (n >= 0 && (v.examName == null || n < v.examDays)) { v.examName = e[0]; v.examDays = n; }
             }
         }
+        words(v);
         return v;
+    }
+
+    /** The sentences, in the wording of the web app's Today screen. */
+    private static void words(View v) {
+        int n = v.stops.size();
+        v.examDay = v.examDays == 0;
+        String exam = v.examName == null || v.examDay ? null : "离 " + v.examName + " 还有 " + v.examDays + " 天";
+        v.streakLine = v.streak > 0 ? "已连续 " + v.streak + " 天" : null;
+        v.sub = v.streakLine == null ? (exam != null ? exam : "走完这条线，就是第 1 天") : exam != null ? v.streakLine + "，" + exam : v.streakLine;
+        if (v.examName != null) v.examShort = v.examDay ? "今天考试" : "离 " + (v.examName.contains("C1") ? "C1" : v.examName.contains("B2") ? "B2" : v.examName) + " 还有 " + v.examDays + " 天";
+        if (!v.linked && !v.done) {
+            v.lead = v.leadShort = "还没连接";
+            v.sub = "打开 English Daily，在设置里连接桌面小组件";
+            v.subShort = "点这里打开 English Daily";
+        } else if (v.examDay && !v.done) {
+            v.lead = "今天考 " + v.examName;
+            v.leadShort = "今天考试";
+            v.sub = v.subShort = "带好证件，提前 30 分钟到。";
+        } else if (v.done) {
+            v.lead = v.leadShort = "今天到站了";
+            v.subShort = "明天见";
+        } else if (n > 0) {
+            v.leadShort = "今天 " + n + " 站";
+            v.subShort = v.mins > 0 ? v.mins + " 分钟" : v.stopNames();
+            v.lead = v.leadShort + (v.mins > 0 ? "，" + v.mins + " 分钟" : "");
+        } else {                                   // more than two weeks without opening the web app
+            v.lead = "今天的 20 分钟";
+            v.leadShort = "今天还没学";
+            v.subShort = "20 分钟就够";
+        }
     }
 
     /** Duolingo-style reminder text; picks a variant per day so it does not repeat word for word. */
     static String[] reminder(View v, String today) {
         int pick = (int) (epochDay(today) % 3);
-        String tasks = v.tasks != null ? v.tasks : null;
-        if (v.examName != null && v.examDays > 0 && v.examDays <= 60 && pick == 0) {
-            return new String[]{"离 " + v.examName + " 还有 " + v.examDays + " 天", "今天的任务还没完成，20 分钟就够。"};
-        }
-        if (v.streak > 0) {
-            if (pick == 1) return new String[]{"别让 " + v.streak + " 天的连胜断掉", "今天还没打卡。先听一集播客？"};
-            return new String[]{"🔥 " + v.streak + " 天连胜，今天还没打卡", "今天的 20 分钟还没做" + (tasks != null ? "：" + tasks : "") + "。现在开始？"};
-        }
-        if (pick == 1) return new String[]{"单词们在等你 👀", "今天有词要复习，再不复习就要忘了。"};
-        return new String[]{"今天的 20 分钟英语", (tasks != null ? tasks + "。" : "") + "通勤路上就能做完。"};
+        String line = v.stops.isEmpty() || v.examDay ? "20 分钟就够，现在开始也来得及。" : "今天 " + v.stops.size() + " 站：" + v.stopNames() + (v.mins > 0 ? "，约 " + v.mins + " 分钟" : "") + "。";
+        if (v.examName != null && v.examDays > 0 && v.examDays <= 60 && pick == 0) return new String[]{"离 " + v.examName + " 还有 " + v.examDays + " 天", line};
+        if (v.streak > 0) return pick == 1 ? new String[]{"已经连续 " + v.streak + " 天了", "今天还没学。不想看屏幕的话，只用耳朵听也算。"} : new String[]{"连续 " + v.streak + " 天了，今天还没学", line};
+        return pick == 1 ? new String[]{"有短语该复习了", "隔得越久，忘得越多。只复习 5 分钟，也算走完今天。"} : new String[]{"今天还没学英语", line};
     }
 }
