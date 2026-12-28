@@ -69,7 +69,7 @@ function Shorter({ close }) {
   return html`<p class="quiet">${road ? '路上这段已经走完，今天算一天，连续天数照样加一。' : '短线也算一天，连续天数照样加一。'}</p><div class="rows" style="margin-top:14px">
     <${Row} icon="line" a=${road ? '继续走完' : '完整线路'} b=${road ? names(rest.filter(s => !s.done)) : `${list.length} 站`} v=${`${mins(list.filter(s => !s.done))} 分钟`} onClick=${() => close()} />
     ${road ? html`<${Row} icon="check" a="今天就到这里" b=${`${names(rest.filter(s => !s.done))}留到下次`} onClick=${() => close(() => { if (enough()) sheet(Arrived, { title: '今天到站了', onClose: () => widget.auto() }); })} />`
-      : html`${rest.length > 0 && html`<${Row} icon="phones" a="只走路上这段" b=${`${names(rest)}今天不做`} v=${`${length('road')} 分钟`} onClick=${() => pick('road')} />`}
+      : html`${rest.length > 0 && html`<${Row} icon="bus" a="只走路上这段" b=${`${names(rest)}今天不做`} v=${`${length('road')} 分钟`} onClick=${() => pick('road')} />`}
     <${Row} icon="clock" a="短线" b=${p.type === 'new' || p.hear === 'listen' ? (p.half ? '复习，再精听上次那集' : '复习，再听新的一集') : p.type === 'second' ? '复习，再跟读' : '复习，再听一遍旧的'} v=${`${length('ten')} 分钟`} onClick=${() => pick('ten')} />
     <${Row} icon="layers" a="只复习" b="只看到期的短语" v=${`${length('five')} 分钟`} onClick=${() => pick('five', '/recall?stop=recall')} />`}</div>`;
 }
@@ -99,7 +99,7 @@ function Welcome({ close }) {
 /* shown once to people who knew the 20-minute plan */
 function Longer({ close }) {
   return html`<p class="quiet">以前每天大约 17 分钟。多出来的时间，主要用来写、说和做考试题。</p><ul class="stack" style="gap:18px;margin:18px 0 24px">
-    <${Point} n="phones" a="路上，20 分钟" b="复习、听、读、做题，单手就能完成。" />
+    <${Point} n="bus" a="路上，20 分钟" b="复习、听、读、做题，单手就能完成。" />
     <${Point} n="pen" a="坐下来，10 分钟" b="周一周四写作，一篇分两次写完。周二周三周五开口说。" />
     <${Point} n="book" a="新的教材" b="21 套考试听力，14 篇阅读，每道写作题都有范文。" />
     <${Point} n="clock" a="忙的时候照样能缩短" b="点「时间不够」。只走完路上这段，也算一天。" /></ul><${Btn} onClick=${() => close()}>看看今天的线路</${Btn}>`;

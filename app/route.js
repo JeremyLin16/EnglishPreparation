@@ -189,7 +189,7 @@ export function ahead(n = 14) {
   const at = place(), out = [], t = today();
   for (let i = 0; i < n; i++) {
     const d = addDays(t, i), p = i === 0 ? plan(t) : makePlan(d, at), ks = kinds(p), st = ks.map(k => stop(k, { ...p, ep: Math.min(p.ep, C.story.length) }, d));
-    out.push({ d, type: p.type, ep: p.ep, names: st.map(s => s.name), mins: sum(st, s => s.mins) });
+    out.push({ d, type: p.type, ep: p.ep, re: p.re, lis: p.lis, names: st.map(s => s.name), mins: sum(st, s => s.mins) });
     if (i > 0 || !(S.days[t] && S.days[t].done)) move(at, p, Object.fromEntries(ks.map(k => [k, 1])), d);
     for (const k of ks) if (p[k] && MAIN.includes(k)) at.read[p[k]] = { at: d }; if (ks.includes('write')) at.text = p.write === 1 ? { at: d, lv: p.lv } : null;
   }

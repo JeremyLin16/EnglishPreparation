@@ -3,7 +3,7 @@ import { clamp, clone } from './util.js';
 import { today, addDays, diffDays } from './dates.js';
 import { LIGHT_DEFAULT, EXAMS_DEFAULT } from './plan.js';
 
-const KEY = 'ed.v2', OLD = 'ed.v1';
+const KEY = 'ed.v2', OLD = 'ed.v1', COPY = 'ed.v2.copy';
 const mem = new Map();
 const box = typeof localStorage !== 'undefined' ? localStorage : { getItem: k => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, v), removeItem: k => mem.delete(k) };
 
@@ -67,14 +67,16 @@ function to30(s) {
   return s;
 }
 function fill(s) {        // add fields that newer versions introduce
-  const d = fresh(); to30(s);
-  for (const k of Object.keys(d)) if (s[k] === undefined) s[k] = d[k];
+  const d = fresh();
+  for (const k of Object.keys(d)) if (s[k] === undefined && k !== 'plan30') s[k] = d[k];
   for (const k of Object.keys(d.settings)) if (s.settings[k] === undefined) s.settings[k] = d.settings[k];
   for (const g of ['story', 'pod', 'pace']) for (const k of Object.keys(d[g])) if (s[g][k] === undefined) s[g][k] = d[g][k];
-  return s;
+  return to30(s);
 }
+/* before an update changes your records, and when they cannot be read, a copy of them is put aside */
+const aside = r => { try { box.setItem(COPY, r); } catch (e) { /* storage is full */ } };
 function load() {
-  try { const r = box.getItem(KEY); if (r) return fill(JSON.parse(r)); } catch (e) { console.warn('state', e); }
+  const r = box.getItem(KEY); if (r) try { const s = JSON.parse(r); if (!s.plan30) aside(r); return fill(s); } catch (e) { aside(r); console.warn('state', e); }
   try { const r = box.getItem(OLD); if (r) { const s = convert(JSON.parse(r)); box.setItem(KEY, JSON.stringify(s)); return s; } } catch (e) { console.warn('convert', e); }
   return fresh();
 }
@@ -92,7 +94,7 @@ export function save(now) {
 /* change state, save it, redraw */
 export function set(fn, now) { if (fn) fn(S); save(now); subs.forEach(f => f()); }
 export function replaceState(o) { S = o.v === 2 ? fill(o) : convert(o); save(true); subs.forEach(f => f()); }
-export function reset() { S = fresh(); save(true); subs.forEach(f => f()); }
+export function reset() { S = fresh(); for (const k of [COPY, OLD]) box.removeItem(k); save(true); subs.forEach(f => f()); }
 export const day = (d = today()) => S.days[d] || (S.days[d] = { sec: 0, strands: { lang: 0, in: 0, out: 0, flu: 0 }, stops: {} });
 
 if (typeof window !== 'undefined') {

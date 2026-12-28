@@ -2,53 +2,55 @@
    1. keeps the app itself for use without a network; an update downloads only the files that changed
    2. sends the daily reminder when Chrome wakes an installed web app (best effort)
    Audio is not handled here: the app keeps it in its own cache, "english-audio-1". */
-const CACHE = 'ed-2.0-1ec5777403';
+const CACHE = 'ed-2.1-c56b66d670';
 const FILES = {
-  "app/app.css": "6bbf937720",
-  "app/audio.js": "a3e353f2eb",
-  "app/cards.js": "b486da9273",
-  "app/content.js": "e361c886dd",
+  "app/app.css": "3b49b515ce",
+  "app/audio.js": "148a954de1",
+  "app/cards.js": "8c712af9c8",
+  "app/content.js": "a9fe4f8682",
   "app/dates.js": "f5b7d76652",
   "app/ears.js": "09f1d859a6",
   "app/fsrs.js": "0891192082",
   "app/lib/preact.js": "72284e8e90",
-  "app/main.js": "091a9730f1",
-  "app/mix.js": "969198809e",
-  "app/plan.js": "1f93b43d1e",
+  "app/main.js": "56f0e6cc7a",
+  "app/mix.js": "2a7de0c73d",
+  "app/plan.js": "89780ee44a",
   "app/podcasts.js": "efbd03cceb",
-  "app/remind.js": "e7d9df85a9",
-  "app/route.js": "43fb419f1f",
+  "app/remind.js": "f892abd978",
+  "app/route.js": "a7c44c94c8",
   "app/screens/claude.js": "066b26de72",
   "app/screens/ears.js": "fe4d969644",
-  "app/screens/episode.js": "f34ee72ddd",
+  "app/screens/episode.js": "13958ffaf7",
   "app/screens/exam.js": "5b8f41c1e0",
-  "app/screens/library.js": "4d84ab5d0d",
-  "app/screens/output.js": "0601a39ce7",
-  "app/screens/pods.js": "4b75dd7f5e",
-  "app/screens/practice.js": "b5a90210b1",
-  "app/screens/progress.js": "27324e2dba",
-  "app/screens/reading.js": "439519acb2",
-  "app/screens/recall.js": "cb97fe3825",
-  "app/screens/settings.js": "48413ac6e6",
-  "app/screens/today.js": "8f80ef8a25",
+  "app/screens/library.js": "1387bbab77",
+  "app/screens/listening.js": "33cb549077",
+  "app/screens/output.js": "771529813f",
+  "app/screens/pods.js": "d0b52e1196",
+  "app/screens/practice.js": "95a483d7b7",
+  "app/screens/progress.js": "60400f2fd4",
+  "app/screens/reading.js": "fdd93611c6",
+  "app/screens/recall.js": "b9aa79ed24",
+  "app/screens/settings.js": "efc2b5a1b0",
+  "app/screens/today.js": "4171d7b718",
   "app/screens/words.js": "3672f42618",
   "app/speech.js": "88c5155996",
-  "app/store.js": "6b68c2527c",
+  "app/store.js": "e50430bfe5",
   "app/theme.js": "d52320a8f0",
-  "app/ui.js": "90c09938d6",
+  "app/ui.js": "65c0777c8d",
   "app/util.js": "cfbae0b0f9",
-  "app/version.js": "b7c7f73394",
-  "data/cards.json": "17d11e8ffc",
-  "data/dict.json": "952491c661",
+  "app/version.js": "c3a5788501",
+  "data/cards.json": "f141ce9f5b",
+  "data/dict.json": "46a769262e",
   "data/grammar.json": "a080f49cab",
+  "data/listening.json": "af6bb5aab9",
   "data/lists.json": "71d4255f69",
   "data/podcasts.json": "d0e4c343c7",
-  "data/reading.json": "86d506fe3c",
+  "data/reading.json": "b14aa22362",
   "data/speaking.json": "fe3d7a2822",
   "data/story.json": "924316b1f8",
   "data/tests.json": "76ecac8d9a",
   "data/uoe.json": "e22142da90",
-  "data/writing.json": "57e8b1643a",
+  "data/writing.json": "512b9c72fa",
   "fonts/literata-latin.woff2": "29de894c76",
   "icons/apple-touch-icon.png": "b13a6d9da2",
   "icons/badge-96.png": "91f4719731",
@@ -57,8 +59,8 @@ const FILES = {
   "icons/icon-96.png": "ce0dfba416",
   "icons/maskable-192.png": "f42c756f34",
   "icons/maskable-512.png": "de3823af2d",
-  "index.html": "c399f262cd",
-  "manifest.webmanifest": "682385a9b7"
+  "index.html": "86bd65313b",
+  "manifest.webmanifest": "d4cc803a60"
 };
 const LIST = '__files';                                   // which version of each file a cache holds
 
@@ -97,8 +99,8 @@ async function remind() {
   const [h, m] = String(r.time || '20:30').split(':').map(Number); if (now.getHours() * 60 + now.getMinutes() < h * 60 + m || (await kv('notified')) === t) return;
   if ((await self.clients.matchAll({ type: 'window', includeUncontrolled: true })).some(c => c.visibilityState === 'visible')) return;
   const y = key(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1)), n = r.lastDone === y ? r.streak || 0 : 0, left = r.exam && r.exam.date ? Math.round((new Date(r.exam.date + 'T00:00') - new Date(t + 'T00:00')) / 864e5) : null;
-  const title = left > 0 && left <= 60 ? `离 ${r.exam.name} 还有 ${left} 天` : n > 0 ? `连续 ${n} 天了，今天还没学` : '今天还没学英语';
-  await self.registration.showNotification(title, { body: '今天的线路还没走完，先做第一站，几分钟就好。', icon: 'icons/icon-192.png', badge: 'icons/badge-96.png', tag: 'daily-reminder', renotify: true, data: { url: './?go=today' } });
+  const own = r.now && r.now.d === t ? r.now : null, title = own ? own.title : left > 0 && left <= 60 ? `离 ${r.exam.name} 还有 ${left} 天` : n > 0 ? `连续 ${n} 天了，今天还没学` : '今天还没学英语';      // `now`: the app was open today and knows what is left
+  await self.registration.showNotification(title, { body: own ? own.body : '今天的线路还没走完，先做第一站，几分钟就好。', icon: 'icons/icon-192.png', badge: 'icons/badge-96.png', tag: 'daily-reminder', renotify: true, data: { url: './?go=today' } });
   await kv('notified', t);
 }
 self.addEventListener('periodicsync', e => { if (e.tag === 'daily-reminder') e.waitUntil(remind().catch(() => {})); });

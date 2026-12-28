@@ -1,7 +1,7 @@
 import { html, render, useEffect, useRef, useRedraw, usePlayer, nav, startNav, go, tab, Sheets, I, paint, toast, buzz, Page, Loading, sheetOpen } from './ui.js';
 import { S, save, set, coverMissedDays, streak } from './store.js';
 import { today } from './dates.js';
-import { plan } from './route.js';
+import { plan, ahead } from './route.js';
 import { player, prefetch } from './audio.js';
 import * as content from './content.js';
 import { widget, schedule, periodic, mirror } from './remind.js';
@@ -59,7 +59,7 @@ export async function start() {
   if (navigator.storage && navigator.storage.persist && matchMedia('(display-mode: standalone)').matches) navigator.storage.persist().catch(() => {});
 }
 /* sound for today and tomorrow */
-const soon = () => { const a = Math.min(S.story.ep, 32), n = x => 's' + String(x).padStart(2, '0'); return ['cue', n(a), n(Math.min(a + 1, 32)), 'c-story' + (Math.floor((a - 1) / 8) + 1), 'says']; };
+const soon = () => ['cue', 'says', ...ahead(2).flatMap(x => { const e = Math.min(x.ep, 32), n = k => 's' + String(k).padStart(2, '0'); return [n(e), 'c-story' + (Math.floor((e - 1) / 8) + 1), ...(x.re ? [n(x.re)] : []), ...(x.lis ? ['l-cue', 'l-' + x.lis] : [])]; })];
 /* works without a network; a new version waits until you accept it or reopen the app */
 function offline() {
   if (!('serviceWorker' in navigator) || !/^https?:/.test(location.protocol)) return; let ask = false;
