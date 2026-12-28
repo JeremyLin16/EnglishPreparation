@@ -1,0 +1,143 @@
+# Listening papers in the format of B2 First. tools/listening.py reads and checks these files.
+# == id | level | part | title | Chinese title
+# r: what the narrator says about the whole recording (the instruction for the part is added by the tool)
+# who: F1 Name, M1 Name     labels for the transcript (F1 to F6 and M1 to M6 are voices)
+# -- context of one extract, or the name of a speaker
+# ? question | option | *right option | option @ words from the script @ why (Chinese)
+# _ sentence with ___ | answer / other answer @ words from the script @ why
+# o A option      (matching; o1 and o2 for the two tasks of C1 Part 4)      = A @ words from the script @ why
+# * phrase = form in the script | meaning | translation of the sentence it is in
+
+== lb1a | B2 | 1 | Eight short recordings | 八段短录音，第一套
+-- You hear a woman leaving a message for a friend.
+? Why is she calling? | to change the time of a meeting | *to ask for some advice | to apologise for a mistake @ I thought you'd be the person to ask @ 她请对方推荐一道大家都能吃的甜点。时间没有变（seven, as we agreed），也没有要道歉的事。
+F1: Hi Leo, it's Marta. I'm on the train, so this might cut out. It's about Friday. I said I'd bring the dessert, and I will, don't worry. The thing is, my cousin's coming with me now, and she can't eat nuts or milk. You did that cooking course, so I thought you'd be the person to ask. Is there anything simple I could make that everyone would enjoy? I don't want her sitting there with an apple while we all have cake. Anyway, I'll be at your place at seven, as we agreed. Bye!
+-- You hear two colleagues talking about a training course.
+? What do they agree about? | *The place was badly chosen. | The speaker was hard to follow. | The content was useful. @ Don't get me started @ 女的抱怨酒店太远，男的说 Don't get me started（别提了），还说没地方吃饭，两人都不满意地点。讲得太快只有男的觉得，内容有用也只有男的觉得。
+M2: So, what did you make of yesterday's course?
+F2: I knew most of it already, to be honest. I did like the speaker, though. She made everybody laugh.
+M2: She did, but she talks so fast! I lost her a few times. Still, I can't complain about what we learned. I've already used that trick for organising my emails.
+F2: What I don't understand is why they put us in that hotel by the motorway. It took me an hour and a half to get there.
+M2: Don't get me started. And there was nowhere to get a decent lunch.
+F2: Next time they should just use the meeting room upstairs.
+-- You hear a man talking about his work repairing old bicycles.
+? What does he enjoy most about it? | meeting his customers | solving technical problems | *saving things from being thrown away @ When somebody rides off on one that was going to be crushed @ 有人骑走一辆本来要被压扁的车，他就像得了奖。聊天只是 nice enough，修车本身已经没什么难的了。
+M3: People imagine I spend my days chatting over a cup of tea, and some customers do stay for a while. That's nice enough, although it means I get home late. And the bikes themselves aren't complicated. After twenty years, not much surprises me. No, it's this. Every year the city throws away about four thousand bikes, and most of them need nothing more than a new chain and two tyres. When somebody rides off on one that was going to be crushed on Monday, I feel as if I've won a small prize.
+-- You hear a man talking about a film he saw.
+? How does he feel about the film? | confused by the story | disappointed by the ending | *surprised that he liked it @ I didn't look at my watch once @ 他以为自己会睡着，结果一次表都没看。结局从一开始就知道，但他说 that doesn't matter。
+M5: My sister had been going on about this film for weeks, and I only went because it was raining and she was paying. Two and a half hours about a lighthouse keeper, in black and white! I was fairly sure I'd fall asleep. Well, I didn't look at my watch once. Nothing much happens, and you know from the start how it's going to finish, but somehow that doesn't matter. When the lights came on, my sister had this terrible smile on her face. She's never going to let me forget it.
+-- You hear an announcement at a railway station.
+? What are passengers for Brighton asked to do? | wait for a later train | take a replacement bus | *travel by a different route @ take the Portsmouth train from platform two and change at Barnham @ 要坐另一趟车再转车，也就是换一条路线。广播说不要在站台等，替代巴士也已经满了。
+F3: This is an announcement for passengers travelling to Brighton. Because of a fallen tree, there are no direct trains this afternoon. Engineers are working to clear the line, but we do not expect it to reopen before eight o'clock tonight, so please do not wait on platform six. The replacement buses we mentioned earlier are now full. You are asked to take the Portsmouth train from platform two and change at Barnham, where your ticket will be accepted on the coast line. We are sorry for the delay to your journey.
+-- You hear a teacher talking to a student about her essay.
+? What does the teacher suggest she should do? | *change the order of the ideas | make the text shorter | add some more examples @ It's just a matter of moving that section up @ 最好的论点在最后一页，老师建议放到开头。长度正好在上限（leave the length alone），例子已经很好了。
+M1: It's a strong piece of work, Ana. The research is excellent, and the examples really bring it to life.
+F5: But? I can hear a but coming.
+M1: Well, your best point, the one about schools in Finland, is on the last page. A busy reader might never get that far. If I were you, I'd open with it.
+F5: Oh! I thought you were going to say it was too long.
+M1: It's right on the limit, so leave the length alone. It's just a matter of moving that section up.
+F5: OK. That's not as bad as I was afraid of.
+-- You hear a young woman talking about living in a new city.
+? What has she found difficult? | managing her money | *making close friends | getting around @ a friendly office isn't the same as having someone to call on a Sunday @ 同事友好，但周末没有人可以打电话，说明还没交到真正的朋友。预算她守住了，地铁她说很棒。
+F4: Everybody warned me about the cost of living here, so I made a budget before I arrived, and I've stuck to it, more or less. The underground is brilliant once you've worked out which end of the train to get on. And my colleagues are lovely. We have lunch together every day. But at five on Friday they all disappear to their families, and I've realised that a friendly office isn't the same as having someone to call on a Sunday. I've joined a running club, so we'll see how that goes.
+-- You hear a woman talking about a restaurant she has opened.
+? What makes her restaurant different from others? | The customers help in the kitchen. | *The menu depends on what is available. | It closes for part of the year. @ by nine I know what's for lunch @ 每天早上渔民和农场告诉她有什么，她才定午餐。客人进厨房只是去看看，餐厅全年时间都一样。
+F6: We had a hundred bookings on our first day, which was terrifying, because I still didn't know what we were going to serve. I never do. At six in the morning the fishermen ring me, then the two farms up the road, and by nine I know what's for lunch. Some customers get annoyed. They've seen a photo of my crab soup, they've driven for two hours, and there isn't any crab. So I take them into the kitchen and show them what we've got. We keep the same hours all year round, by the way, even in January, when it's mostly cabbage.
+* go on about something = going on about | 没完没了地说某件事 | 我妹妹几个星期来一直在念叨这部电影，我去看只是因为下雨，而且是她请客。
+* bring something to life = bring it to life | 让某样东西变得生动 | 研究做得非常好，例子也让文章生动了起来。
+* stick to a budget = stuck to it | 严格按预算花钱 | 大家都提醒过我这里生活费高，所以我来之前做了预算，而且基本上守住了。
+* don't get me started | 别提了，一说我就来气 | 别提了。
+* it's just a matter of | 只是……的问题 | 只要把那一节往前挪就行了。
+* all year round | 一年到头，全年 | 顺便说一句，我们全年的营业时间都一样，哪怕是一月，虽然那时候基本上只有卷心菜。
+
+== lb3a | B2 | 3 | Taking up a hobby | 为什么开始一个爱好
+r: You will hear five short recordings in which people are talking about a hobby they have taken up. Choose from the list the reason each speaker gives for starting it.
+o A to spend time with a relative
+o B to get over a disappointment
+o C to save money
+o D to meet new people
+o E to get away from screens
+o F to keep a promise
+o G to improve their health
+o H to help them in their job
+-- Speaker 1
+= B @ I'd stopped thinking about planes @ 他没能当上飞行员，躲着人弹琴，弹着弹着就不再想飞机了，所以是为了走出失望。
+M2: I'd wanted to be a pilot since I was five. I did three years of training, and then they found something wrong with my left eye, and that was that. For a while I couldn't face people asking about it. My neighbour had an old piano that nobody played, and she gave me her key, so I used to go in after work, when she was out, and just hit the notes. By the spring I could play four songs, all of them badly, and I noticed that I'd stopped thinking about planes.
+-- Speaker 2
+= E @ I look at nothing brighter than a lamp @ 他发现自己看着电影还在刷手机，于是去学陶艺，因为手上有泥就碰不了手机。医生说背没问题，所以不是为了健康。
+M6: I answer emails for a living, nine hours a day. My doctor says my back's fine, before you ask. But one evening I was watching a film and reading the news on my phone at the same time, and I couldn't have told you anything about either of them. Then I read that you can't touch a phone when you've got wet clay on your hands, and that was good enough for me. My bowls are awful. But for three hours a week nobody can reach me, and I look at nothing brighter than a lamp.
+-- Speaker 3
+= A @ pretending I need to know about potatoes @ 她假装想学种土豆，其实是为了陪爷爷，因为爷爷只有在菜园里才说话。她说蔬菜便宜不是原因。
+F4: My grandfather's grown vegetables all his life, and people think I started because they're so expensive in the shops now. That's a nice extra. The thing is, after my grandmother died, he more or less stopped talking. You'd sit in the kitchen with him and hear the clock. But put him in his garden and he can't stop. So every Saturday I'm out there with a spade, pretending I need to know about potatoes. I've learned a lot about potatoes. I've learned a great deal more about my grandmother.
+-- Speaker 4
+= C @ the dress I wanted cost more than my rent @ 她想要的裙子比房租还贵，布料只要二十镑，所以是为了省钱。在课上交到朋友是后来的事（a bonus）。
+F1: I'd love to say that I make my own clothes because I care about the planet, or because I'm artistic. The truth is that my sister was getting married, and the dress I wanted cost more than my rent. The material was twenty pounds. My aunt lent me her machine, and I've never looked back. I've been going to a class since then, and I've made some very good friends there, which is a bonus. But I still work out what each shirt would have cost me in a shop.
+-- Speaker 5
+= F @ I told everyone in my class that I'd run a marathon before I was thirty @ 他十五岁时当着全班说三十岁前要跑一次马拉松，朋友提醒以后才开始跑，是为了兑现承诺。他说跑步对膝盖并不好。
+M3: When I was fifteen, I told everyone in my class that I'd run a marathon before I was thirty. You say these things. Then, at my twenty-ninth birthday party, an old school friend stood up with a glass in her hand and reminded me, in front of everybody. What could I do? I started the next morning, and I hated it. I'm not even sure it's good for you. My knees hurt for a month. But I crossed the line in October, nine days before my birthday, and I sent her the photo.
+* that was that | 就这么定了，没有别的办法 | 我接受了三年训练，然后他们发现我左眼有问题，事情就这样结束了。
+* good enough for someone = good enough for me | 对某人来说足够好 | 后来我读到，手上沾着湿泥的时候没法碰手机，这对我来说就够了。
+* never look back = never looked back | 从此越来越顺，再没后悔过 | 我姨妈把她的缝纫机借给了我，从那以后我就越做越顺。
+* in front of everybody | 当着所有人的面 | 后来在我二十九岁的生日聚会上，一位老同学举着酒杯站起来，当着所有人的面提醒了我。
+* more or less | 差不多，基本上 | 问题是，奶奶去世以后，他几乎不说话了。
+* a bonus | 额外的好处 | 从那以后我一直去上课，在那里交到了几个很好的朋友，这是额外的收获。
+
+== lb2a | B2 | 2 | Three months on an island | 在小岛上当三个月志愿者
+r: You will hear a woman called Hanna Lowe talking about her time as a volunteer on an island.
+_ Hanna first read about the project in a ___ . | magazine @ it was actually a magazine that I picked up at the dentist's @ 她本来在看网站，但真正让她知道这个项目的是牙医诊所里的一本杂志。
+_ Everyone who applied was asked whether they suffered from ___ . | seasickness / sea sickness @ whether I suffered from seasickness @ 去岛上要坐五小时小船，所以问晕不晕船。学什么专业没人在意。
+_ The volunteers lived in a building that used to be a ___ . | school @ we lived in the old school @ 他们以为要住帐篷（tents），其实住在旧学校里。
+_ To protect their heads from the birds, the volunteers carried a ___ . | broom @ you carry a broom over your shoulder @ 鸟会攻击最高的东西，所以把扫帚扛在肩上。戴帽子没有用。
+_ Hanna compares the noise of the puffins to a distant ___ . | motorbike / motorcycle @ It sounds exactly like a motorbike a long way off @ a long way off 就是 distant，远处的摩托车。
+_ The food that Hanna missed most was ___ . | tomatoes / fresh tomatoes @ I was dreaming about tomatoes @ 她以为自己会想巧克力，结果梦见的是西红柿。
+_ During a storm, one of the group taught the others to ___ . | knit @ taught us all to knit @ 四天暴风雨里，一位退休护士教大家织毛衣。
+_ The number of birds is falling mainly because there are fewer ___ for them to eat. | small fish / fish @ the small fish they live on have moved north @ 海水变暖，小鱼北移。污染和游客也有影响，但不是主要原因。
+_ Hanna is particularly proud of the ___ that the group repaired. | wall / stone wall / old wall @ what I'm proudest of is a wall @ 她说体力变好了、会做六个人的饭，但最自豪的是修好的那堵墙。
+_ Hanna suggests sending a letter from a ___ with the application. | flatmate @ a flatmate, for instance @ 要找和你一起住过的人写，比如室友，而不是老板或者老师。
+F1: Good evening, everyone. My name's Hanna, and I've just come back from three months as a volunteer on a very small island off the west coast of Scotland. I'd been looking at websites about working abroad, but in the end it was actually a magazine that I picked up at the dentist's that told me about the project.
+F1: You'd think they'd want scientists. My degree's in history, and nobody minded at all. What they did ask everyone, more than once, was whether I suffered from seasickness, because the only way to get there is five hours in a little boat.
+F1: There were six of us. We'd been told to bring tents, and I'd bought a very expensive sleeping bag. In fact we lived in the old school, which has been empty since the last families left the island in the nineteen-fifties. My bed was under the blackboard.
+F1: Our main job was to count birds, twice a day, from the cliffs. Some of them don't like that. They fly at your head, and a hat won't help you. But they always attack the highest point, so you carry a broom over your shoulder, and they go for that instead. I must have looked very strange.
+F1: The birds I fell in love with were the puffins, the little black and white ones with the colourful faces. Everybody takes photographs of them, but what stays with me is the noise they make under the ground. It sounds exactly like a motorbike a long way off.
+F1: Food came by boat every two weeks, if the weather was good. I was sure I'd miss chocolate, but there was always plenty of that. By the second month I was dreaming about tomatoes. Just one, with a bit of salt.
+F1: Then we had a storm that lasted for four days. We couldn't go out, and I expected everyone to start arguing. But one of us, a retired nurse, had brought a bag full of wool, and she taught us all to knit. I'm wearing the result, as you can see.
+F1: The numbers we collected are worrying. The island has lost almost half its birds in thirty years. People blame pollution, or tourists, and neither of those helps. But the real problem is that the sea's getting warmer, and the small fish they live on have moved north.
+F1: So what did I get out of it? I'm fitter, and I can cook for six on one gas ring. But what I'm proudest of is a wall. It had been falling down for fifty years, and we rebuilt it, stone by stone, with nobody to show us how.
+F1: If you'd like to apply, the form's on their website from the first of February. Don't worry about experience. But do send a letter from somebody who's lived with you, a flatmate, for instance, rather than from a teacher or a boss. What they really want to know is whether you do the washing-up.
+* suffer from = suffered from | 患有，受……之苦 | 他们不止一次问每个人的，是我会不会晕船，因为去那里唯一的办法是坐五个小时的小船。
+* live on something = they live on | 以……为食，靠……生活 | 但真正的问题是海水在变暖，它们赖以为生的小鱼已经北移了。
+* get something out of it = get out of it | 从中得到收获 | 那我从中得到了什么呢？
+* a long way off | 在很远的地方 | 听起来就像远处有一辆摩托车。
+* stay with someone = stays with me | 一直留在某人的记忆里 | 大家都给它们拍照，但让我一直忘不了的，是它们在地底下发出的声音。
+* stone by stone | 一块石头一块石头地，一砖一瓦地 | 它五十年来一直在倒塌，我们一块石头一块石头地重新砌好了，也没有人教我们怎么做。
+
+== lb4a | B2 | 4 | The man behind the footsteps | 给电影做声音的人
+r: You will hear an interview with a man called Sam Whitlock, who creates sound effects for films.
+who: F2 Interviewer, M2 Sam
+? Sam became interested in the job when he | *watched somebody else doing it. | lost his job as a musician. | was asked to write some music. @ I stayed to watch her and forgot all about my drums @ 他是去打鼓的，看到隔壁有人对着屏幕走来走去，就被吸引了。没有人让他写音乐。
+? What does Sam say about real sounds? | They are expensive to record. | *They often disappoint an audience. | They distract the actors. @ the audience would feel cheated @ 真的一拳几乎没声音，观众会觉得受骗。麦克风是给演员的声音准备的，但没说会打扰演员。
+? How did Sam find the right sound for the dragon? | by following the producers' advice | by testing pieces of machinery | *by hearing a noise at home @ it was my daughter dragging a wet plastic chair across the kitchen floor @ 制片人想用狮子，他也试过机器，最后是女儿在厨房拖椅子的声音。
+? What does Sam find hardest about his work? | being on his own | *having to be so exact | not seeing any daylight @ What wears me out is the concentration @ 差十分之一秒大脑都会发现，这种专注最累。一个人工作适合他，没有阳光可以习惯。
+? What is Sam's opinion about computers? | They will soon replace people like him. | They have made his work less interesting. | *They cannot do the most important part of the job. @ Someone has to feel that @ 买得到一千种脚步声，但买不到一个刚听到坏消息的护士的脚步，这要靠人去感受。
+? Sam knows that the sound in a film is good when | he can tell how it was made. | *he does not notice it. | his wife says something about it. @ can't remember a single sound @ 走出影院一个声音都想不起来，说明做得完美。
+? Sam advises people who want to do this job to | take a good course. | *practise listening carefully. | buy their own equipment. @ sit on a park bench for an hour with their eyes closed @ 课程没坏处，设备也便宜，但他真正的建议是闭着眼睛坐在公园里听。
+F2: My guest today is Sam Whitlock, who makes the sounds you hear in films: footsteps, doors, somebody taking off a coat. Sam, how did you get into such an unusual job?
+M2: By accident, really. I was a drummer, not a very successful one, and a friend asked me to play on the music for a film. When I got to the studio, there was a woman in the next room, walking up and down in high heels and watching a screen. I stayed to watch her and forgot all about my drums. I rang her every week until she agreed to teach me.
+F2: But surely they can record the real sounds while they're filming?
+M2: They do, but the microphones are there for the actors' voices, so everything else is too quiet. And even a perfect recording of a real sound can be a problem. A real punch hardly makes any noise. If we used it, the audience would feel cheated. What they want to hear is what they imagine.
+F2: So how do you make something that doesn't exist? A dragon, for example?
+M2: Ah, the dragon. The producers told me to use a lion, which is what everybody does. I didn't want to, so I spent days trying out old machines. In the end, it was my daughter dragging a wet plastic chair across the kitchen floor. She was six. She's still waiting to be paid.
+F2: It sounds like great fun.
+M2: It is, but people don't see the rest of it. I'm in a dark room with no windows, though you get used to that. I work alone, which suits me. What wears me out is the concentration. If my foot comes down a tenth of a second late, your brain notices, even if you don't know why. After six hours of that, I can hardly speak.
+F2: Have computers changed things for you?
+M2: Enormously. I used to have one chance to record a scene. Now I can move a sound around with one finger, and that's left me more time to play. Younger people ask if I'm afraid that a machine's going to take my job. I'm not. You can buy a thousand footsteps, but they won't be the footsteps of a tired nurse who's just had bad news. Someone has to feel that.
+F2: Can you still enjoy a film like the rest of us?
+M2: My wife won't sit next to me! I used to whisper things like, 'That's not a broken arm, that's celery.' I've more or less stopped. But a really good film makes me forget what I do for a living. If I walk out and can't remember a single sound, I know that the team did it perfectly.
+F2: And what would you say to anyone listening who'd like to do this?
+M2: They write to me asking which course to take or what to buy. Well, equipment's cheap these days, and there are one or two courses that won't do you any harm. But I tell them to sit on a park bench for an hour with their eyes closed, and then to do it again the next day. If that bores you, this isn't for you. If you come home with a list, give me a ring.
+* hardly any = hardly makes any noise | 几乎没有 | 真正的一拳几乎没有声音。
+* wear someone out = wears me out | 使某人筋疲力尽 | 最让我累的是要一直集中注意力。
+* try something out = trying out | 试用，试一试 | 我不想那样做，所以花了好几天试各种旧机器。
+* get used to = get used to that | 习惯于 | 我待在一间没有窗户的黑屋子里，不过这个会习惯的。
+* do someone harm = do you any harm | 对某人有害 | 嗯，现在设备很便宜，也有一两门课程，上了对你没坏处。
+* give someone a ring = give me a ring | 给某人打电话 | 如果你带着一张清单回家，就给我打电话。

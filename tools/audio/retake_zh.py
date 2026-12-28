@@ -1,5 +1,5 @@
 """Check every Chinese prompt with a recogniser, sound by sound (pinyin), and find a clearer take for the ones it misheard.
-Usage: MODELS=... CACHE=... python retake_zh.py [--fix]    needs pypinyin
+Usage: MODELS=... CACHE=... python retake_zh.py [--fix] [keys, e.g. c/x:r03-2/z]    needs pypinyin
   without --fix it only lists them; with --fix it adds the better takes to retakes.json (then run synth.py and build.py)"""
 import json, os, pathlib, re, sys
 import numpy as np, sherpa_onnx
@@ -13,9 +13,9 @@ def sounds(t):
     return lazy_pinyin(han(re.sub(r'(?<!栖息)(?<!目的)地(?=[，。]|$)', '的', t)))
 def hear(a):
     s = ear.create_stream(); s.accept_waveform(24000, np.concatenate([np.zeros(4800, 'f4'), a, np.zeros(7200, 'f4')])); ear.decode_stream(s); return s.result.text
-todo = []
+todo, only = [], [a for a in sys.argv[1:] if a[0] != '-']
 for c in items.clips():
-    if c[1] != 'zh': continue
+    if c[1] != 'zh' or only and c[0] not in only: continue
     got = hear(np.load(synth.path(c))); want = items.SAY.get(c[4], c[4])
     if sounds(got) != sounds(want): todo.append((c, got)); print(f'{c[0]:16} {c[4]} -> {got}', flush=True)
 print(len(todo), 'to check')

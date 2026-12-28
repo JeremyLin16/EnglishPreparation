@@ -1,0 +1,254 @@
+# Phrases from the reading texts, in the order of the plan. They join the reviews once the text has been read.
+# == id of the text, then: * phrase = form in the text | meaning | translation of the sentence it is in
+== r01
+* as much as possible = as much information into our heads as possible | 尽可能多 | 考试前一晚，我们坐下来，面前一堆笔记，尽可能多地往脑子里塞东西。
+* and so on | 等等 | 你不是一晚上把一个词学十遍，而是一天后再看一次，三天后再看，一周后再看，等等。
+* at least | 至少 | 有时候这有用，至少到考试结束之前是这样。
+* fit into | 放得进，安排得进 | 短而规律的学习还有一个好处：更容易安排进忙碌的生活。
+* the idea behind | ……背后的想法 | 这就是间隔重复背后的想法。
+* not sound like much = does not sound like much | 听起来不多 | 地铁上的二十分钟听起来不多，但一年加起来有一百多个小时的练习。
+== rm1
+* can barely do = could barely lift my arms | 几乎不能 | 大家以为做面包很安静，其实比我以前做过的任何事都费体力，头一个月我几乎抬不起胳膊。
+* stay calm = have to stay calm | 保持冷静 | 但这两份工作的共同点比你想的多：要刻苦训练，要依靠队友，大家都在喊的时候你还得保持冷静。
+* a little at a time | 一点一点地 | 我不是离开了工程师的工作，而是一点一点地放手的。
+* in front of an audience | 在观众面前 | 我到现在还受不了的，是在观众面前讲自己。
+* in the first place | 当初，起初 | 现在晚上我能见到自己的孩子，这就是我当初换工作的原因。
+* on both counts | 在两方面都 | 大家都提醒过我工资低、文书多，他们两点都说对了。
+== r02
+* take place = taking place | 发生，进行 | 在许多欧洲城市，一场安静的革命正在进行。
+* in favour | 赞成的，支持的 | 支持的理由很容易理解。
+* make something worse = making life worse | 让……变得更糟 | 批评的人指出，封掉一条街可能只是把车推到旁边的街上，让住在那里的人更难受。
+* get around | 出行，四处走动 | 还有人担心年老或行动不便的居民，对他们来说，汽车可能是唯一实际的出行方式。
+* have something in common = have one thing in common | 有共同点 | 最成功的项目似乎都有一个共同点：从一开始就让当地人参与进来。
+* from the start | 从一开始 | 最成功的项目似乎都有一个共同点：从一开始就让当地人参与进来。
+== rg1
+* set foot in | 踏进 | 六个月里，我们不会踏进超市一步。
+* in a row | 连续 | 等我下班回到家，市场已经关了，我们连着三个晚上吃黄油意面。
+* on top of | 除……之外（又加上） | 起初，这感觉像是在正经工作之外又多了一份工作。
+* yes and no | 也是也不是 | 老实说，也是也不是。
+* look the same = all looked the same | 看起来都一样 | 灯太亮，西红柿看起来都一个样，也没有人打招呼。
+* make a promise = made a promise | 许诺，约定 | 去年一月，我和室友埃娃做了一个约定，朋友们都觉得荒唐。
+== r03
+* a growing number of | 越来越多的 | 今天，对越来越多的人来说，这已经是现实。
+* play a part in = played a big part in | 在……中起作用 | 疫情在这个趋势里起了很大作用。
+* time difference = Time differences | 时差 | 时差可能意味着半夜开会。
+* switch off | 放松下来，不再想工作 | 有些人也承认，工作和度假的界限变得模糊，所以他们从来没有真正放松过。
+* push up | 推高，抬高 | - | More tourists usually push up the price of a room. | 游客一多，房价往往会被推高。
+* somewhere in the middle | 在两者之间 | 对大多数人来说，答案大概在两者之间。
+== rm2
+* find something funny = found it very funny that | 觉得好笑 | 我终于在马尔默找到工作时，同事们觉得很好笑，我知道“打蛋器”怎么说，却不知道“发票”怎么说。
+* slip into = slipped into | 不知不觉地变成 | 没有它，我们总会不知不觉说起英语，因为她的英语比我的日语好，而我们俩谁都不想失礼。
+* have an ear for = had no ear for languages | 对（声音、语言）有天赋 | 老师说我没有语言天赋，所以我不去上她的葡萄牙语课了，改去参加合唱团。
+* get something wrong = get it wrong | 弄错 | 唱歌的时候，你必须准确地模仿每个音，唱错了也没人笑你，因为大家都忙着唱自己的部分。
+* work through = worked through | 从头到尾学完，一步步做完 | 我买了一本好的德语书，在公交车上从头学到尾，早上十分钟，晚上十分钟，把每个错误写在卡片上。
+* be late for = being late for | 赶不上，迟到 | 我现在做梦都说日语，通常是梦见我们的通话要迟到了。
+== r11
+* play a joke = was playing a joke | 开玩笑，捉弄人 | 是有人在开玩笑。
+* what surprised me was = What surprised me was | 让我惊讶的是 | 让我惊讶的，不是自己真的去了。
+* it strikes me that = it struck me that | 我突然意识到 | 我却注意到大海在左边，对面的女士在剥橙子，我突然意识到自己多年没往火车窗外看过了。
+* by way of | 经由，途经 | 我自己的箱子四天后才回来，还绕了一趟法兰克福。
+* the following afternoon | 第二天下午 | 是第二天下午。
+* too polite to ask | 太客气，不好意思问 | 是一只有真胡须的狗，而大家通常太客气，不好意思问。
+== rg2
+* get off = got off | 下车 | 如果有人坐到我旁边，我就看着窗外，直到我们当中有一个人下车。
+* exactly the opposite | 正好相反 | 结果正好相反。
+* the battery is dead = the battery was dead | 没电了 | 好多年里我戴着耳机去上班，没电了也戴着。
+* can hardly blame someone = could hardly blame her | 很难怪某人 | 我很难怪她，因为这么多年来我也是这样想的。
+* start a conversation with | 和……搭话 | 研究人员让一组通勤的人在火车上和陌生人搭话，让另一组安静地坐着。
+* send a message | 传达一个意思 | 它们戴在那里是为了传达一句话：请别打扰我。
+== r04
+* a waste of time | 浪费时间 | 今天我们知道，睡觉绝不是浪费时间。
+* far from = far from a waste | 绝不是，远远不是 | 今天我们知道，睡觉绝不是浪费时间。
+* sleep on it = Sleep on it | 睡一觉再决定 | - | Don't decide tonight. Sleep on it and call them tomorrow. | 今晚别做决定。睡一觉，明天再给他们打电话。
+* it is easy to see why | 不难理解为什么 | 再加上手机和电脑，明亮的屏幕让人更难入睡，不难理解为什么那么多学生都很累。
+* at risk | 有风险，处境危险 | 青少年和年轻人的风险特别大。
+* make a big difference | 起很大作用 | 好消息是，小小的改变就能起很大作用。
+== rm3
+* on foot | 步行 | 去灯塔只能走路，那条小路一天有两次会被海水淹没，所以出发前要查好时间。
+* be worth the wait = was worth the wait | 值得等 | 等得很值。
+* for the first time in years | 多年来第一次 | 到第二个晚上，我多年来第一次读完了一整本书。
+* help with the washing-up = helps with the washing-up | 帮忙洗碗 | 饭菜很简单，大家一起帮忙洗碗，手机要放在前台的盒子里，除非你有充分的理由。
+* do something justice = don't do it justice | 充分体现（好处） | 网站上的照片没有拍出它的好。
+* an hour's walk away | 走路一小时的地方 | 最近的商店要走一个小时。
+== r12
+* fall apart = were falling apart | 散架，瓦解 | 年轻时她是化学师，受雇于一家博物馆，要弄清楚馆里的旧书为什么在散架。
+* give off = gives off | 散发出 | 纸变老时会散发气体，测量这些气体，她就能知道损坏有多严重。
+* burst into tears | 突然大哭 | 有一天她把一根管子开着放在桌上，一位路过的同事停下来，突然哭了。
+* no use at all | 完全没有用 | 要重新做出来，她得决定这些化学物质里哪十二到十五种真正重要，而在这一步机器完全没有用。
+* be hard to please = can be hard to please | 难以取悦 | 他们可能很难满意。
+* think twice = thinks twice | 再三考虑，犹豫 | 我们照看画、建筑，甚至声音，但一种气味消失了，没有人会多想一下。
+== rg3
+* go out = goes out | （灯）熄灭 | 晚上九点整，镇政府里有人按下开关，所有的路灯都灭了。
+* lose your way = lose their way | 迷路 | 鸟会迷路，昆虫绕着灯飞到死，人也睡不好。
+* just once | 只一次 | 最后，镇长同意只试一次。
+* sell out of = sold out of | 卖光 | 咖啡馆的东西全卖光了。
+* not say a word = nobody said a word | 一句话也不说 | 有一两分钟，谁也没说一句话。
+* from far away | 从远处 | 这个活动现在吸引了远方的游客，附近几个镇也学着办了起来。
+== r05
+* become a symbol of = became a symbol of | 成为……的象征 | 在英国，它最终成了全国人的饮料，而配着三明治和蛋糕的下午茶成了英国生活的象征。
+* have a darker side = had a darker side | 有黑暗的一面 | 全球对茶的需求也有黑暗的一面。
+* whether or not = Whether or not that is true | 无论是否 | 无论这是不是真的，我们知道到唐朝时，茶已经成为中国文化的重要部分。
+* at first | 起初 | 起初它是昂贵的奢侈品，但慢慢地变得便宜，也更受欢迎。
+* over time | 随着时间推移 | 起初它是昂贵的奢侈品，但慢慢地变得便宜，也更受欢迎。
+* dozens of | 几十个，许多 | 今天，几十个国家都种茶，喝茶的新方法也不断出现。
+== rm4
+* go easy on someone = go easy on me | 对某人手下留情 | 我以为他会对我手下留情，因为我们是一家人。
+* keep a secret | 保守秘密 | 多年以后我当了律师，老板说她从没见过这么会保守秘密的人。
+* by the hour | 按小时（算钱） | 我的钱是按街道算的，不是按小时，所以我学会了动作要快。
+* a size too small | 小了一号 | 舅舅走过来，很平静地告诉她，那双靴子小了一号，她到星期五就会讨厌它们。
+* not even | 连……也不 | 我从没告诉过任何人，连妈妈也没有，而她天天问。
+* have a place at university = had a place at university | 被大学录取 | 我已经被大学医学院录取，还有三个月空着。
+== r13
+* mix something up = mixed up two envelopes | 弄混 | 姐姐送我十节舞蹈课当三十岁生日礼物时，我以为她把两个信封弄混了。
+* what something feels like = what learning feels like | 是什么感觉 | 我们忘了学习从里面看是什么感觉。
+* I ought to know better = ought to know better | 本该更懂事，本该明白 | 我本该明白这一点，因为我就是教法语的。
+* have the heart to do = did not have the heart to tell her | 忍心做 | 她看起来那么高兴，我不忍心告诉她实话，那就是这和跳舞没什么关系。
+* sign up for = signed up for | 报名参加 | 我告诉她，我已经报了下一期的课。
+* have little to do with = has very little to do with | 和……没什么关系 | 她看起来那么高兴，我不忍心告诉她实话，那就是这和跳舞没什么关系。
+== rg4
+* the few people who = The few people who | 少数还……的人 | 少数还吹得好的人渐渐老了，他们的孙辈觉得那是给山羊用的东西。
+* close enough to touch | 近得好像伸手就能碰到 | 山谷对面的房子看起来可能近得伸手就能碰到。
+* a secret code | 暗号，密码 | 西尔博哨语不是暗号，也不算是一门独立的语言。
+* leave to do = had left the island to look for work | 离开去做 | 路修好了，电话来了，很多家庭离开小岛去找工作。
+* harder than it looks | 比看起来难 | 他们学着把一根手指放进嘴里，这比看起来难。
+* dream of = dreamed of | 梦想，想到 | 不过，年轻人也许会给它找到祖父母从来没想到过的用处。
+== r06
+* there is no doubt that | 毫无疑问 | 毫无疑问，做志愿者对志愿者自己来说可以是很有价值的经历。
+* do more harm than good | 弊大于利 | 批评的人说，短期志愿者常常没有受过相关培训，可能弊大于利。
+* get attached to = become attached to | 对……产生感情，依恋 | 在有些地方，孤儿院的孩子依恋上一批批来访的人，而这些人很快就走，这可能伤害他们的感情。
+* in the worst cases = In the worst cases | 在最糟的情况下 | 在最糟的情况下，项目主要是为了吸引付钱的志愿者，而不是满足当地真正的需要。
+* meet a need = meet real local needs | 满足需要 | 在最糟的情况下，项目主要是为了吸引付钱的志愿者，而不是满足当地真正的需要。
+* make all the difference = makes all the difference | 起决定作用，完全不一样 | 出国是为了学习，而不是去“拯救”别人，这一点决定了一切。
+== rm5
+* be difficult to buy for = difficult to buy for | （某人）很难送礼物 | 很难给我选礼物，因为我想要什么就自己去买。
+* lay something out = laid out | 摆好 | 有一个星期六我终于去了，他已经把工具都摆好了。
+* I can hardly breathe = I could hardly breathe | 激动（紧张）得喘不过气 | 我激动得喘不过气来。
+* point out that = point out that it's wrong | 指出 | 常有人说这表走得不准，我就告诉他们，它就是干这个用的。
+* hear someone doing = hear him telling me | 听见某人正在做 | 我现在有一辆好得多的车，但它一有怪声，我就知道是哪里的问题，还能听见他在告诉我该怎么做。
+* know exactly what you are doing = knew exactly what she was doing | 心里很清楚自己在做什么 | 我有时候想，姨妈当时心里清楚得很。
+== r14
+* just in case = Just in case | 以防万一 | “以防万一。”他一边说一边穿上大衣。
+* turn to a page = turned to the page | 翻到某一页 | 然后他拿起本子，翻到 14 号房那一页，去给她煮咖啡了。
+* the sensible thing would be to | 明智的做法是 | 她知道明智的做法是好好解释现在是半夜，然后陪他走回房间。
+* for no reason | 无缘无故 | 但纸条上不是这么说的，而且她忽然想到，一个每晚数茶匙的人，不会无缘无故写下这样一句话。
+* lay the table = laid the table | 摆桌子 | 于是她走进黑漆漆的餐厅，因为找不到开关就点了一支蜡烛，在窗边摆好两个人的位子。
+* wipe your eyes = wipe his eyes | 擦眼泪 | “糊了。”他说着尝了尝自己这碗，然后笑到不得不擦眼泪。
+== rg5
+* there is a chance that = there was a fair chance that | 有可能 | 菜单很短，菜很好吃，而且很有可能端上来的不是你点的东西。
+* it seemed to me that = it suddenly seemed to him that | （我）觉得，在（我）看来 | 其他人都吃得很开心，他忽然觉得，有问题的只有他自己。
+* take something away from someone = taking things away from them | 从某人那里拿走 | 我们帮助失智的人时，常常是从他们那里拿走东西：车钥匙、炉子、犯错的机会。
+* out of kindness | 出于好意 | 我们这样做是出于好意，而且很少问他们怎么想。
+* a round of applause = a huge round of applause | 一阵掌声 | 另一位以前教音乐，她给大家弹琴，弹错了，重新开始，得到了热烈的掌声。
+* a sense of humour | 幽默感 | 从那以后，其他几个国家也有了类似的项目，它们对客人的要求都一样：一点时间，还有幽默感。
+== rm6
+* do the sum = did the sum | 算一算 | 我算了一下，都不好意思告诉她答案，所以答应她一年不坐飞机。
+* in writing | 以书面形式 | 女儿把这一条写了下来，我还得签字。
+* come from a long line of | 祖祖辈辈都是 | 我家祖祖辈辈都爱抱怨。
+* be ashamed to do = was ashamed to tell her | 不好意思做 | 我算了一下，都不好意思告诉她答案，所以答应她一年不坐飞机。
+* get more done = got more done | 做成更多的事，效率更高 | 其实我比以前做的事更多了。
+* be proud of yourself = was proud of myself | 为自己骄傲 | 一月很容易，因为我很为自己骄傲。
+== rg6
+* see someone's point = I could see his point | 明白某人的道理 | 报刊店的人说，要是再听一遍《泰坦尼克号》的那首歌他会疯掉，我明白他的意思。
+* go mad = would go mad | 发疯，气疯 | 报刊店的人说，要是再听一遍《泰坦尼克号》的那首歌他会疯掉，我明白他的意思。
+* there is no stopping someone = there was no stopping them | 再也拦不住 | 从那以后，就再也拦不住他们了。
+* hardly ever | 几乎从不 | 在咖啡摊干了五年，我几乎没见过两个乘客互相说话，除非火车晚点。
+* miss a train = missed their train | 错过火车 | 有一个提着破箱子的男人，弹得太美了，好几个人因此错过了火车。
+* all the same = All the same | 尽管如此 | 尽管如此，没有它的第一个早晨感觉就是不对。
+== r07
+* above all = Above all | 最重要的是 | - | Above all, a good guide has to be patient. | 最重要的是，好导游得有耐心。
+* the first step towards | ……的第一步 | - | Admitting that you are tired is the first step towards a solution. | 承认自己累了，是解决问题的第一步。
+* lie between = lies between | 介于……之间 | 也许最现实的立场介于这两个极端之间。
+* come at a cost = comes at a considerable cost | 有代价 | 批评的人说，这样做的代价很大。
+* out of reach | 够不着，得不到 | - | For many young people, buying a flat is simply out of reach. | 对很多年轻人来说，买房根本够不着。
+* with something in mind = with particular goals in mind | 心里想着，出于某种目的 | 工具本身没有好坏，但设计时都带着特定的目的，而这些目的不一定和我们自己的一致。
+== rc1
+* tell us little = tells us little | 说明不了什么 | 支持大众旅游的人喜欢引用游客花的总金额，但这个总数说明不了什么。
+* the chief reason why | ……的主要原因 | 与此同时，以前住着一家人的公寓现在按晚出租，这是年轻人离开市中心的主要原因。
+* a blunt tool | 粗糙的办法 | 但限制人数是个粗糙的办法。
+* close to doing = close to disappearing | 快要，几乎 | 在好几个地区，快要消失的手艺和歌曲能留下来，正是因为外地人感兴趣。
+* where I differ from = Where I differ from some of my colleagues | 我和……不同的地方 | 我和一些同行意见不同的地方是文化。
+* make an easy target = make an easy target | 容易成为靶子 | 假日公寓容易成为靶子，但对它们不利的证据没有标题说的那么强。
+== rp1
+* by his own account | 据他自己说 | 他很擅长，收入也高，但据他自己说，无聊得要哭。
+* out of habit = more out of habit than curiosity | 出于习惯 | 他睡不着，就把一个便宜的麦克风挂到窗外，与其说是好奇，不如说是习惯，然后按下了“录音”。
+* lose your mind = had lost his mind | 发疯 | 他以前的合伙人觉得他疯了，而那些收到他长信的科学家，客气但不相信。
+* that is not to say that = That is not to say that | 这并不是说 | 这并不是说他把自己当成科学家。
+* put something into words = put into words | 用语言表达 | 他一直没忘记那句话，因为它说出了他一直在回避的事。
+* come on | （灯）亮起来 | 还有人在灯亮了很久以后仍然坐在座位上。
+== rl1
+* brush something aside = brushed aside | 不理会，置之不理 | - | She brushed aside my worries and asked for the bill. | 她没理会我的担心，叫人结账。
+* turn back = turned back | 折返 | 我们在离山顶两百米的地方折返了。
+* prove someone right = prove me right | 证明某人是对的 | 没有雪崩来证明我是对的，如果说我不在意，那是撒谎。
+* make your peace with = have made my peace with that | 接受，与……和解 | 我差不多已经接受这一点了。
+* be under no obligation to = was under no obligation to | 没有义务 | 我把钱退给了那个人，虽然我没有义务这么做。
+* my first instinct = My first instinct | 我的第一反应 | 说来惭愧，我的第一反应是想办法怪编辑。
+== r08
+* it is tempting to | 很容易忍不住去（做） | 我们很容易以为，错误的看法只是因为无知：只要有了正确的信息，人就会改变想法。
+* seek out = seeks out | 专门去找 | - | She seeks out people who disagree with her. | 她专门去找和自己意见不同的人。
+* be bound up with = are also bound up with | 和……紧密相关 | 我们的看法也和自我身份紧密相关。
+* cling to | 紧紧抓住，坚持 | 这时候，直接反驳可能适得其反，让人更紧地抓住原来的立场。
+* on the spot | 当场 | - | They liked her so much that they offered her the job on the spot. | 他们太喜欢她了，当场就给了她那份工作。
+* there is a lesson here for = There is a lesson here for | 这对……是一个教训 | 这对我们所有人都是一个教训，不只是对那些和我们意见不同的人。
+== r15
+* have yet to do = have yet to meet | 还没有（做过） | - | I have yet to meet anyone who reads the instructions. | 我还没见过谁会看说明书。
+* with every intention of | 一心打算 | 我知道这一点，是因为在一个下雨的星期天我检查过，一心打算把它们扔掉。
+* set out to do = sets out to explain | 打算，想要（做成） | - | The book sets out to explain why we forget. | 这本书想解释我们为什么会忘记。
+* make for = makes for a clear mind | 有助于，带来 | 它的意思是，架子清爽，头脑就清爽。
+* it has to be said | 不得不说 | - | It was, it has to be said, a very good lunch. | 不得不说，那顿午饭非常好。
+* it occurs to me to do = had never occurred to them to open one | 想到要做 | 他们从来没想过要打开一个看看。
+== rp2
+* weather permitting | 天气允许的话 | 去斯卡拉岛的渡轮每周二和周五开，天气允许的话，而天气常常不允许。
+* next to nothing | 几乎没花钱 | 在一个人人都互相认识的岛上，把几乎没花钱得来的东西卖给邻居，感觉不对。
+* drop in | 顺道来坐坐 | 到那个月月底，人们开始顺道来坐坐。
+* be perfectly aware of = is perfectly aware of this | 完全清楚 | 坦南特花了二十年替别人查账，对这一点完全清楚，她的回答也很简单。
+* a surprising number = A surprising number | 多得惊人的人 | 她注意到，多得惊人的人会留下来听第二章。
+* be no exception = was no exception | 也不例外 | 我也不例外。
+== rl2
+* anyone who would listen | 不管对谁都 | 好多年里，我逢人就说我要回去。
+* hold something against someone = hold it against them | 因某事记恨某人 | 我不怪他们。
+* have something down to an art = got it down to an art | 把……练得炉火纯青 | 我搬过十一次家，已经练得炉火纯青了。
+* pay a price = do pay a price | 付出代价 | 我确实付出了代价。
+* as if it were = as if the world were | 好像（其实不是） | 来的人问我难道从没想过去看看世界，好像世界在别的地方。
+* have come to think that | 渐渐觉得 | 但我渐渐觉得，留下来也需要一种本事。
+== r09
+* be confronted with | 面对 | 走进任何一家大超市，你都会面对几十种酸奶、洗发水和早餐麦片。
+* beyond a certain point | 超过某个限度 | 当选项的数量超过某个限度，做选择就会让人精疲力尽。
+* leave someone feeling = leave us feeling | 让人感到 | 所以矛盾的是，选择太多，反而可能让我们对最后得到的东西更不满意。
+* draw a distinction between = draws a distinction between | 区分 | - | The law draws a distinction between a mistake and a lie. | 法律会区分错误和谎言。
+* settle for | 勉强接受，满足于 | - | We wanted a view of the sea, but we had to settle for a car park. | 我们想要海景，结果只好接受一个停车场。
+* a route to = route to | 通向……的路 | 对个人来说，学会什么时候“够好”就真的够好，可能是通向满足的一条出奇有效的路。
+== rc2
+* for that reason alone = For that reason alone | 单凭这一点 | 单凭这一点，我就会提防那些想强制推行的政客。
+* travel well = travels well | （在别处）也行得通 | 我们也不应该假装这种模式在哪里都行得通。
+* left to themselves = Left to themselves | 如果没人管 | 如果没人管，大多数老板会称赞这个想法，然后什么也不做。
+* it would be dishonest to | （做某事）是不诚实的 | 在一些职业里，从急救到农业，工时根本不能这样减少，承诺别的就是不诚实。
+* stand aside = cannot stand aside | 袖手旁观 | 正因为好处分配不均，国家不能袖手旁观。
+* what strikes me about = What strikes me about | 关于……，让我印象最深的是 | 这场争论让我印象最深的，是它常常忽略明摆着的事。
+== rp3
+* not give something a second thought = given this one a second thought | 不放在心上 | 这样的损失比航运公司愿意承认的更常见，要不是因为里面装的东西，没有人会多想一下。
+* had it not been for | 要不是因为 | 这样的损失比航运公司愿意承认的更常见，要不是因为里面装的东西，没有人会多想一下。
+* get in touch with | 联系 | 他做的第一件事是联系在海滩捡东西的人：退休老师、渔民、天一亮就遛狗的人。
+* hold up = held up | 站得住脚，经得起检验 | 预测非常准。
+* wash up = washed up | 冲上岸 | 如果真是这样，在一个大洋里丢失的玩具，有一天可能会被冲上另一个大洋的岸边。
+* turn the question round | 把问题反过来想 | 知道旅程从哪里开始以后，他们就可以把问题反过来问。
+== rl3
+* put something together = put together | 拼凑出，整理出 | 两年以后，我对写作的了解不比第一天多，还开始怀疑自己能不能写出一张购物清单。
+* cover up = covered up | 掩盖 | 直到有了自己的厨房，我才明白他为什么大喊大叫：那是为了掩盖他从来没把任何东西写下来。
+* from top to bottom | 从头到尾，彻底地 | 他会捏捏我的肩膀，然后去吃午饭，第二天我发现文章从头到尾被改写了，一句话也没说。
+* have a reputation for | 以……出名 | 听说我现在是出了名的直接。
+* take the credit = took the credit | 抢功劳 | 我的上司抢功劳。
+* think aloud = thinking aloud | 边想边说出来 | 我做的是，开始在尽可能多的人面前把想法说出来。
+== r16
+* come down in the world = has come down in the world | 地位下降，不如从前 | 这个词的地位大不如前了。
+* no experience whatsoever | 完全没有经验 | - | He had no experience whatsoever, and he still got the job. | 他完全没有经验，还是得到了那份工作。
+* by all accounts | 据大家说 | 据大家说，效果有好有坏。
+* as often as not = As often as not | 往往，多半 | - | As often as not, the last train is late. | 末班火车多半会晚点。
+* would not be without | 离不开 | 现在我们每个人口袋里都装着最好的录音，我也离不开它们。
+* the tide is turning = the tide may be turning | 形势在转变 | 有迹象表明，形势可能在转变。
+== r10
+* gain ground = gaining ground | 越来越流行，占上风 | 最近几年，一种很不一样的理念越来越流行。
+* as far as possible | 尽可能 | 它叫“再野化”，目的不是把风景冻结在某个时刻，而是恢复塑造它们的自然过程，然后尽可能地退后。
+* bring something back = bringing back | 使……重新出现 | 实际上，这常常意味着把曾经在生态系统里起关键作用的物种带回来。
+* be not without = is not without | 并非没有 | 不过，这种做法并非没有争议。
+* live with the consequences | 承担后果 | - | You made the decision, so you will have to live with the consequences. | 决定是你做的，后果就得你自己承担。
+* from the outset | 从一开始 | - | It was clear from the outset that the two of them would not agree. | 从一开始就很清楚，他们俩不会意见一致。

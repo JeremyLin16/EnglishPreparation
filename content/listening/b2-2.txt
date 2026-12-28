@@ -1,0 +1,137 @@
+== lb1b | B2 | 1 | Eight short recordings | 八段短录音，第二套
+-- You hear two neighbours talking about a new park.
+? What is the man unhappy about? | the noise from the playground | *the lack of places to sit | the time it took to build @ I walked round it twice looking for a bench @ 他找了两圈只找到一张长椅。孩子的声音他不介意，六个月建完他还觉得很快。
+F2: Have you been to the new park yet? I love the playground. My two won't leave.
+M1: I went on Sunday. It's certainly lively! I can hear the children from my kitchen, but I don't mind that. It's better than traffic.
+F2: And it only took them six months.
+M1: I know, I was impressed. But I walked round it twice looking for a bench, and do you know how many there are? One, and it was wet. At my age you want to stop and watch the world go by.
+F2: I hadn't thought of that. We should write to the council.
+-- You hear a woman talking about a job interview.
+? How did she feel after the interview? | sure that she had failed | *relieved that it was over | angry about a question @ breathed for what felt like the first time that day @ 门关上以后她才喘了一口气，是松了一口气。结果怎样她说不知道，那个奇怪的问题她也没生气。
+F5: I'd prepared for two weeks, so of course they didn't ask me anything I'd prepared. One of them wanted to know what kind of animal I'd be. I could have been annoyed, but I said a donkey, and they laughed, so that was all right. Did I get it? I honestly couldn't tell you. They're seeing a dozen people, and they'll ring on Thursday. All I know is that when the door closed behind me, I stood in the street and breathed for what felt like the first time that day. Then I bought the biggest sandwich I could find.
+-- You hear a student telling a friend about a language app.
+? Why did he stop using it? | It started to cost money. | It was not teaching him much. | *It sent him too many messages. @ It was the reminders @ 他是被提醒烦的，早中晚各一条。软件还是免费的，而且他真的能用意大利语点菜了。
+M6: I was doing really well with it, actually. Sixty days without missing one. People say you don't learn much from these things, but I could order a meal in Italian by the end.
+F4: So what happened? Did they start charging for it?
+M6: No, it's still free if you don't mind the adverts. It was the reminders. I'd get one at breakfast, one at lunch, and a sad little cartoon cat at eleven at night. In the end I deleted the whole thing, just to get some peace.
+F4: You can turn those off, you know.
+M6: Can you? Now you tell me!
+-- You hear a tour guide talking to a group.
+? What does she want the group to do now? | buy their tickets | stay close together | *look at something above them @ lift your eyes to the third floor @ 她让大家抬头看三楼的窗户。票已经有了，靠近一点只是为了听她说话。
+F3: Right, if you could all come in a bit closer, so that I don't have to shout. Thank you. You've got your tickets, so there'll be plenty of time inside later. Before we join the queue, though, I'd like you to forget the front door, which is what everybody photographs, and lift your eyes to the third floor. Do you see the window on the left, the one that isn't quite straight? The builder's son made that. He was twelve years old, and nobody has ever corrected it. People walk past it all their lives and never notice.
+-- You hear a scientist talking on the radio about sleep.
+? What is his main point? | Most people need more hours of sleep. | Phones keep people awake at night. | *Keeping regular hours is what matters most. @ It was how regular they were @ 健康的人和别人不一样的地方是作息规律，而不是睡多久。睡八小时、不带手机他都不反对，但不是重点。
+M4: We've all been told to get our eight hours, and we've all been told to leave our phones in the kitchen, and I wouldn't argue with either of those. But when a team looked at the sleep of sixty thousand people, what made the healthy ones different wasn't how long they slept. It was how regular they were. Somebody who sleeps from half past eleven to six, every single night, is generally better off than somebody who gets eight hours but at a different time each day. So if you only change one thing, change that.
+-- You hear two friends talking about a trip they are planning.
+? What do they decide to do? | travel by train | *go in a different week | stay somewhere cheaper @ I'll ask the hotel to move the booking @ 他们决定改到九月第一周，躲开音乐节。露营因为她的背不行，坐不坐火车以后再看。
+F1: I've been looking at the trains, and they're twice what we paid last year.
+M2: The flights aren't any better. It's because of the festival. Everything's full that week.
+F1: What about the campsite, then, instead of the hotel? We'd save a bit there.
+M2: With your back? You'd never forgive me. No, hang on. We're both free in the first week of September, aren't we? The festival's over by then.
+F1: And the sea's still warm. Why didn't we think of that before?
+M2: I'll ask the hotel to move the booking.
+F1: Perfect. Then we can look at the trains again.
+-- You hear a woman talking about a book she has read.
+? What does she say about the book? | It was too long for her. | *It changed one of her habits. | It is hard to understand. @ I can't do it any more @ 读完以后，她再也没法把果皮直接扔进垃圾桶了。前一百页有点难熬，但她没说太长，还说作者写得好。
+F6: It's not a book I'd give to everybody. The first hundred pages are all about soil, and I nearly gave up. My husband did. But he can write, this man. There's a chapter about worms that made me laugh out loud on the bus. The odd thing is what happened afterwards. I used to throw potato skins and old coffee straight in the bin without thinking. I can't do it any more. There's now a smelly green box on our balcony, and I check it every morning, like a new mother.
+-- You hear a football coach talking after a match.
+? Why does he think his team lost? | They were unlucky. | They were tired. | *They stopped trying too soon. @ I saw eleven people who thought the job was done @ 还剩二十分钟、领先一球的时候，队员以为已经赢了。运气会扯平，对手也一样累，这两个理由他都不接受。
+M3: Look, I'm not going to stand here and talk about the referee, or about the shot that hit the post. These things even out over a season. And please don't tell me we've played three games in eight days. So have they. With twenty minutes to go we were one goal up, and I saw eleven people who thought the job was done. They were already thinking about the bus home. If you do that in this league, you get punished, and we were. I've told them so, and I think the message got through.
+* watch the world go by | 悠闲地看着人来人往 | 到了我这个年纪，总想停下来看看来来往往的人。
+* not mind = don't mind that | 不介意 | 我在厨房里能听到孩子们的声音，不过我不介意。
+* the odd thing is | 奇怪的是 | 奇怪的是后来发生的事。
+* hang on | 等一下 | 不行，等一下。
+* laugh out loud | 笑出声来 | 有一章讲蚯蚓，让我在公交车上笑出了声。
+* even out | （最后）扯平，趋于平均 | 这些事情一个赛季下来会扯平的。
+
+== lb3b | B2 | 3 | Working from home | 在家上班
+r: You will hear five short recordings in which people are talking about working from home. Choose from the list what each speaker says about it.
+o A I get more done than I did in the office.
+o B I find it hard to stop working.
+o C I miss somebody I used to work with.
+o D I had to make strict rules for my family.
+o E I have more time for my own interests.
+o F I would like to go back to the office.
+o G I have started to eat better food.
+o H I had to find a different place to work.
+-- Speaker 1
+= B @ I'll get up and answer @ 晚上看到电脑的灯亮着，她还会起来回消息，停不下来。以前清洁工来了她就知道该回家。
+F2: Everyone was worried that we'd lie on the sofa all day watching television. I wish! My desk's in the corner of the bedroom, so the last thing I see at night is my computer, and if the little light's on, I'll get up and answer. In the office, the cleaner used to come in at seven, and that was my sign to go home. Nobody's going to do that here. My husband's started hiding the charger.
+-- Speaker 2
+= D @ If it's red, you don't knock @ 她在门上挂了红卡，红的就不许敲门，对孩子很严格。
+F4: The work itself is exactly the same as before. The trouble was, my children thought that if Mum was at home, Mum was free. In the first week, my son walked into a meeting to ask where his football socks were, and eleven people found out. So now there's a card on my door. If it's red, you don't knock unless something's on fire. I was quite hard about it, but it works. My six-year-old's got a red card on her door now as well.
+-- Speaker 3
+= C @ there was a man called Derek who sat opposite me for nine years @ 他想念坐在对面九年的同事，两个人什么都聊。不用坐公交、不买三明治都是好处，但不是他说的重点。
+M3: I get up later, I've stopped spending money on horrible sandwiches, and I can't say I miss the bus. It's a good deal, on paper. But there was a man called Derek who sat opposite me for nine years. We talked about nothing, really. Football. His tomatoes. I couldn't tell you his surname. And you can't ring somebody up to talk about nothing, can you? I hadn't realised that it was the best part of the job.
+-- Speaker 4
+= H @ my brother suggested the shed in the garden @ 在厨房桌子上工作总想做家务，后来搬到花园小屋才好。她说过想回办公室，但那是换地方以前的事。
+F6: I started out at the kitchen table, like everyone else, with a view of the washing-up. By lunchtime I'd have cleaned the whole kitchen, and written nothing. I told my boss that I'd be better off in the office. Then my brother suggested the shed in the garden. We put in a heater and a proper chair, and now there's nothing in there but a desk and a spider. It's only twelve steps from the back door, but it feels like going to work, and that's what I needed.
+-- Speaker 5
+= E @ From six to eight I'm on the river in my boat @ 省下路上的时间，早上可以去划船。他说得很清楚，工作量和以前一样，并没有做得更多。
+M1: I used to spend two hours and forty minutes a day on the motorway. I worked it out once, and it came to nearly four weeks a year. I'd love to tell you that I do more work now, and that's what I told my manager, but it isn't true. I do the same amount. What I've got is mornings. From six to eight I'm on the river in my boat, and I'm at my desk by nine with wet hair. I came third in a race last month, at fifty-one.
+* on paper | 理论上，表面上看 | 表面上看，这是件划算的事。
+* ring someone up = ring somebody up | 给某人打电话 | 可是你没法专门打电话给一个人，就为了随便聊聊，对吧？
+* start out = started out | 一开始（做某事） | 我一开始和大家一样，在厨房的桌子上工作，面对着一堆要洗的碗。
+* come to = came to | 总计，加起来是 | 我算过一次，一年加起来将近四个星期。
+* on fire | 着火 | 如果是红的，除非有什么东西着火了，否则不许敲门。
+* the trouble is = The trouble was | 麻烦在于 | 麻烦的是，我的孩子们以为妈妈在家就等于妈妈有空。
+
+== lb2b | B2 | 2 | Taking pictures of food | 给食物拍照
+r: You will hear a photographer called Grace Adams giving a talk about her work with food.
+_ Before she worked with food, Grace took photographs of ___ . | buildings @ for a year I took pictures of buildings @ 她给一位建筑师拍了一年楼房。婚礼是她原来想拍、但没有拍的。
+_ Grace says that the most useful thing in her studio is a piece of white ___ . | card / cardboard @ a piece of white card that cost me two pounds @ 一张两英镑的白纸板，可以把光反射到暗处。她没有强调相机，也没有强调灯。
+_ Grace likes to photograph ice cream in ___ . | winter / the winter @ I do all my ice cream in winter @ 冬天开着窗、穿着大衣拍，冰淇淋才不会化。
+_ To make a chicken shine, Grace sometimes covers it with ___ . | soap / liquid soap @ I'll paint it with soap @ 她强调不是黄油，而是肥皂水。
+_ A wedding cake that Grace was photographing was spoiled by a ___ . | dog @ a dog walked in @ 她换电池时门开着，一只狗进来了。
+_ Grace enjoys working on ___ more than anything else. | cookbooks / cookery books / cook books / books @ What I like best is cookbooks @ 广告拍摄有十个人站在后面提意见，拍菜谱书只有她和厨师。
+_ To find one perfect strawberry, Grace may look through ___ boxes. | forty / 40 @ I'll go through forty boxes @ go through 就是逐个翻看。
+_ These days, Grace spends hours arranging ___ on the table. | crumbs @ I spend hours arranging crumbs @ 现在流行看起来刚吃过的样子，所以要摆面包屑。以前是一点都不能有。
+_ Grace advises people not to use the ___ when they photograph their food. | zoom @ Don't use the zoom @ 变焦会让东西看起来很平，她建议走近一点。
+_ Next month, Grace is going to start teaching a ___ for restaurant owners. | course / short course @ I'm going to teach a short course @ 有人请她办展览，但她选的是给小餐馆老板开短期课程。
+F5: Hello, everyone. I'm Grace, and I take photographs of food for a living. When I left art college, I thought I'd do weddings. In fact, my first job was with an architect, so for a year I took pictures of buildings. Then a friend opened a bakery. She couldn't afford a photographer, so I did it for nothing, and a week later a magazine rang me up.
+F5: People always ask about my camera. I've had the same one for nine years, and it's nothing special. I haven't got expensive lamps, either. I've got a big window, and next to it stands the most useful thing I own, a piece of white card that cost me two pounds. It throws the light back into the dark corners.
+F5: Food's difficult, because it doesn't wait for you. A salad looks good for about six minutes. Ice cream's even worse. Some people use cold mashed potato instead, but if you're selling the ice cream, it has to be real. So I do all my ice cream in winter, with the windows open and my coat on.
+F5: If I'm not selling the food, only the plate, for example, then I can do what I like. You know that lovely shine on a roast chicken? You'd think it was butter. I'll paint it with soap. Please don't eat anything in my studio.
+F5: My worst day was in my second year. I'd been working since six in the morning on a wedding cake with four floors. I'd left the door open because it was hot, and while I was changing a battery, a dog walked in. The baker didn't speak to me for a month.
+F5: Advertising pays the bills, but there are always ten people standing behind me, and each of them has an opinion. What I like best is cookbooks. There's only me, the cook and a very good lunch.
+F5: The part of the job nobody sees is the shopping. If I need one perfect strawberry, I'll go through forty boxes to find it, so I've had to make friends with the people at the market. They think I'm crazy, but they put things aside for me.
+F5: What's changed over the years? When I started, there couldn't be a single crumb on the table. Now people want food that looks as if somebody has just left the room: half a biscuit, a dirty spoon. So I spend hours arranging crumbs, one by one, and then I have to sweep the floor.
+F5: And if you'd like better pictures of your own dinner, it's easy. Turn off the lamp and move the plate to the window. Don't use the zoom, because it makes everything look flat. Take a step closer instead. And put less food on the plate.
+F5: As for me, somebody's asked me to do an exhibition, and perhaps I will one day. But next month I start something quite different. I'm going to teach a short course for people who run small restaurants, so that they can take the pictures for their own menus. Thank you.
+* with the windows open | 开着窗户 | 所以我的冰淇淋都在冬天拍，开着窗户，穿着大衣。
+* nothing special | 没什么特别的 | 同一台相机我用了九年，没什么特别的。
+* put something aside = put things aside | 把……留出来 | 他们觉得我疯了，但会把好东西给我留着。
+* pay the bills = pays the bills | 能养家糊口 | 广告能养活我，但总有十个人站在我身后，而且每个人都有意见。
+* as for me = As for me | 至于我 | 至于我，有人请我办一个展览，也许有一天我会办。
+* one by one | 一个一个地 | 所以我花好几个小时一粒一粒地摆面包屑，然后还得扫地。
+
+== lb4b | B2 | 4 | Learning to ride at fifty | 五十岁学骑车
+r: You will hear an interview with a woman called Joanna Field, who teaches adults to ride a bicycle.
+who: M4 Interviewer, F1 Joanna
+? Why did Joanna start teaching adults to ride? | She wanted to sell more bicycles. | *She felt sorry for a customer. | Her manager asked her to do it. @ I just couldn't bear that whisper @ 一位六十岁的顾客小声承认自己不会骑车，她听了很难受。她说自己没想过做生意。
+? Most of Joanna's pupils have never learned to ride because of | the place where they grew up. | *a bad experience. | a problem with their balance. @ most of them had a bad fall when they were small @ 大多数人小时候重重摔过一次。在大城市长大的人也有，但不是大多数；平衡感也没问题。
+? What is different about Joanna's way of teaching? | *She changes the bicycle. | She runs behind the rider. | She starts in a classroom. @ I take the pedals off @ 她先把脚踏板拆掉，让人用脚走。在后面扶着跑，她说这样会让人依赖你。
+? Joanna was surprised that so many of her pupils were afraid of | falling off. | the traffic. | *being seen. @ What they really can't stand is being watched @ 她以为最难的是怕摔，其实学生最受不了的是被人看着。
+? Why does Joanna still think about a pupil called Alma? | She learned more quickly than the others. | *She explained what cycling meant to her. | Her family was very proud of her. @ she'd wondered what the wind felt like when you make it yourself @ 阿尔玛说一辈子都想知道自己骑出来的风是什么感觉。她骑得不远，家人也反对。
+? According to Joanna, the people who succeed are those who | *come back regularly. | are young and fit. | take long lessons. @ It's whether you come back the next week @ 起作用的不是年龄和体力，而是下周还来不来。两节挨着的短课比一节长课好。
+? What is Joanna going to do next? | open schools in other cities | make videos of her lessons | *show other people how to teach @ train some of my old pupils to be teachers @ 开分校的提议她拒绝了，录视频她不擅长，她要把以前的学生培养成老师。
+M4: I'm talking to Joanna Field, who teaches adults to ride a bicycle. Joanna, what gave you the idea?
+F1: I was working in a bike shop, selling to people who'd been riding all their lives. One day a man of about sixty came in, looked round for half an hour, and whispered to me that he'd never learned. He'd waited until the shop was empty. I told him to come back on Sunday, and four more people came with him. I never planned a business. I just couldn't bear that whisper.
+M4: And who comes to you? People from big cities, I suppose.
+F1: That's what you'd expect, and I do get some of those. But most of them had a bad fall when they were small, and nobody put them back on. It happened once, when they were seven, and they've carried it around for forty years. There's nothing wrong with their balance. It's just a memory.
+M4: So how do you begin?
+F1: I take the pedals off. They look at me as if I'd broken it! They sit quite low, with both feet on the ground, and they walk. Then the steps get longer, and after twenty minutes they're lifting their feet without noticing. I don't hold the bike and run along behind, as our parents did. It teaches people to depend on you, and it's terrible for your back.
+M4: What's surprised you most over the years?
+F1: I thought the hard part would be the fear of falling. But we practise falling on the grass, and they laugh. What they really can't stand is being watched. If a teenager walks past, they get off and pretend to look at the tyre. So we meet at seven in the morning, behind the football ground. Nobody's there except a man with a dog, and he's joined us now.
+M4: Is there anyone you'll never forget?
+F1: Oh, plenty. There was Alma, who was eighty-one. Her children were against it. They rang to tell me so. And she never got very far, perhaps a hundred metres, up and down the car park. But she told me that all her life she'd wondered what the wind felt like when you make it yourself. I think about that when I'm filling in forms.
+M4: Does everybody manage it in the end?
+F1: Nearly everybody. I've had more than three hundred pupils, and only six gave up. It doesn't depend on your age, or on how fit you are. It's whether you come back the next week. If you come once a month, you have to start again every time. Two short lessons close together are worth more than one long one.
+M4: And what's next for you?
+F1: A company offered me a lot of money to open schools in five cities. I was tempted, for about a day. But I'd be sitting in an office. People also ask me for videos, and I'm hopeless in front of a camera. No, what I'm going to do is train some of my old pupils to be teachers. They know what that whisper sounds like. The first two start in May.
+* can't bear = couldn't bear | 受不了 | 我只是受不了那句悄悄话。
+* can't stand | 无法忍受 | 他们真正受不了的是被人看着。
+* there's nothing wrong with | ……没有问题 | 他们的平衡感一点问题也没有。
+* be against something = were against it | 反对某事 | 她的孩子们反对这件事。
+* fill in a form = filling in forms | 填表 | 我填表的时候就会想起这句话。
+* be worth more than = are worth more than | 比……更有价值 | 两节挨在一起的短课，比一节长课更有价值。

@@ -1,0 +1,169 @@
+== lb1c | B2 | 1 | Eight short recordings | 八段短录音，第三套
+-- You hear a customer talking to a shop assistant.
+? Why has he come back to the shop? | *He has changed his mind about something. | Something he bought is broken. | He paid the wrong price. @ my daughter said I looked like a bus driver @ 夹克没坏，拉链也好，价钱也对，只是女儿说他像公交司机，他不想要了。
+M2: Hello. I bought this jacket here on Saturday, and I was wondering what I could do about it.
+F1: Is there something wrong with it? The zip sometimes gets stuck on those.
+M2: No, no, the zip's fine. It's a lovely jacket. The thing is, I wore it round the house for an evening, and my daughter said I looked like a bus driver. Now I can't see anything else.
+F1: I'm sure you don't! Have you got the receipt?
+M2: Here you are. Ninety pounds, which is what it said in the window.
+F1: Well, if the labels are still on, you can swap it for anything at the same price.
+-- You hear a woman talking about her grandmother.
+? What did she learn from her grandmother? | how to cook | how to save money | *how to listen to people @ sit opposite you and not say a word until you'd finished @ 奶奶会放下刀，一句话不说地听完。汤其实不好喝，省洋葱是因为她以前很穷。
+F2: Everyone in the village used to go to my grandmother's kitchen, and they'd tell you it was for the soup. It wasn't even very good soup. She used one onion where anyone else would use three, because she'd grown up poor. No, they came because she would put down her knife, sit opposite you and not say a word until you'd finished. No advice, no 'that reminds me of the time when'. I'm a doctor now, and I have eleven minutes for each patient. For the first three, I try to be my grandmother.
+-- You hear a news report on local radio.
+? What is the report about? | an accident at sea | *an unexpected visitor | a change in the weather @ It turned out to be a walrus @ 沙滩上来了一头离家几千公里的海象。有人以为是翻了的船，但不是事故；大家去沙滩也不是因为天气好。
+F3: Crowds have been gathering on the beach at Fennick since early this morning, and for once it isn't because of the sunshine. At about six, a man walking his dog saw what he thought was an upside-down boat, and he called the coastguard. It turned out to be a walrus, probably a young male, thousands of kilometres from home and fast asleep. Experts believe that he's simply having a rest and will leave when he's ready. Until then, they're asking people to stay at least a hundred metres away.
+-- You hear two students talking about an exhibition.
+? What did the woman like about it? | *She was allowed to touch things. | It did not cost anything. | It was very well explained. @ there's a room at the back where you're allowed to pick things up @ 她最喜欢可以拿起来摸的那个房间。票价十二镑，文字说明几乎没有。
+M6: Was it worth it? I've heard it's mostly stones in glass boxes.
+F4: That's what I was expecting. And there's hardly anything written next to them. I had to look half of it up on my phone. But there's a room at the back where you're allowed to pick things up. I held a tooth that was two million years old!
+M6: You're joking. What was it like?
+F4: Heavy, and really cold. I was so scared I'd drop it. That alone was worth twelve pounds.
+M6: Twelve? I thought it was free for students.
+F4: Only on Mondays.
+-- You hear a man talking about giving up his car.
+? How does he feel about it now? | proud of helping the environment | worried about the winter | *pleased with an unexpected effect @ What I hadn't expected was the walking @ 没想到每天走路让他睡得好、脾气也好了。他说不敢说是为了环保，冬天的事他也不担心。
+M3: I can't claim I did it for the planet. The engine died, and I couldn't afford another one. I thought I'd last a month. What I hadn't expected was the walking. I do about an hour a day now, without trying, and for the first time in years I don't need a pill to get to sleep. My wife says I've stopped shouting at the news as well. People ask what I'll do when winter comes. I'll buy a better coat, I suppose. They manage perfectly well in Norway.
+-- You hear two people talking.
+? Where are they? | *in a lift | on a train | in a hospital @ I've got a meeting on the ninth floor in four minutes @ 停住了、要去九楼、按黄色按钮，说明是在电梯里。
+F5: It's stopped. Why has it stopped?
+M1: It does this. Give it a second.
+F5: But I've got a meeting on the ninth floor in four minutes!
+M1: Press the yellow button. Somebody'll answer. They did last time.
+F5: Last time? How long were you in here?
+M1: Long enough to finish my crossword. Would you like to sit down? I've got a newspaper we could share.
+F5: On the floor? I suppose so. Does it always smell like this?
+M1: That'll be the fish restaurant downstairs.
+-- You hear a musician talking about playing in front of an audience.
+? What helps her when she is nervous? | practising more than usual | *speaking to the audience first | doing the same things every time @ What I do is go out and say something @ 她先开口跟观众说几句话。当天多练只会让手累，固定的习惯是她同事的办法。
+F6: I've tried everything. A colleague of mine eats a banana at exactly six o'clock and always wears the same socks, and good luck to him. If I did that, I'd only panic when I lost the socks. And practising more on the day just makes my hands tired. What I do is go out and say something, before I've even picked up the violin. Where the music comes from, or what happened to me on the bus. They smile, and then they aren't a row of judges any more. They're just some people in a room, and so am I.
+-- You hear a scientist talking about her research.
+? Why is she so pleased? | *She got a result she had not expected. | She has been given more money. | Her work has been in the news. @ we had a tray of something yellow that we couldn't get off the table @ 学生忘了关加热，意外做出了粘得很牢的胶水。记者还不知道，下一步的钱也还没有着落。
+F2: We'd been trying for two years to make a glue that works under water, and I'd like to say that we did it by being clever. In fact, a student forgot to turn the heating off over a weekend, and on Monday we had a tray of something yellow that we couldn't get off the table. It's still there. The journalists haven't heard about it yet, thank goodness, and we've no idea who's going to pay for the next stage. But I go to work every morning like a child on her birthday, because none of us can explain it.
+* change your mind | 改变主意 | - | You can always change your mind if you don't like it. | 如果你不喜欢，随时可以改变主意。
+* swap something for something = swap it for | 用……换…… | 嗯，如果标签还在，您可以换任何一件同样价钱的东西。
+* have a rest = having a rest | 休息一下 | 专家认为它只是在休息，准备好了就会离开。
+* fast asleep | 熟睡 | - | The baby was fast asleep on the back seat. | 宝宝在后座上睡得很香。
+* manage perfectly well | 过得好好的，应付得来 | 挪威人不也过得好好的。
+* good luck to someone = good luck to him | 祝他好运；随他去 | 我有个同事总是六点整吃一根香蕉，永远穿同一双袜子，他高兴就好。
+
+== lb3c | B2 | 3 | Good advice | 一句有用的建议
+r: You will hear five short recordings in which people are talking about some advice they were given. Choose from the list what the advice helped each speaker to do.
+o A to say no to people
+o B to start a business
+o C to finish something
+o D to stop comparing themselves with somebody
+o E to spend less money
+o F to say sorry to a friend
+o G to make a difficult decision
+o H to accept help from others
+-- Speaker 1
+= A @ I'm terribly sorry but I can't @ 他以前什么都答应，现在三次里有两次会说不行。I'm sorry 只是客气的拒绝，不是道歉。
+M3: I was the person who organised everything: the office party, the school trip, my cousin's move. People would say, 'Ask Rob, he never minds,' and I was worn out. Then my aunt, who never wastes a word, said, 'When you say yes to them, who are you saying no to?' I went home and thought about it, and it was mostly my own children. These days I say I'll check my diary, and then, two times out of three, I'm terribly sorry but I can't. Nobody's died.
+-- Speaker 2
+= G @ before it landed, I knew @ 两份工作拿不定主意，司机让她抛硬币，硬币没落地她就知道自己要什么了。钱少一半只是其中一份工作的条件。
+F5: I had two job offers, a safe one in my own town, and one on the other side of the world for half the money. I'd made lists, I'd asked everybody, and I still couldn't sleep. Then a taxi driver told me to throw a coin in the air. 'You don't have to do what it says,' he told me. 'Just notice what you're hoping for.' I did it there, in the back of his car, and before it landed, I knew. I've been in New Zealand for four years.
+-- Speaker 3
+= H @ I told her I couldn't do the accounts @ 她原来什么都自己做，听了顾客的话才肯让人帮忙。咖啡馆在这之前就开了，所以不是 B。
+F1: When I opened the café, I did everything myself. The bread, the accounts, the toilets. I suppose I got it from my father. Then one of my regular customers said, 'You know, people like to be useful, and you're not giving us a chance.' That hit me. The next morning I told her I couldn't do the accounts, and it turned out that she'd worked in a bank for thirty years. She comes in every Tuesday now, and I pay her in cake.
+-- Speaker 4
+= C @ had it done by the evening @ 他总是半途而废，论文最后两页拖了一个月，用了老师的办法，当天就写完了。
+M6: I've got a cupboard with half a guitar course in it, half a novel, and one sock that I knitted. My music teacher used to say that the last ten per cent is a different job from the rest, so you should do it on a different day, in a different place. I never understood that until I was writing my final paper at university. I'd been stuck on the last two pages for a month. I went to another library, pretended it was somebody else's work, and had it done by the evening. I've even knitted the other sock.
+-- Speaker 5
+= D @ after that I only ever looked at my own times @ 她从小被拿来和哥哥比，教练的话让她只看自己的成绩。哥哥挣得多她现在根本不在意。
+F4: My brother could read when he was four, and I was nine before I managed it. You can imagine what family dinners were like. What changed things was my swimming coach, a very quiet woman. She said, 'There's a reason we put ropes between you.' At first I thought she was telling me to swim straight! But after that I only ever looked at my own times. My brother's a surgeon now, and he earns about six times what I do. I honestly have to stop and think before I can tell you that.
+* be worn out = was worn out | 筋疲力尽 | 大家总说“找罗布，他从来不介意”，而我已经累坏了。
+* two times out of three | 三次里有两次 | 现在我会说我要看看日程，然后三次里有两次，我会说非常抱歉，我去不了。
+* on the other side of the world | 在地球的另一边 | 我有两个工作机会，一个很稳定，在我住的城市，另一个在地球另一边，钱只有一半。
+* do the accounts | 记账，算账 | 第二天早上我告诉她我不会算账，结果她在银行工作过三十年。
+* be stuck on something = stuck on the last two pages | 卡在某处，进行不下去 | 我卡在最后两页已经一个月了。
+* get something done = had it done | 把某事做完 | 我去了另一个图书馆，假装那是别人的论文，到晚上就写完了。
+
+== lb2c | B2 | 2 | Lost and found | 失物招领处的故事
+r: You will hear a man called Alan Pike giving a talk about his job in the lost property office of a large railway station.
+_ Alan's office used to be a ___ . | wine cellar / cellar @ an old wine cellar @ 办公室在九号站台下面，以前是酒窖。
+_ These days, the thing that people lose most often is their ___ . | headphones @ now it's headphones @ 二十年前是雨伞，后来是手机，现在是耳机，而且常常只有左边那只。
+_ Alan once let some ___ go in his garden. | snails / live snails @ a box of live snails @ 一盒活蜗牛，他带回家放到花园里了。
+_ When someone asks for a lost coat, Alan wants to know what is in the ___ . | pockets / pocket @ I ask them what's in the pockets @ 问颜色没用，每个人说的颜色都不一样，问口袋里有什么，小偷答不上来。
+_ Things are now kept in the office for ___ days. | ninety / 90 @ We keep everything for ninety days @ 以前保存一年，后来架子不够了。
+_ Books that nobody collects are given to a ___ . | hospital / children's hospital / hospital for children @ the books go to the children's hospital @ 衣服捐给慈善机构，书送到儿童医院。
+_ Alan advises travellers to put their ___ inside their suitcase. | telephone number / phone number / number @ put your phone number inside it @ 外面的标签会掉，所以要把电话号码放在里面。
+_ A woman was very happy to get back a notebook full of ___ . | recipes / her mother's recipes / family recipes @ It was full of her mother's recipes @ 笔记本里是她母亲手写的菜谱。
+_ Alan believes that the most important quality for his job is ___ . | patience @ what you really need is patience @ 很多人以为要记性好，他说真正需要的是耐心。
+_ After he retires, Alan is going to write a ___ about his work. | book / short book @ I'm going to write a book about it @ 他已经在做演讲了，退休以后打算写书。
+M1: Good afternoon. My name's Alan, and I look after the things that other people lose. Our office is under platform nine, in an old wine cellar. It's nice and cool in the summer, and I won't tell you what it's like in January.
+M1: When people hear about my job, they always say 'umbrellas', and twenty years ago they'd have been right. Then for a while it was mobile phones. But people hold on to those now, because their whole life's in them, so now it's headphones, the little ones without a wire. And it's usually just the left one.
+M1: We get some very strange things. We've had a wedding dress and a canoe. We've had false teeth, more than once, and you'd think a person would notice that. We've even had a box of live snails. I didn't know what the rules were, so I took them home and let them go in my garden. My wife's never forgiven me.
+M1: Now, how do we know that something's really yours? Colour doesn't help, because what you call blue, somebody else calls green. So if you've lost a coat, I ask them what's in the pockets. An old bus ticket, half a biscuit. A thief can never answer that.
+M1: We keep everything for ninety days. It used to be a whole year, but we ran out of shelves. After that, the clothes go to charity, and the books go to the children's hospital, which is always pleased to have them. The rest is sold, twice a year.
+M1: Only about a third of all this gets back to its owner, and that's a pity, because it's so easy. People put a lovely label on the outside of a suitcase, and the label comes off. So do yourself a favour. Before you close your case, put your phone number inside it, on top of the clothes, where I can see it.
+M1: The best day I can remember was about a notebook, just an old blue one. A woman had rung us every morning for three weeks. It was full of her mother's recipes, you see, in her mother's own handwriting. Then a cleaner found it behind a heater. She cried, I cried, and she sent us a cake.
+M1: People aren't always so nice, of course, but if they shout, it's generally because they're frightened. We had a young man here last year with a wonderful memory. He knew where every single key was, and he lasted a week. Memory's useful, but what you really need is patience.
+M1: I'm going to retire in June, and my colleagues keep asking what I'd like as a present. I've told them, nothing that I can lose. I already give talks like this one, and I'll go on doing that. But when I've finished here, I'm going to write a book about it. I've got the title, and I've got forty years of stories. Now I just have to remember where I put my pen.
+* you'd think | 按理说，你会以为 | 我们收到过假牙，还不止一次，按理说人应该会发现的。
+* go to charity | 捐给慈善机构 | 之后，衣服捐给慈善机构，书送给儿童医院，他们总是很乐意收下。
+* get back to someone = gets back to its owner | 回到某人手里 | 所有这些东西只有大约三分之一能回到主人手里，很可惜，因为这其实很简单。
+* do yourself a favour | 帮自己一个忙，为自己好 | 所以，为自己好。
+* in someone's own handwriting = in her mother's own handwriting | 某人亲笔写的 | 你看，里面全是她母亲的菜谱，是她母亲亲手写的。
+* keep doing = keep asking | 一直做，老是做 | 我六月就要退休了，同事们老是问我想要什么礼物。
+
+== lb4c | B2 | 4 | A winter in Antarctica | 在南极做饭的冬天
+r: You will hear an interview with a man called Theo Barnes, who spent a year working as a cook at a research station in Antarctica.
+who: F5 Interviewer, M6 Theo
+? Theo applied for the job because he wanted | to have an adventure. | *to know the people he was cooking for. | to earn more than he did in a hotel. @ You'll cook for the same forty people every day @ 吸引他的是“每天给同样四十个人做饭”，在酒店永远不知道客人喜不喜欢。他说自己并不想冒险。
+? What was the most difficult thing about the cooking? | working in low temperatures | *ordering everything in advance | the quality of the food @ I had to order for a whole year in one afternoon @ 飞机冬天不来，一年的东西要一次订好。厨房很暖和，冷冻食品质量也很好。
+? What surprised Theo during the dark months? | how badly he slept | how sad people were | *how much people needed regular meals @ lunch is what tells you that it's the middle of the day @ 没有白天黑夜，午饭成了大家的时钟。睡不好、情绪差，事先都有人告诉过他。
+? What does Theo say about the people who had to help him in the kitchen? | They made him slower. | *They became his friends. | They argued with him. @ that's how I made my friends @ 一起削胡萝卜，谁都摆不了架子。唯一一次争吵是因为拼图。
+? What does Theo remember best? | a special dinner that he cooked | *something he saw in the sky | a phone call from his family @ the whole sky was green @ 晚饭很成功，但他说 that isn't it，难忘的是凌晨两点大家一起看到的绿色天空。
+? How did Theo feel in a supermarket when he came home? | excited by all the food | angry about the prices | *unable to choose @ I just stood there @ 三十种牛奶，他站在那里，最后什么也没买就回家了。
+? What did Theo bring back from Antarctica? | a plan to return there | some new recipes | *an idea for his own restaurant @ I've opened a small place with one long table @ 他开了一家只有一张长桌、没有菜单的小餐馆。他说去一次就够了。
+F5: With me today is Theo Barnes, who's just spent a year cooking at a research station in Antarctica. Theo, why did you apply?
+M6: Well, I'd been cooking in hotels for eight years, and I wasn't looking for an adventure, whatever my mother told the newspaper. I saw the advert after a terrible weekend, and there was one line in it: 'You'll cook for the same forty people every day.' In a hotel, you never find out if anybody liked it. The money was about the same.
+F5: And what was the hardest thing about cooking there? The cold?
+M6: Everybody says that, but the kitchen's as warm as yours. And the food was fine. It was nearly all frozen, but it was good quality. No, the last plane leaves in February, and there isn't another one until October. So I had to order for a whole year in one afternoon, from a list. In June I found out that we had four hundred kilos of rice and no mustard.
+F5: And it's dark for months.
+M6: That's right, for a few months you don't see the sun at all. I'd been told I'd sleep badly, and I did. I'd been told that people would get a bit sad, and they did. What nobody had mentioned was meal times. When there's no morning and no evening, lunch is what tells you that it's the middle of the day. If I was ten minutes late, there was a little crowd at the door. They weren't hungry. They were lost.
+F5: Did you all get on with each other?
+M6: Mostly. There's a rule that everyone has to help in the kitchen one day a month, even the boss. I'd been dreading that. A professor of physics, in my kitchen! But that's how I made my friends. You can't be important when you're cleaning carrots. The only real argument all winter was about a jigsaw puzzle with a piece missing.
+F5: Is there one moment you'll always remember?
+M6: The twenty-first of June is the big party, when the dark half of the winter's over. I cooked for three days, seven courses, and it went really well. But that isn't it. At about two in the morning, someone shouted from outside, and we all ran out in our party clothes. It was minus thirty-five, and the whole sky was green. Nobody took a picture. We stood there for a minute, holding on to each other, and then we ran back in.
+F5: What was it like to come home?
+M6: Loud! I'd been looking forward to trees, and to my family, of course. But on the second day I went to the supermarket for some milk, and there were thirty kinds. I just stood there. I went home without any. You get used to having no choice, you see, and I'll tell you something. It's very relaxing.
+F5: Would you go again?
+M6: They've asked me, but I think once is enough. What I have done is this. I've opened a small place with one long table and twenty chairs, and there's no menu. Everybody eats the same thing at the same time, and they pass each other the salt. People told me it would never work in a city. We're full until March.
+* find out if | 弄清楚是否 | 在酒店里，你永远不知道有没有人喜欢你做的菜。
+* one day a month | 每个月有一天 | 有一条规定，每个人每个月都得在厨房帮一天忙，连老板也不例外。
+* dread something = been dreading that | 很怕某事发生 | 我一直很怕这件事。
+* go well = went really well | 进行得很顺利 | 我做了三天，一共七道菜，非常成功。
+* once is enough | 一次就够了 | 他们问过我，但我觉得一次就够了。
+* be about the same = was about the same | 差不多一样 | 钱差不多一样多。
+
+== lb2d | B2 | 2 | The foxes next door | 住在城市里的狐狸
+r: You will hear a scientist called Nina Holt giving a talk about foxes that live in cities.
+_ In the nineteen-thirties, foxes were attracted to the cities by large ___ . | gardens @ they had large gardens @ 新房子带大花园，有地方躲、有东西吃。不是因为乡下没地方住了。
+_ Nina's team follows some of the foxes with the help of a ___ . | collar / light collar @ we put a light collar on some of the animals @ 以前靠市民打电话，现在给狐狸戴很轻的项圈，每隔几分钟知道它在哪。
+_ Nina says that most city foxes stay in an area about as big as a ___ . | golf course @ an area about the size of a golf course @ 她原以为狐狸一晚上会跑遍半个城市。
+_ When the weather is wet, the foxes mainly eat ___ . | worms / earthworms @ what they mostly eat is worms @ 大家以为它们翻垃圾桶，但下雨天主要吃蚯蚓。
+_ People complain about the noise that foxes make in ___ . | January @ Every January @ 一月是找伴的季节，母狐狸会尖叫。
+_ Most city foxes are killed by ___ . | traffic / cars @ what kills most of them is the traffic @ 平均活不到两年，大多死于车祸。
+_ Foxes like to steal ___ from outside people's houses. | shoes / old shoes @ What they love is shoes @ 尤其喜欢有人味的旧鞋，可能给小狐狸当玩具。
+_ To keep foxes away, Nina suggests closing the space under the ___ . | shed / garden shed @ close the gap under your shed @ 喷雾和发声的机器过一周就没用了，它们喜欢睡在小屋底下。
+_ Nina says that the best time to see a fox is just before ___ . | sunrise / dawn @ the hour before sunrise @ 很多人以为是半夜，其实是日出前一小时。
+_ People who see a fox are asked to write down the time and the ___ . | street / street name @ the time and the street @ 不需要照片，只要时间和街道，用来画地图。
+F2: Thank you all for coming. I've spent the last eleven years following foxes around this city at night, so please forgive me if I look tired.
+F2: People often tell me that foxes came to town because we'd destroyed the countryside. It isn't really true. In the nineteen-thirties, thousands of new houses were built at the edge of our cities, and they had something that farms don't have. They had large gardens, with bushes to hide in and plenty to eat. The foxes simply moved in.
+F2: To study them, we used to depend on people ringing us up when they saw one. That was fun, but half of them turned out to be cats. Now we put a light collar on some of the animals, and it tells us where they are every few minutes.
+F2: The first surprise was how small their world is. I'd imagined a fox crossing half the city in a night. In fact most of them spend their whole lives in an area about the size of a golf course. They know every hole in every fence.
+F2: So what do they live on? We all think of a fox with its head in a rubbish bin, and it's true, they do like a cold pizza. But in wet weather, what they mostly eat is worms. On a football field, after rain, a fox can find a hundred of them in an hour.
+F2: Then there's the noise. Every January, I get dozens of emails from people who've heard a terrible scream in the night and nearly called the police. It's nothing worse than a female fox looking for a partner. By March it's all over.
+F2: Are they dangerous? Well, they're not much heavier than a cat, and they'd much rather run away than fight. It's the other way round. A city fox lives for less than two years, on average, and it isn't dogs or disease. What kills most of them is the traffic.
+F2: They are thieves, I'm afraid. They won't take your bicycle or your jewellery. What they love is shoes, particularly old ones that smell of people. One fox we followed had collected more than thirty, and hardly any of them matched. We think the young ones play with them.
+F2: If you don't want foxes in your garden, please don't waste your money on sprays, or on those little machines that make a high noise. After a week, they take no notice. Just close the gap under your shed, because that's where they like to sleep.
+F2: But perhaps you'd like to see one. Don't put meat out, because the neighbours will complain. And don't bother sitting up until midnight, which is what everybody tries. The hour before sunrise is the best, when the streets are completely empty.
+F2: Finally, I need your help. We're making a map of all the foxes in the city. I don't need photographs. I've got thousands. If you see a fox, just write down the time and the street. There's a postcard for you under your chair.
+* by the thousand | 成千上万地 | - | Visitors come to the island by the thousand every summer. | 每年夏天，成千上万的游客来到这个岛。
+* at the edge of | 在……的边缘 | 二十世纪三十年代，我们的城市边上建了成千上万座新房子，它们有农场没有的东西。
+* the other way round | 正好相反，反过来 | 其实正好相反。
+* would rather do than = they'd much rather run away than fight | 宁愿……也不…… | 嗯，它们比猫重不了多少，而且宁愿逃跑也不愿打架。
+* take no notice | 不理会，不在意 | 过了一个星期，它们就不理会了。
+* not bother doing = don't bother sitting up | 不必费事去做 | 也不用费劲熬到半夜，大家都是这么试的。

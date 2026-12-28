@@ -1,0 +1,276 @@
+# Listening papers in the format of C1 Advanced
+
+== lc1a | C1 | 1 | Three conversations | 三段对话，第一套
+-- You hear two friends discussing a play they have just seen.
+? What criticism does the man make of the play? | Some of the actors are not good enough. | *The characters speak in an unnatural way. | The set takes attention away from the story. @ Everybody says exactly what they feel, in complete sentences @ 他不满意的是剧本：没有人会这样把感受完整地说出来。演员他夸了，布景掉门的那一刻他还笑了。
+? What do the two speakers agree about? | *how good one of the actors was | how necessary the interval was | how well the play was written @ She was good @ 女的说演女儿的人 extraordinary，男的说 She was good, wasted on it（好得可惜了这部戏）。剧本和中场休息，两人看法不同。
+M2: Well, that's two hours of my life I won't get back.
+F1: Oh, come on. You laughed. I saw you.
+M2: I laughed when that door came off in his hand, and he just carried on as though nothing had happened. It was the one moment of truth in the whole evening.
+F1: I thought she was extraordinary, though, the daughter. You could feel the entire theatre holding its breath whenever she opened her mouth.
+M2: She was good. I'd go further, she was wasted on it. My problem's with the writing. Everybody says exactly what they feel, in complete sentences. When did you last do that?
+F1: You're asking for realism, and I don't think that's what it was after. It's closer to opera. People stand there and tell you that their hearts are broken.
+M2: Then give me an orchestra.
+F1: What I will say is that it didn't need the interval. They'd built up all that tension, and then we were queuing for ice cream.
+M2: Now that part I did enjoy.
+-- You hear part of an interview with a woman who runs a company that makes furniture from old wood.
+? How does she feel about the success of the company? | proud that she had predicted it | *uneasy about what it has done to her own role | tempted to reduce the number of employees @ each time we grow, I get a step further away from the wood @ 公司越大，她离木工活越远，昨天一天都在选保险。成功她根本没料到，也不想让员工失业。
+? What does she say about the history of the wood? | It makes the furniture more expensive. | Customers rarely ask about it. | *It can distract people from what matters. @ If it wobbles, it doesn't matter who danced on it @ 桌子如果晃，再好的故事也没用。她希望大家先因为桌子好才买，之后再知道来历。
+M4: Your company's doubled in size in a year. Did you see that coming?
+F2: Not remotely. And I ought to be delighted, oughtn't I? But what I've found is that each time we grow, I get a step further away from the wood. I spent the whole of yesterday choosing an insurance policy.
+M4: You could always turn work down.
+F2: I could, and now and then I do. But there are eleven people whose rent depends on us, and you can't very well tell them that you'd rather be sanding a table.
+M4: Your customers seem to love the story behind it all, the idea that a table was once the floor of a dance hall.
+F2: They do, and I've become slightly wary of that. We had a man who wanted the story in writing, in a frame, and who hardly glanced at the table itself. If it wobbles, it doesn't matter who danced on it. I'd like people to buy it because it's a good table, and to find out the rest afterwards.
+-- You hear two university lecturers discussing group projects.
+? What makes the man hesitate to give up group projects? | *what former students have told him | what his present students say about them | what the university promises on its website @ a year after they graduate, they write and tell me it was the only thing that prepared them for a real office @ 在校生讨厌小组作业，但毕业一年后写信说这是唯一有用的准备。网站是女老师开的玩笑。
+? What has struck him about the pages that students now write? | how long it takes to read them | *how closely they agree with each other | how much they criticise other people @ What's struck me is how rarely the pages contradict each other @ rarely contradict 就是大多一致。要花一个周末看完是提醒，不是让他惊讶的事。
+F5: So are you keeping the group projects next year?
+M1: I'm in two minds. The students loathe them, and I've read the comments, believe me. But a year after they graduate, they write and tell me it was the only thing that prepared them for a real office.
+F5: That's what I'd put on the website! My own worry's less noble. How on earth do you mark them? There's always one who does everything, and one who turns up on the last day in a nice shirt.
+M1: I used to give everyone the same mark and look the other way. Now each of them hands in a page about what they contributed, and what the others did.
+F5: And they're honest?
+M1: Embarrassingly so. The one in the shirt usually owns up. What's struck me is how rarely the pages contradict each other.
+F5: I might borrow that. It would save me a good deal of guesswork.
+M1: Be my guest. Just keep a weekend free to read them all.
+* be wasted on = she was wasted on it | 大材小用，用在……上可惜了 | 我甚至要说，她演这部戏真是可惜了。
+* be wary of = slightly wary of that | 对……有戒心，小心提防 | 他们确实喜欢，而我对这一点已经开始有些警惕了。
+* now and then | 偶尔，时不时 | 可以，我偶尔也会这么做。
+* be in two minds = I'm in two minds | 拿不定主意 | 我还拿不定主意。
+* own up = usually owns up | 承认（过错） | 穿漂亮衬衫的那位通常会自己承认。
+* look the other way | 装作没看见 | 我以前给每个人一样的分数，然后睁一只眼闭一只眼。
+
+== lc2a | C1 | 2 | The town that never was | 地图上编出来的小镇
+r: You will hear a historian called Rachel Quinn giving a talk about invented places on maps.
+_ Rachel became interested in the subject when she failed to find a ___ during a holiday. | chapel @ looking for a chapel that was clearly marked on my map @ 骑车度假时找一座地图上标着的小教堂，结果根本不存在。
+_ In court, a mistake that two maps have in common is better evidence than a shared ___ . | fact @ A shared fact proves nothing @ 两张正确的地图当然一样，证明不了什么，只有一模一样的错误才能证明抄袭。
+_ Mapmakers do not invent things like bridges because these could cause ___ . | accidents / an accident @ which might cause an accident @ 编出来的东西通常很小，比如一条死胡同，编一座桥会出事故。
+_ The name Agloe was made from the ___ of two men who worked for the mapmaker. | initials @ two sets of initials, his own and his assistant's @ 用老板和助手两个人姓名的首字母拼成的。
+_ A rival company pointed out that Agloe was the name of a real ___ . | shop / store / general store / village shop @ there was a shop there @ 有人在那个路口开了店，照着地图上的名字取名，编造的地方就变成了真的。
+_ The invented photographer in an encyclopaedia was famous for her pictures of ___ . | letter boxes / letterboxes / mailboxes / mail boxes @ her photographs of letter boxes @ 一本百科全书里编出来的摄影师，据说以拍信箱出名。
+_ Rachel has come to think of the invented places as a kind of ___ . | signature @ as a kind of signature @ 她不再把它们看成陷阱，而是一种签名，是这个默默无闻的行业留下的小玩笑。
+_ Rachel advises her listeners to start with an old map of their own ___ . | neighbourhood / neighborhood @ the neighbourhood you grew up in @ 名城的地图早被查遍了，从自己长大的街区开始。
+F6: Good evening. My subject tonight is places that don't exist, and I owe it to a cycling holiday. I was standing in the rain, on a hill in Wales, looking for a chapel that was clearly marked on my map. A farmer watched me for a while, and then he came over and told me, very kindly, that there had never been one. I'd assumed it was simply an error. It was years before I realised that somebody might have put it there on purpose.
+F6: Why would anyone do that? Well, suppose that you've spent ten years measuring a country, and a rival firm copies the lot. You take them to court, and they say, quite reasonably, that of course the two maps are alike. The river's where the river is. A shared fact proves nothing. What a judge wants to see is a shared mistake. So you make one, quietly, and you wait.
+F6: They were careful about it. You won't find an invented mountain, and you certainly won't find an invented bridge, which might cause an accident. It'll be something modest: a bend in a stream, or a short street with no way out.
+F6: The best-known case is a tiny place called Agloe, in the state of New York. In the nineteen-thirties, the head of a map company made the name up from two sets of initials, his own and his assistant's, and put it at a crossroads where there was nothing but trees. Some years later, there it was on a competitor's map. He was delighted. He called his lawyers.
+F6: But the competitor had an answer. Go and look, they said. And there was a shop there. Somebody had built one at that very crossroads, and when he'd wondered what to call it, he'd looked at the map. So the invented place had become a real one, and the case was dropped.
+F6: Mapmakers aren't alone in this. An American encyclopaedia of the nineteen-seventies has an entry for a photographer who never lived. She was celebrated, it tells us, for her photographs of letter boxes, and she died in an explosion while she was working for a magazine called Combustibles. Whoever wrote that was clearly enjoying the afternoon.
+F6: And that's what's changed my mind about the whole business. I used to call these things traps, which is the word the lawyers use. I've come to see them as a kind of signature. Mapmaking's an anonymous profession. Nobody asks who drew the coastline. And here, for once, is a human being, waving at you from behind a hedge.
+F6: If you'd like to go hunting yourself, don't begin with the famous cities, because they've been checked to death. Find an old map of the neighbourhood you grew up in. You're the expert there. You'll know at once if there's a street that you never walked down. Thank you.
+* on purpose | 故意地 | 过了很多年我才意识到，可能是有人故意把它放在那里的。
+* drop a case = the case was dropped | 撤销案件 | 就这样，编出来的地方变成了真的，案子也撤销了。
+* take someone to court = take them to court | 起诉某人 | 你把他们告上法庭，他们会很有道理地说，两张地图当然一样。
+* prove nothing = proves nothing | 什么也证明不了 | 共同的事实什么也证明不了。
+* to death = checked to death | （做某事）做到极致，过度地 | 如果你想自己去找，不要从名城开始，因为它们已经被查过无数遍了。
+* for once | 难得一次，就这一次 | 而在这里，难得有一个活生生的人，躲在树篱后面向你挥手。
+
+== lc3a | C1 | 3 | In defence of boredom | 为无聊说句话
+r: You will hear an interview with a psychologist called Elena Marsh, who has written a book about boredom.
+who: M4 Interviewer, F2 Elena
+? Elena did not accept her publisher's title because she | thought it would confuse her readers. | *did not want to promise too much. | had already written a book about creativity. | thought it sounded too negative. @ I didn't want to promise that an empty afternoon will turn you into Mozart @ 她不想承诺无聊能让人变成莫扎特，也就是不想夸大好处。
+? According to Elena, what has changed since the past? | People have become less patient. | People complain more about distractions. | *It has become easier to escape from boredom. | It has become harder to find time to read. @ Now it costs nothing @ 两百年前的人也抱怨同样的事，所以抱怨没有变。变的是代价：以前要穿上外套出门，现在什么都不用付出。
+? What was the effect of Elena's experiment? | She had some useful ideas. | She realised how much she depended on her phone. | *She felt bad about something she had not noticed. | She found that the journey seemed longer. @ what I felt, to be truthful, was shame @ 坐在对面六年的人，她一个都描述不出来，觉得惭愧。她原以为会有好点子，但没有。
+? What does Elena think parents should do? | plan some empty time every week | leave their children alone more often | suggest quiet activities | *stay calm when a child is bored @ you don't leap to your feet @ 孩子说无聊时，你不马上跳起来，事情就成功了大半。把无聊排进日程，她觉得还是一项活动。
+? How does Elena respond to the criticism of her book? | She says that her critics have not read it carefully. | *She admits that the subject deserved more attention. | She explains that she has never had a dull job. | She argues that every kind of boredom is useful. @ I'd put that chapter first instead of last @ 她承认批评有道理，重写的话会把那一章放在最前面。枯燥的工作她做过两个夏天。
+? What does Elena suggest that listeners should do? | give up screens for ten days | write down their thoughts | find more enjoyable ways of waiting | *leave a short moment of the day empty @ Leave it empty @ 选一个已经存在的小空档，比如等水开，什么都不做。十天不看屏幕这种计划，她说第四天就会放弃。
+M4: Elena, your new book makes a case for boredom. Isn't that rather hard to sell?
+F2: My publisher certainly thought so. He was desperate to get the word 'creativity' into the title, because that's what makes people open their wallets. But I didn't want to promise that an empty afternoon will turn you into Mozart. What I'm saying is a good deal more modest. Boredom's a signal, like hunger. It tells you that whatever you're doing has stopped meaning anything to you. You don't cure hunger by admiring it, and you don't cure it with chewing gum, either.
+M4: And the chewing gum is the phone in our pocket.
+F2: That's the easy target, and I'll admit that's where I began. But when I looked at letters from two hundred years ago, I found the same complaint, almost word for word. Too many distractions, no patience any more. They blamed novels. What's changed isn't the appetite, it's the price. It used to cost you something to escape. You had to put your coat on. Now it costs nothing, so we do it before we've even noticed that we're bored.
+M4: You tried an experiment on yourself, didn't you?
+F2: Against my better judgement, yes. For a month I travelled to work without a phone or a book, forty minutes each way. I expected either to have wonderful ideas or to go mad. The first week, I mostly made shopping lists. But by the third I'd started to look at the other passengers, and what I felt, to be truthful, was shame. I'd been sitting opposite some of those people for six years, and I couldn't have described a single one of them to the police.
+M4: Parents will want to know what all this means for their children.
+F2: They ask me constantly, and usually with a slight note of panic. One mother told me she'd put boredom on the timetable, Thursdays from four to five. I loved that, but of course it's just one more activity. And children don't need to be shut in a room by an anxious adult who's watching the clock. What they need is to see that it doesn't frighten us. If your child says 'I'm bored', and you don't leap to your feet, you've done most of the work.
+M4: Some critics have said that this is all very well for people with comfortable lives.
+F2: That's the criticism I've lost most sleep over, because there's a lot in it. There's a world of difference between a free afternoon and eight hours of watching a machine fill bottles. I did that for two summers, so I'm not guessing. The boredom that you choose may do you good. The kind you're sentenced to is simply bad for your health, and there are figures to prove it. If I were writing the book again, I'd put that chapter first instead of last.
+M4: So what would you like us to do tomorrow?
+F2: Nothing heroic. Everybody wants a programme, ten days without a screen, that sort of thing, and by day four they feel guilty and give the whole thing up. I'd pick one small gap that's already there. The kettle, the lift, the queue for coffee. Leave it empty. You needn't enjoy it. Just see what turns up. In my case it was generally something that I'd been avoiding, and that, I'm afraid, is rather the point.
+* make a case for = makes a case for | 为……辩护，说明……有道理 | 埃琳娜，你的新书在为无聊辩护。
+* against my better judgement | 明知不妥（还是做了） | 是的，虽然我觉得这不太明智。
+* an easy target = the easy target | 容易拿来批评的对象 | 那是最容易批评的对象，我也承认我是从那里开始的。
+* lose sleep over = lost most sleep over | 为……睡不着觉，十分担心 | 这是最让我睡不着觉的批评，因为它很有道理。
+* a world of difference | 天壤之别 | 一个空闲的下午，和看着机器灌瓶子八个小时，有天壤之别。
+* mean something to someone = stopped meaning anything to you | 对某人有意义 | 它告诉你，不管你在做什么，那件事对你已经没有意义了。
+
+== lc4a | C1 | 4 | A change of direction | 换一种工作
+r: You will hear five short recordings in which people are talking about leaving a job. For task one, choose the reason each speaker gives for leaving. For task two, choose what each speaker says about the present situation.
+o1 A a disagreement about values
+o1 B a lack of challenge
+o1 C the needs of a relative
+o1 D the effect on their health
+o1 E an unexpected offer
+o1 F problems with a manager
+o1 G the amount of travel
+o1 H the end of a contract
+o2 A regrets losing touch with colleagues
+o2 B is glad not to be in charge of others
+o2 C wishes they had done it sooner
+o2 D is surprised to be earning more
+o2 E misses having a fixed routine
+o2 F finds it frustrating that things take so long
+o2 G enjoys having proved other people wrong
+o2 H is uncertain about the future
+-- Speaker 1
+=1 B @ I could have done that job in my sleep @ 闭着眼睛都能做，六点准时回家，问题就在这里：没有挑战。没有人对他不好。
+=2 G @ I did send my mother a photo of me in the uniform @ 大家都说他撑不过一个学期，他现在已经做了三年，还把制服照寄给妈妈。
+M1: I could have done that job in my sleep, and towards the end I suspect I did. The same reports, the same jokes at the same meetings. Nobody treated me badly, and I was home by six, which was rather the trouble. So I retrained as a paramedic, at forty-four, and everybody from my mother to my bank manager told me that I wouldn't last a term. Well, I've been out on the road for three years now. I'm not one to gloat, but I did send my mother a photo of me in the uniform, and I notice that she's had it framed.
+-- Speaker 2
+=1 G @ I'd spent a hundred and sixty nights in hotels @ 名义上是市场总监，实际上住在机场和酒店。工作本身她很喜欢。
+=2 E @ I quite liked being told when to turn up @ 现在上午十点不知道该开工还是再吃一顿早饭，发现自己其实喜欢有人规定时间。
+F5: On paper I was a marketing director. In practice I lived in airports. I worked it out, and in one year I'd spent a hundred and sixty nights in hotels. I'd wake up and have to think which country I was in. The work itself I loved, and I still do. I've got my own little agency now, in a room above a bakery, and there are mornings when I sit there at ten o'clock, wondering whether to start or to have a second breakfast. Nobody's expecting me anywhere. It turns out that I quite liked being told when to turn up.
+-- Speaker 3
+=1 A @ I said I'd rather not @ 公司把贷款卖给明知还不起的人，他不愿意写那些信，是原则问题。老板人很好，也不是为了钱。
+=2 F @ It took us five months to choose a photocopier @ 慈善机构的人很好，但委员会太多，选一台复印机要五个月。
+M2: It wasn't the money, and my boss was the kindest man alive. But we were lending to people who, as we knew perfectly well, would never be able to pay it back, and one day I was asked to write the letters. I said I'd rather not, and that was the beginning of the end. I'm with a small charity these days. The people are splendid, but dear me, the committees! It took us five months to choose a photocopier. I've had to learn to count to ten under my breath.
+-- Speaker 4
+=1 C @ My father had a stroke, and there was nobody else @ 父亲中风，没有别人照顾。
+=2 B @ If something goes wrong now, it's my own mistake @ 管了三十个人九年，现在出错只是自己的错，她觉得很轻松。
+F2: My father had a stroke, and there was nobody else. I asked for two days a week at home, and in fairness to them they said yes, but I was doing both things badly. So I stopped. I'd run a department of thirty people for nine years. Now I translate instruction manuals at the kitchen table while he sleeps, and do you know what I don't miss? Everybody else's holidays, and who isn't speaking to whom. If something goes wrong now, it's my own mistake. I can't tell you how light that feels.
+-- Speaker 5
+=1 E @ a woman I'd sat next to at a wedding rang me out of the blue @ 他没有找工作，婚礼上坐在旁边的人突然打电话请他去修复剧院。
+=2 C @ what on earth was I waiting for @ 唯一让他不舒服的是之前那二十年：我到底在等什么？意思是早该这么做。
+M3: I wasn't looking. I was perfectly content where I was, and I'd just bought a new office chair. Then a woman I'd sat next to at a wedding rang me out of the blue and asked whether I'd like to help restore a theatre. I'm an accountant! But apparently I'd talked about nothing else all evening. I said I'd think it over, and I'd rung back before the kettle boiled. That was eight years ago. The only thing that bothers me is the twenty years before that. I keep asking myself what on earth was I waiting for.
+* do something in your sleep = done that job in my sleep | 闭着眼睛都能做 | 那份工作我闭着眼睛都能做，而且到最后我怀疑我真的是那样做的。
+* out of the blue | 突然，出乎意料地 | 后来，我在婚礼上邻座的一位女士突然打来电话，问我愿不愿意帮忙修复一座剧院。
+* the beginning of the end | 走向结束的开始 | 我说我不太想写，那就是走向结束的开始。
+* under my breath | 低声地，小声地 | 我不得不学会小声数到十。
+* in fairness to someone = in fairness to them | 平心而论，说句公道话 | 我申请每周在家工作两天，说句公道话，他们答应了，但两件事我都没做好。
+* in practice | 实际上 | 实际上我住在机场里。
+
+== lc1b | C1 | 1 | Three conversations | 三段对话，第二套
+-- You hear two neighbours discussing a plan to close their street to cars.
+? What is the man's opinion of the plan? | He believes it will damage the shops. | *He approves of it but not of how it was introduced. | He expects it to be given up after a short time. @ What I object to is the way it's being done @ 他说明天就关也行，反对的是做法：还没问过任何人就先印好了传单。商店会倒闭是会上别人说的。
+? What do the two speakers agree about? | the value of a trial period | the attitude of the shopkeepers | *the way someone behaved at the meeting @ She was the best thing there @ 两个人都夸那位年轻的建筑师。试行六个月，女的能接受，男的觉得一试就会一直留下来。
+F2: Did you go to the meeting about closing the street to cars?
+M1: I did, and I've seldom heard so much nonsense in one evening, from both sides. One man said that it would be the death of the shops, and the next one had us all dancing under the trees by June.
+F2: And where do you stand?
+M1: Oh, I'd close it tomorrow. I've been saying so for years. What I object to is the way it's being done. They'd printed the leaflets before they'd asked anyone a single question. If people feel that something's been decided behind their backs, they'll fight it even when it's good for them.
+F2: I did think the young architect handled it well, though. She didn't pretend to have all the answers.
+M1: She was the best thing there. And she wrote down what people said, which is more than the council did.
+F2: They're going to try it out for six months, I gather. I can live with that. If it's a disaster, the cars will come back.
+M1: Things that are tried out for six months have a way of staying. Not that I'm complaining.
+-- You hear part of an interview with a mountain guide who takes blind people walking.
+? What mistake did she make with her first blind customer? | She thought he would not be fit enough. | *She gave him information that he did not need. | She took him out on the wrong day. @ I talked from the car park to the top @ 她从停车场一路讲解到山顶，但他靠回声和气味就能知道周围是什么。
+? How has the experience affected her work with other groups? | *She makes them use senses other than sight. | She no longer takes them to the top. | She does not let them take photographs. @ stand for five minutes with their eyes shut @ 半路上她让所有人闭上眼睛站五分钟。山顶还是去，照片也还是拍。
+M4: You now lead groups of blind walkers. What made you take that on?
+F6: A phone call. A man asked whether I'd guide him, and I said, rather too quickly, that there'd be no view that day because of the cloud. There was a silence, and then he burst out laughing. I've never lived it down. He's been up with me about twenty times since.
+M4: And what had you got wrong, apart from the view?
+F6: Practically everything. I'd assumed that my job was to describe things, so I talked from the car park to the top. At lunch he asked me, very politely, whether I could stop. He could tell from the echo when we were near a wall of rock. He could smell the snow. I'd been like somebody who talks all the way through a concert.
+M4: Has it changed how you guide other people?
+F6: Completely. I used to hurry everybody up to the summit, because that's where the photograph is. We still go, and they still take it. But there's a place about halfway where I ask the whole group to stand for five minutes with their eyes shut. Some of them find it silly, and I let them. It's what they write to me about afterwards.
+-- You hear two journalists talking about an article.
+? Why is the man unhappy about his article? | Hardly anybody has read it. | *Its headline gave the wrong impression. | Some of the facts were changed. @ The answer, if you read as far as the second paragraph, is no @ 标题问早上的咖啡会不会要你的命，正文的答案是不会，但多数人只看标题。点击量有二十万，事实没有被改。
+? What does the woman advise him to do? | complain to the editor | *get better at writing headlines himself | move to a different department @ by writing one that's true and that people can't resist @ 她说跟编辑生气没用，要自己写出既真实又吸引人的标题。换到园艺版是她自己的做法。
+M6: I've just been told that my article's had two hundred thousand clicks.
+F1: Congratulations! So why the long face?
+M6: Because of the headline. I'd called it 'What we know about coffee and the heart', and somebody upstairs changed it to 'Is your morning coffee killing you?' The answer, if you read as far as the second paragraph, is no.
+F1: Well, it's a question. They'll say that they didn't claim anything.
+M6: That's exactly what they did say. What gets me is that most people never open it. They see that one line on their phones, and they pour their coffee down the sink.
+F1: I'd be lying if I said I'd never done it. When I was on the night desk, I could double the number of readers by taking out one word, and the word was usually 'may'.
+M6: And you could live with that?
+F1: No, which is why I write about gardens now. But you won't change it by being cross with your editor. You'll change it by writing one that's true and that people can't resist. That's a great deal harder, and nobody's ever taught us how.
+* behind someone's back = behind their backs | 背着某人 | 如果大家觉得某件事是背着他们决定的，哪怕对他们有好处，他们也会反对。
+* have a way of doing = have a way of staying | 往往会……，总是会…… | 试行六个月的东西往往就留下来了。
+* live something down = never lived it down | 让人忘掉（自己的糗事） | 这件事我到现在都没能让人忘掉。
+* burst out laughing | 突然大笑起来 | 一阵沉默，然后他突然大笑起来。
+* a long face = the long face | 愁眉苦脸 | 那你为什么愁眉苦脸的？
+* take something on = take that on | 接下（工作、责任） | 是什么让你接下这件事的？
+
+== lc2b | C1 | 2 | First sleep, second sleep | 以前的人一晚睡两觉
+r: You will hear a historian called Simon Vale giving a talk about how people slept in the past.
+_ Simon first came across the expression 'first sleep' while he was reading about a ___ . | trial / court case / criminal trial @ the records of a trial @ 他本来在看一场审判的记录，一个女孩提到母亲睡完第一觉醒来。
+_ One old book told its readers to take their ___ after the first sleep. | medicine / medicines / pills @ when to take your medicine @ 医书写着第一觉醒来、翻身的时候吃药。
+_ In the country, some people used the hour in the middle of the night to steal ___ . | apples / the neighbours' apples @ steal their neighbour's apples @ 有人祈祷、聊天，也有人趁这一小时去偷邻居的苹果。
+_ According to Simon, the habit began to disappear because of better ___ . | lighting / street lighting / lights @ What killed it was lighting @ 不是工厂，而是照明：有了路灯和油灯，人们睡得更晚，两觉就并成了一觉。
+_ In the eighteen-twenties, parents were given advice about the habit in a ___ . | medical journal / journal @ a medical journal which told parents @ 医学杂志建议父母让孩子改掉第二觉。
+_ In an experiment, volunteers spent fourteen hours a day in ___ . | darkness / the dark / complete darkness / total darkness @ in darkness for fourteen hours a day @ 每天十四小时黑暗，到第四周他们自然地睡成了两段。
+_ Some researchers disagree because they have studied communities without ___ . | electricity @ people who live without electricity @ 对没有电的族群的研究发现，他们大多一觉睡到天亮。
+_ When Simon wakes up in the night, he likes to write ___ . | postcards @ I write postcards @ 他会下楼写明信片，写给不会介意收到的人。信、工作邮件他都不写。
+M3: Thank you. I'd like to begin with a girl of nine, in the north of England, in sixteen ninety-seven. I was reading the records of a trial, for quite another reason, and there she was, telling the court that her mother had got up after her 'first sleep' and gone out. Nobody asked her what she meant. That was what caught my attention. Everybody in the room obviously knew.
+M3: Once you've seen it, you find it everywhere: in plays, in letters, in prayer books. There's a sixteenth-century doctor who's very precise about when to take your medicine. You should do it when you wake from the first sleep, he says, as you turn over on to your other side. What all of them take for granted is that a night has two halves, with an hour or so of being awake in between.
+M3: And what did people do with that hour? Rather a lot. They prayed, they talked, they looked after the fire. Couples had a bit of peace. In the country, one or two of them would slip out and steal their neighbour's apples, which is how some of them come to be in the court records.
+M3: So why did it stop? People generally blame the factories, with their bells and their early shifts, and factories did play a part. But it had started to fade before that, among the rich, and in the cities. What killed it was lighting. When there are lamps in the street, and something to go out for, you go to bed later, and the two sleeps are pushed together into one.
+M3: By the eighteen-twenties, it had become something to be ashamed of. I've got a copy here of a medical journal which told parents to break their children of it. If the boy wakes after his first sleep, get him up at once. Turning over for a second one was considered lazy.
+M3: Now, is any of this natural? In the nineteen-nineties, a scientist in America kept a group of healthy young men in darkness for fourteen hours a day, for a month. For the first few nights they slept and slept. But by the fourth week, their sleep had split into two, with a calm, wide-awake hour or two in the middle.
+M3: I'd love to stop there, because it makes such a good story. But I ought to tell you that not everybody's convinced. More recently, researchers went to live with people who live without electricity, in Africa and in South America, and they found that most of them sleep straight through. So perhaps it's a matter of climate, and of long northern winters. I honestly don't know.
+M3: What I do know is that it's changed my own nights. I wake at three, and I always have. I used to lie there adding up how tired I was going to be. Now I think of it as an old appointment. I go downstairs. I don't answer emails, and I don't trust myself with letters at that hour. I write postcards, to people who I think won't mind. Then I go back up for my second sleep. Thank you.
+* catch someone's attention = caught my attention | 引起某人注意 | 引起我注意的正是这一点。
+* slip out | 悄悄溜出去 | 在乡下，有一两个人会溜出去偷邻居的苹果，有些人就是这样出现在法庭记录里的。
+* play a part = did play a part | 起作用 | 人们通常怪工厂，怪它的钟声和早班，工厂也确实起了作用。
+* break someone of a habit = break their children of it | 使某人改掉（习惯） | 我这里有一份医学杂志的复印件，它让父母帮孩子改掉这个习惯。
+* wide awake = wide-awake | 完全清醒的 | 但到了第四周，他们的睡眠分成了两段，中间有一两个小时平静而清醒的时间。
+* be a matter of = it's a matter of climate | 是……的问题 | 所以也许这和气候有关，和北方漫长的冬天有关。
+
+== lc3b | C1 | 3 | A little bit dangerous | 有一点危险的游乐场
+r: You will hear an interview with a woman called Fiona Carr, who designs playgrounds.
+who: M2 Interviewer, F1 Fiona
+? Fiona says that the playgrounds of the past | *sent older children to more dangerous places. | were the cause of many accidents. | were too expensive to look after. | were built by people without experience. @ They went and played on railway lines instead @ 游乐场做得又软又矮，大一点的孩子就不来了，反而跑去铁路边玩。
+? How does Fiona persuade a city to accept her ideas? | by showing the results of research | by taking officials to other playgrounds | *by making people remember their own childhood | by agreeing to make the design safer @ I ask everyone round the table to describe the place where they were happiest as a child @ 她让大家说小时候最快乐的地方，没有人说塑料滑梯。她有很多数据，但说数据没用。
+? Which parents does Fiona find it hardest to deal with? | those who are nervous | *those who help too much | those who complain to the city | those who do not pay attention @ They lift a child up to a branch @ 把孩子抱到自己爬不上去的高处，这最危险。紧张的家长反而会站在栏杆边忍住。
+? What did Fiona learn from the hill she designed? | that prizes mean very little | that children like to be out of sight | that cheap materials are the best | *that children want to change a place themselves @ something they could change @ 孩子们跑到山后的水沟里玩纸箱，因为那是他们可以改变的东西。
+? How has her work changed Fiona? | She has lost her fear of heights. | She checks her drawings more carefully. | *She worries less about other people's mistakes. | She has taken up a dangerous sport. @ if the answer's a bruise, I let it go @ 最坏不过一块淤青，她就不管了。她还是怕高，图纸也不再检查两遍。
+? What does Fiona say about people over seventy? | They need equipment that is simple to use. | *They want to be challenged. | They prefer a peaceful place. | They are afraid of falling. @ he didn't want to be looked after, he wanted to be challenged @ 八十三岁的老人说他不想被照顾，想要挑战。大家以为他们要安静的角落，其实他们想坐在热闹的地方。
+M2: My guest designs playgrounds, and she's been called the most dangerous woman in Europe. Fiona Carr, is that fair?
+F1: It was a headline, and I've dined out on it ever since, so I can't complain. What I do is to design playgrounds where children can get hurt, a little. That sounds shocking until you look at the alternative. Thirty years ago, we made everything so soft and so low that any child over seven simply stopped coming. They went and played on railway lines instead. A safe playground with nobody in it isn't safe.
+M2: How do you persuade a city to build something that children might fall off?
+F1: Not with statistics, although I've got a suitcase full of them. I ask everyone round the table to describe the place where they were happiest as a child. Nobody's ever said a plastic slide. It's always a river, or a building site, or somebody's roof. They smile, and then they look at my drawings again. By the end of the meeting, it's the lawyers who'd like the tower to be higher.
+M2: And the parents?
+F1: Parents are a mixed bag. I'd expected trouble from the nervous ones, but by and large they stand at the fence and hold their breath, and a week later they're rather proud. The ones I find difficult are the kind ones. They lift a child up to a branch that he'd never have reached on his own, and now you've got somebody who's three metres up in the air with no idea how he got there. If I were allowed one sign, it would say, 'Hands in your pockets, please.'
+M2: You must have had a design that went wrong.
+F1: Oh, several. There was a hill I was inordinately proud of. It had tunnels, it had ropes, it won a prize. I went back after a year, and there wasn't a child on it. They were all behind it, in a ditch, with some cardboard boxes from the supermarket. My first thought was that they were doing it wrong! It took me an embarrassingly long time to see that what they were after was something they could change. So now I leave part of every playground unfinished, and I keep quiet about it when they give out the prizes.
+M2: Has any of this rubbed off on you? Do you take more risks yourself?
+F1: I wish I could tell you that I'd taken up climbing. I'm a coward. I've never been to the top of one of my own towers. But I've become far more relaxed about other people getting things wrong, particularly at the office. I used to go over every drawing twice. Now I ask what's the worst that could happen, and if the answer's a bruise, I let it go.
+M2: And what are you working on now?
+F1: Something I've wanted to do for years, a playground for people over seventy. Everybody imagines gentle little machines with instructions on them, in some peaceful corner. But when we actually asked, they wanted swings, big ones, and they wanted to be next to the school, where there's something going on. One man of eighty-three told me that he didn't want to be looked after, he wanted to be challenged. I've got that on a card above my desk.
+* a mixed bag | 有好有坏，各种各样 | 家长嘛，什么样的都有。
+* keep quiet about something = keep quiet about it | 对某事闭口不提 | 所以现在每个游乐场我都留一部分不完工，颁奖的时候我就闭口不提。
+* hold your breath = held our breath | 屏住呼吸 | - | We held our breath and waited for the results. | 我们屏住呼吸，等着结果。
+* rub off on someone = rubbed off on you | （习惯、品质）感染某人 | 这些有没有影响到你？
+* dine out on something = dined out on it | 靠（某个故事）到处炫耀 | 那是一个标题，从那以后我到处拿它当谈资，所以没什么可抱怨的。
+* go over something = go over every drawing twice | 仔细检查 | 我以前每张图纸都要检查两遍。
+
+== lc4b | C1 | 4 | On stage | 当众讲话出的意外
+r: You will hear five short recordings in which people are talking about speaking in public. For task one, choose what went wrong for each speaker. For task two, choose what each speaker does differently now.
+o1 A Some equipment stopped working.
+o1 B The speaker forgot the words.
+o1 C The speaker arrived late.
+o1 D It was not the audience the speaker expected.
+o1 E People laughed at the wrong moment.
+o1 F Somebody left in the middle.
+o1 G The speaker ran out of time.
+o1 H The speaker had a problem with their voice.
+o2 A speaks without any notes
+o2 B travels the day before
+o2 C begins by asking a question
+o2 D practises in front of other people
+o2 E finds out who is coming
+o2 F takes a printed copy
+o2 G says much less
+o2 H tells the audience about being nervous
+-- Speaker 1
+=1 A @ the projector died on slide two @ 放到第二页，投影仪坏了，她只好用手比划着讲桥。
+=2 G @ I cut everything by half, and then I cut it again @ 幻灯片还是用，但内容砍一半再砍一半，也就是讲得少得多。
+F5: I had forty slides about a bridge, and the projector died on slide two. There were three hundred engineers in the room, and a young man crawling about under the table with a cable. I thought, well, I can either cry or describe a bridge. So I described it, mostly with my hands. Afterwards somebody told me that it was the first talk he'd been able to follow all day. I still use slides, because people feel cheated without them. But I cut everything by half, and then I cut it again. You'd be amazed at what nobody misses.
+-- Speaker 2
+=1 D @ I was looking at sixty eight-year-olds @ 准备给同龄人讲养老金，结果学校换了教室，台下是六十个八岁孩子。
+=2 E @ exactly who'll be sitting in front of me @ 现在前一天打电话问清楚台下会是谁。他是前一天打电话，不是前一天出发。
+M3: I'd prepared a talk on pensions, for people of about my own age. What nobody had mentioned was that the school had swapped two rooms round, and I was looking at sixty eight-year-olds. I did have a go. I asked them what they'd like to be doing when they were old, and a boy at the back said, 'Breathing.' If I'm honest, it was the best hour of my career, but I wouldn't care to repeat it. These days I ring the organiser the day before and find out, as if I were only making conversation, exactly who'll be sitting in front of me.
+-- Speaker 3
+=1 B @ it was as though someone had wiped a blackboard @ 背好的致辞全忘了，像黑板被擦干净一样。Not one word 说的是想不起来，不是嗓子哑了。
+=2 H @ I start by telling them that my heart's going like a drum @ 现在一上台就告诉听众自己心跳得像打鼓。
+F2: It was my brother's wedding, and I'd learned my speech by heart. I've got an excellent memory. Everybody says so. I stood up, I looked at his face, and it was as though someone had wiped a blackboard. Not one word. I must have stood there for half a minute. In the end I said, 'I'm terrified, it's all gone, and I love you both,' and people were in tears. I lecture for a living now, and I start by telling them that my heart's going like a drum. They're on your side from then on. It's never let me down.
+-- Speaker 4
+=1 G @ I was only just getting to my discovery @ 二十分钟快到了，他才讲到自己的发现，时间不够了。
+=2 D @ They've all had to sit through my talks since then @ 以前一个人在书房练，现在妻子、邻居、查煤气表的人都得听他练。
+M1: They'd given me twenty minutes, and I'd practised it in my study, on my own, with a clock. What I hadn't allowed for was that people might enjoy it. They laughed, they asked things, and when the chairman stood up, I was only just getting to my discovery. Eleven years of work, and I had to shout it over the noise of people going to lunch. My wife's a very patient woman. So is our neighbour, and so is the man who reads the gas meter. They've all had to sit through my talks since then, and they're under orders to interrupt.
+-- Speaker 5
+=1 E @ a woman began to giggle @ 正在读小说里最伤心的一章，有人笑了起来，因为她身后真的坐着一只狗。
+=2 C @ I ask the room something @ 现在开始读之前，先问大家一个问题，等他们回答。
+F6: I was reading the saddest chapter of my novel, the one where they bury the dog, and somewhere in the third row a woman began to giggle. Then it spread. I found out later that there was a real dog on the stage behind me, the caretaker's, sitting there as if it were listening. At the time I thought it was my writing. I went home and nearly burned the thing. What I took from it is that you can't just start. So before I read a single line, I ask the room something, anything at all, and I wait until somebody answers. It wakes them up, and it calms me down.
+* learn something by heart = learned my speech by heart | 背下来 | 那是我哥哥的婚礼，我把致辞背得滚瓜烂熟。
+* swap things round = swapped two rooms round | 对调，换位置 | 没有人提到学校把两个教室对调了，我面前坐的是六十个八岁的孩子。
+* be on your side = They're on your side | 站在你这边 | 从那一刻起，他们就站在你这边了。
+* be in tears = were in tears | 流着眼泪 | 最后我说：“我害怕极了，全忘了，我爱你们俩。”大家都流泪了。
+* allow for = hadn't allowed for | 把……考虑在内 | 我没有考虑到的是，大家可能会听得很开心。
+* sit through = sit through my talks | 耐着性子听完 | 从那以后，他们都得耐着性子听完我的演讲，而且还有任务，就是打断我。

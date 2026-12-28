@@ -41,17 +41,27 @@ const texts = []; { let t = null; const P = { mcc: [1, 'Multiple-choice cloze', 
 /* reading tasks: gapped texts, multiple matching, cross-text matching */
 const tasks = []; { let t = null, sec = null;
   for (const l of bank('reading.txt')) {
-    if (l.startsWith('== ')) { const [id, lv, part, kind, title, zh] = cut(l.slice(3), 6); t = { id, lv, part: +part, kind: kind === 'cross' ? 'match' : kind, t: title, zh, ...(kind === 'cross' ? { cross: true } : {}), ...(kind === 'gapped' ? { text: [], opts: [], ans: [], why: [] } : { intro: '', ask: '', texts: [], qs: [], ans: [], why: [] }) }; sec = null; tasks.push(t); continue; }
+    if (l.startsWith('== ')) { const [id, lv, part, kind, title, zh] = cut(l.slice(3), 6); if (kind === 'mcq') { t = { id, kind, t: title, zh, lv, src: '', tip: '', text: [], qs: [] }; D.READINGS.push(t); continue; } t = { id, lv, part: +part, kind: kind === 'cross' ? 'match' : kind, t: title, zh, ...(kind === 'cross' ? { cross: true } : {}), ...(kind === 'gapped' ? { text: [], opts: [], ans: [], why: [] } : { intro: '', ask: '', texts: [], qs: [], ans: [], why: [] }) }; sec = null; tasks.push(t); continue; }
+    if (t.kind === 'mcq') {
+      const m = /^(src|tip): (.+)$/.exec(l); if (m) { t[m[1]] = m[2]; continue; } if (!l.startsWith('? ')) { t.text.push(l); continue; }
+      const f = cut(l.slice(2), 6), o = f.slice(1, 5), a = o.findIndex(x => x.startsWith('*')); check(o.filter(x => x.startsWith('*')).length === 1, t.id, 'one right option', f[0]); t.qs.push([f[0], o.map(x => x.replace(/^\*/, '')), a, f[5]]); continue;
+    }
     if (t.kind === 'gapped') { const m = /^([\dx])> (.+)$/.exec(l); if (!m) { t.text.push(l); continue; } const [a, why] = cut(m[2], 2); if (m[1] === 'x') { t.opts.push(a); t.not = why; } else { check(+m[1] === t.opts.length + 1, t.id, 'order', l.slice(0, 40)); t.ans.push(t.opts.length); t.opts.push(a); t.why.push(why); } continue; }
     const i = /^(intro|ask): (.+)$/.exec(l); if (i) { t[i[1]] = i[2]; continue; }
     if (l.startsWith('@ ')) { sec = { h: l.slice(2), p: [] }; t.texts.push(sec); continue; }
     if (l.startsWith('q ')) { const [k, q, why] = cut(l.slice(2), 3), x = 'ABCDEF'.indexOf(k); check(x >= 0 && x < t.texts.length, t.id, 'letter', l.slice(0, 40)); t.ans.push(x); t.qs.push(q); t.why.push(why); continue; }
     sec.p.push(l);
   }
+  for (const t of D.READINGS.filter(x => x.kind)) { delete t.kind; check(t.qs.length === 6 && t.src && t.tip, t.id, t.qs.length, 'questions'); check(new Set(t.qs.map(q => q[2])).size > 2, t.id, 'answers always in the same place'); t.text = t.text.join('\n'); }
   for (const t of tasks) {
     if (t.kind === 'gapped') { const n = [...t.text.join('\n').matchAll(/\[(\d)\]/g)].map(m => +m[1]); check(n.join() === '1,2,3,4,5,6' && t.opts.length === 7 && t.not, t.id, 'gaps', n.join(), t.opts.length); }
     else { t.texts.forEach(x => { x.p = x.p.join('\n'); }); check(t.qs.length === (t.cross ? 4 : 10) && t.texts.length === 4, t.id, t.qs.length, 'questions', t.texts.length, 'texts'); }
   } }
+/* every writing task has a model answer of the length the exam asks for */
+for (const p of D.WRITING.prompts) {
+  const m = D.WRITING.models[p.id], n = (m || '').split(/\s+/).filter(x => /\w/.test(x)).length, [lo, hi] = p.lv === 'B2' ? [140, 190] : [220, 260];
+  check(m && n >= lo && n <= hi, p.id, 'model answer:', n, 'words'); check(p.part === 2 ? !p.notes.length : p.notes.length === 3, p.id, 'notes');
+}
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
 put('grammar', D.GRAMMAR); put('uoe', { ...D.UOE, texts }); put('reading', { passages: D.READINGS, tasks });
 put('writing', { genres: D.GENRES, prompts: D.WRITING.prompts, models: D.WRITING.models }); put('speaking', D.SPEAKING); put('tests', { placement: D.PLACEMENT, mocks: D.MOCKS });
