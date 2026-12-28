@@ -99,11 +99,12 @@ final class Core {
     /**
      * Compact JSON from the web app (see app/remind.js there):
      * {v, u: app url, sd: last day counted in the streak (today if done) or null, s: streak, fz: freezes, b: best,
-     *  r: {on, t: "20:30"}, ex: [{n, d}], days: {"yyyy-mm-dd": {t: ["复习","听第 3 集",...], m: 17}}, ask: 1 on manual connect}
+     *  hd: a day whose first part is done and whose second part is still open: it counts, but something is left,
+     *  r: {on, t: "20:30"}, ex: [{n, d}], days: {"yyyy-mm-dd": {t: ["复习","听第 3 集",...], m: 30, l: 1 if only what is left}}, ask: 1 on manual connect}
      */
     static final class Payload {
         String url = DEFAULT_URL;
-        String streakDate;
+        String streakDate, halfDate;
         int streak, freezes, best;
         boolean remindOn = true;
         String remindTime = DEFAULT_TIME;
@@ -118,6 +119,8 @@ final class Core {
             if (u.startsWith("https://")) p.url = u.endsWith("/") ? u : u + "/";
             String sd = o.isNull("sd") ? null : o.optString("sd", null);
             p.streakDate = isDate(sd) ? sd : null;
+            String hd = o.isNull("hd") ? null : o.optString("hd", null);
+            p.halfDate = isDate(hd) ? hd : null;
             p.streak = Math.max(0, o.optInt("s", 0));
             p.freezes = Math.max(0, o.optInt("fz", 0));
             p.best = Math.max(0, o.optInt("b", 0));
@@ -144,17 +147,19 @@ final class Core {
     static final class View {
         boolean linked;
         boolean done;          // today's line is finished
+        boolean half;          // the part on the way is done, the part at a table is not: the day already counts
+        boolean left;          // some stops are done, the list holds the others
         boolean examDay;       // the exam is today
         int streak;            // streak as it stands today
-        boolean atRisk;        // streak > 0 and not done yet today
+        boolean atRisk;        // streak > 0 and today does not count yet
         final List<String> stops = new ArrayList<String>();   // today's stops, empty if unknown
         int mins;
         String examName;
         int examDays = -1;
-        String lead;           // "今天 4 站，17 分钟"
+        String lead;           // "今天 5 站，30 分钟"
         String sub;            // "已连续 12 天，离 B2 First 还有 218 天"
-        String leadShort;      // the same for the 2x2 widget: "今天 4 站"
-        String subShort;       // "17 分钟"
+        String leadShort;      // the same for the 2x2 widget: "今天 5 站"
+        String subShort;       // "30 分钟"
         String streakLine;     // "已连续 12 天", or null
         String examShort;      // "离 B2 还有 218 天", or null
 
@@ -167,11 +172,14 @@ final class Core {
     /** Streak today, using the same rules as the web app (missed days are covered by freezes one by one). */
     static int[] streakNow(Payload p, String today, String manualDone) {
         boolean manual = today.equals(manualDone);
-        if (p == null || p.streakDate == null) return new int[]{manual ? 1 : 0, manual ? 1 : 0};
-        int gap = diffDays(p.streakDate, today);
-        if (gap <= 0) return new int[]{p.streak, 1};
+        String last = p == null ? null : p.streakDate;
+        int streak = p == null ? 0 : p.streak;
+        if (p != null && p.halfDate != null && diffDays(p.halfDate, today) > 0) { last = p.halfDate; streak++; }   // that day is over, and it counts
+        if (last == null) return new int[]{manual ? 1 : 0, manual ? 1 : 0};
+        int gap = diffDays(last, today);
+        if (gap <= 0) return new int[]{streak, 1};
         boolean alive = gap - 1 <= p.freezes;   // gap-1 days missed between the streak date and today
-        int base = alive ? p.streak : 0;
+        int base = alive ? streak : 0;
         if (manual) return new int[]{base + 1, 1};
         return new int[]{base, 0};
     }
@@ -182,13 +190,15 @@ final class Core {
         int[] s = streakNow(p, today, manualDone);
         v.streak = s[0];
         v.done = s[1] == 1;
-        v.atRisk = !v.done && v.streak > 0;
+        v.half = p != null && !v.done && today.equals(p.halfDate);
+        v.atRisk = !v.done && !v.half && v.streak > 0;
         if (p != null) {
             JSONObject d = p.days.optJSONObject(today);
             if (d != null) {
                 JSONArray t = d.optJSONArray("t");
                 if (t != null) for (int i = 0; i < t.length(); i++) if (t.optString(i).length() > 0) v.stops.add(t.optString(i));
                 v.mins = Math.max(0, d.optInt("m", 0));
+                v.left = !v.done && d.optInt("l", 0) == 1;
             }
             for (String[] e : p.exams) {
                 int n = diffDays(today, e[1]);
@@ -219,20 +229,22 @@ final class Core {
             v.lead = v.leadShort = "今天到站了";
             v.subShort = "明天见";
         } else if (n > 0) {
-            v.leadShort = "今天 " + n + " 站";
+            v.leadShort = (v.left ? "还有 " : "今天 ") + n + " 站";
             v.subShort = v.mins > 0 ? v.mins + " 分钟" : v.stopNames();
             v.lead = v.leadShort + (v.mins > 0 ? "，" + v.mins + " 分钟" : "");
         } else {                                   // more than two weeks without opening the web app
-            v.lead = "今天的 20 分钟";
-            v.leadShort = "今天还没学";
-            v.subShort = "20 分钟就够";
+            v.lead = v.leadShort = "今天还没学";
+            v.subShort = "大约 30 分钟";
         }
     }
 
     /** Duolingo-style reminder text; picks a variant per day so it does not repeat word for word. */
     static String[] reminder(View v, String today) {
         int pick = (int) (epochDay(today) % 3);
-        String line = v.stops.isEmpty() || v.examDay ? "20 分钟就够，现在开始也来得及。" : "今天 " + v.stops.size() + " 站：" + v.stopNames() + (v.mins > 0 ? "，约 " + v.mins + " 分钟" : "") + "。";
+        String about = v.mins > 0 ? "，约 " + v.mins + " 分钟" : "";
+        if (v.half && !v.stops.isEmpty()) return new String[]{v.mins > 0 ? "今天还剩 " + v.mins + " 分钟" : "今天还剩一段", "还有" + v.stopNames() + "。没空的话，路上那段已经算一天了。"};
+        if (v.left && !v.stops.isEmpty()) return new String[]{"今天的线路走到一半了", "还有 " + v.stops.size() + " 站：" + v.stopNames() + about + "。"};
+        String line = v.stops.isEmpty() || v.examDay ? "只复习 5 分钟也算一天，现在开始来得及。" : "今天 " + v.stops.size() + " 站：" + v.stopNames() + about + "。";
         if (v.examName != null && v.examDays > 0 && v.examDays <= 60 && pick == 0) return new String[]{"离 " + v.examName + " 还有 " + v.examDays + " 天", line};
         if (v.streak > 0) return pick == 1 ? new String[]{"已经连续 " + v.streak + " 天了", "今天还没学。不想看屏幕的话，只用耳朵听也算。"} : new String[]{"连续 " + v.streak + " 天了，今天还没学", line};
         return pick == 1 ? new String[]{"有短语该复习了", "隔得越久，忘得越多。只复习 5 分钟，也算走完今天。"} : new String[]{"今天还没学英语", line};

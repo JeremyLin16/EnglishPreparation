@@ -9,7 +9,9 @@ import java.io.*;
 @Config(sdk = 35)
 public class RenderTest {
     static final String OUT = System.getProperty("shots");
-    static final String DAYS = "\"days\":{\"%s\":{\"t\":[\"复习\",\"听第 3 集\",\"精听\",\"练习\"],\"m\":17}}";
+    static final String DAYS = "\"days\":{\"%s\":{\"t\":[\"复习\",\"听第 3 集\",\"精听\",\"练习\",\"写作\"],\"m\":30}}";
+    /** the part on the way is done, ten minutes at a table are left */
+    static String half(String today, int streak) { return payload(today, false, streak).replaceAll("\\{\"t\":.*?\\}", "{\"t\":[\"写作\"],\"m\":10,\"l\":1}").replace("\"fz\"", "\"hd\":\"" + today + "\",\"fz\""); }
     static String payload(String today, boolean done, int streak) { return "{\"v\":1,\"u\":\"https://jeremylin16.github.io/EnglishPreparation/\",\"sd\":" + (streak == 0 ? "null" : "\"" + (done ? today : Core.addDays(today, -1)) + "\"") + ",\"s\":" + streak + ",\"fz\":1,\"b\":12,\"r\":{\"on\":true,\"t\":\"20:30\"},\"ex\":[{\"n\":\"B2 First\",\"d\":\"" + Core.addDays(today, 218) + "\"}]," + String.format(DAYS, today) + ",\"ask\":0}"; }
     static void sync(String json) { Robolectric.buildActivity(SyncActivity.class, new Intent(Intent.ACTION_VIEW, Uri.parse("englishdaily://sync?d=" + Uri.encode(json)))).setup(); }
     static void shot(Context c, View v, int w, int h, String name) throws Exception {

@@ -10,7 +10,7 @@ English Daily 网页 App 的原生伴侣 App：桌面小组件 + 准时的每日
 intent://sync?d=<JSON>#Intent;scheme=englishdaily;package=app.englishdaily.companion;S.browser_fallback_url=…;end
 ```
 
-`SyncActivity` 是透明的，收到后保存数据、刷新小组件和闹钟，然后马上关闭。JSON 的格式见 `Core.Payload`，网页那边的代码在 `../app/remind.js`。里面带着之后 14 天的线路，所以几天不同步也不影响显示。如果手机上没装小组件 App，Chrome 会打开 `?go=widget&missing=1`，网页 App 会提示先安装。
+`SyncActivity` 是透明的，收到后保存数据、刷新小组件和闹钟，然后马上关闭。JSON 的格式见 `Core.Payload`，网页那边的代码在 `../app/remind.js`。里面带着之后 14 天的线路，所以几天不同步也不影响显示。走完路上那段、还剩坐下来那段时，`hd` 写着这一天：小组件显示还剩几站，晚上提醒一次，但不会说「今天还没学」。2.1 以前的版本不认识这个字段，网页 App 会直接告诉它今天已经完成。如果手机上没装小组件 App，Chrome 会打开 `?go=widget&missing=1`，网页 App 会提示先安装。
 
 反过来，从小组件打开网页 App 用的是普通链接：`?go=today`、`?go=ears`、`?go=podcasts` 或 `?go=library`，再带上 `w=<版本号>`。网页 App 靠这个数字判断要不要提示下载新版。
 
@@ -54,7 +54,7 @@ ANDROID_ALL=$PWD/android-all-15-robolectric-12650502.jar ./build.sh ../downloads
 ANDROID_ALL=$PWD/android-all-15-robolectric-12650502.jar test/run-tests.sh
 ```
 
-- `CoreTest`：75 项逻辑检查，包括日期（含夏令时、闰年）、连续天数和保护卡、考试倒计时、两次提醒的时间和文案、数据解析。
+- `CoreTest`：94 项逻辑检查，包括日期（含夏令时、闰年）、连续天数和保护卡、只走完一段的日子、考试倒计时、两次提醒的时间和文案、数据解析。
 - `check_android.py`：小组件布局只能用 RemoteViews 允许的控件；代码里用到的每个 view id 都要在对应布局里存在，否则桌面上会显示「无法加载小组件」；所有资源引用都要存在。
 
 ```bash

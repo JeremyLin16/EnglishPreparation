@@ -7,6 +7,7 @@
      Wed      grammar          one topic → an old episode → questions                    | one speaking part of the exam, every answer twice
      Sat      exam task        a reading paper or all four speaking parts → dictation → an old episode → questions
      Sun      real English     a podcast or an article of your choice → tell it three times → an old episode → questions
+   Once the drama is over (in May), Monday and Thursday bring a podcast or an article instead, Tuesday and Friday shadow an old episode.
    The number of mixed questions is what fills a day up to 30 minutes. The very first day always starts the drama. Light weeks bring nothing new;
    the test week and the Saturdays before an exam have one long paper instead. */
 import { S, save, set, day, reward, dayOk } from './store.js';
@@ -68,7 +69,7 @@ const replay = at => at.stage === 1 ? at.ep : heard(at)[0] || 1;
 const easy = at => at.stage === 0 && at.ep <= C.story.length && heard(at).length < 4 ? { ep: at.ep, hear: 'listen' } : { ep: replay(at), hear: 'again' };
 /* the stops of a day, in one or two parts */
 const LINES = {
-  new: () => [['recall', 'listen', 'study', 'mix'], ['write']], pod: () => [['recall', 'real', 'again', 'mix'], ['write']],
+  new: () => [['recall', 'listen', 'study', 'mix'], ['write']], pod: () => [['recall', 'real', 'mix'], ['write']],
   second: d => [['recall', main(d), 'mix'], ['shadow', 'say']], back: d => LINES.second(d), grammar: () => [['recall', 'grammar', 'again', 'mix'], ['speak']],
   task: d => [['recall', week(d) % 2 ? 'read' : 'oral', 'dict', 'again', 'mix']], real: () => [['recall', 'real', 'retell', 'again', 'mix']], keep: () => LINES.real(),
   light: (d, p) => [['recall', p.hear, 'real', 'mix']], check: d => [CHECK[weekday(d)]], mock: (d, p) => [[p.mock === 'timed' ? 'timed' : 'mock']], exam: () => [['exam']],
@@ -135,7 +136,7 @@ function stop(kind, p, d) {
     case 'dict': s.desc = '听 8 句，写出缺的词'; s.mins = 5; break;
     case 'write': s.desc = p.write === 2 ? '写完上次那篇，再对照范文改' : `${GENRES[p.genre]}，先列提纲，写前半篇`; s.mins = 10; break;
     case 'speak': s.desc = `口语 Part ${p.part}，每题说两遍`; s.mins = 10; break;
-    case 'real': s.desc = '选一集播客，或者读一篇文章'; s.mins = p.type === 'light' ? 15 : 12; break;
+    case 'real': s.desc = '选一集播客，或者读一篇文章'; s.mins = { light: 15, pod: 10 }[p.type] || 12; break;
     case 'retell': s.desc = '把刚才的内容讲三遍，一遍比一遍快'; s.mins = 4; break;
     case 'placement': s.desc = '30 题，看看这几个月进步了多少'; s.mins = 15; break;
     case 'mock': s.mins = p.lv === 'C1' ? 50 : 45; s.desc = `Reading and Use of English，限时 ${s.mins} 分钟`; break;
@@ -198,10 +199,10 @@ export function ahead(n = 14) {
 export function weekView(d = today()) { const m = monday(d), t = today(); return Array.from({ length: 7 }, (_, i) => { const x = addDays(m, i), r = S.days[x]; return { d: x, wd: (i + 1) % 7, today: x === t, done: !!(r && r.done), frozen: !!(r && r.frozen), part: !!(r && !r.done && r.stops && Object.keys(r.stops).length), sec: r ? r.sec || 0 : 0, light: !!light(x), future: x > t }; }); }
 
 /* four strands over the last 7 days (Nation, 2007). A course where you meet people gives each a quarter; this one has you alone with a phone and an exam
-   ahead, so study gets more and repetition less. `AIM` is what the line itself adds up to over a normal week, in per cent */
+   ahead, so study gets about half. `AIM` is what the line itself adds up to over a normal week, in per cent */
 export const STRANDS = { in: '听和读', out: '说和写', lang: '短语和语法', flu: '跟读和重听' };
 export function strands(days = 7) { const t = today(), o = { in: 0, out: 0, lang: 0, flu: 0 }; for (let i = 0; i < days; i++) { const r = S.days[addDays(t, -i)]; if (r && r.strands) for (const k in o) o[k] += r.strands[k] || 0; } return o; }
-export const AIM = { in: 30, out: 22, lang: 35, flu: 13 };
+export const AIM = { in: 22, out: 19, lang: 48, flu: 11 };
 export function weakest() { const s = strands(), tot = Object.values(s).reduce((a, b) => a + b, 0); if (tot < 600) return 'out'; return Object.keys(s).sort((a, b) => s[a] / AIM[a] - s[b] / AIM[b])[0]; }
 export const hours = () => Object.values(S.days).reduce((a, r) => a + (r.sec || 0), 0) / 3600;
 export { episodeCards, dayOk, md };

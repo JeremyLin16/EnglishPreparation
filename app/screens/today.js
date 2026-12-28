@@ -4,7 +4,7 @@ import { today, diffDays, WD } from '../dates.js';
 import { plan, stops, link, complete, enough, setMode, length, light, nextExam, weekView, weakest, ahead } from '../route.js';
 import { episode } from '../content.js';
 import { dueCount } from '../mix.js';
-import { widget } from '../remind.js';
+import { widget, willRemind } from '../remind.js';
 import { sum } from '../util.js';
 import { suggest, ready, SHOWS } from '../podcasts.js';
 import { stats } from '../cards.js';
@@ -70,13 +70,13 @@ function Shorter({ close }) {
     <${Row} icon="line" a=${road ? '继续走完' : '完整线路'} b=${road ? names(rest.filter(s => !s.done)) : `${list.length} 站`} v=${`${mins(list.filter(s => !s.done))} 分钟`} onClick=${() => close()} />
     ${road ? html`<${Row} icon="check" a="今天就到这里" b=${`${names(rest.filter(s => !s.done))}留到下次`} onClick=${() => close(() => { if (enough()) sheet(Arrived, { title: '今天到站了', onClose: () => widget.auto() }); })} />`
       : html`${rest.length > 0 && html`<${Row} icon="phones" a="只走路上这段" b=${`${names(rest)}今天不做`} v=${`${length('road')} 分钟`} onClick=${() => pick('road')} />`}
-    <${Row} icon="clock" a="短线" b=${p.type === 'new' ? (p.half ? '复习，再精听上次那集' : '复习，再听新的一集') : p.type === 'second' ? '复习，再跟读' : '复习，再听一遍旧的'} v=${`${length('ten')} 分钟`} onClick=${() => pick('ten')} />
+    <${Row} icon="clock" a="短线" b=${p.type === 'new' || p.hear === 'listen' ? (p.half ? '复习，再精听上次那集' : '复习，再听新的一集') : p.type === 'second' ? '复习，再跟读' : '复习，再听一遍旧的'} v=${`${length('ten')} 分钟`} onClick=${() => pick('ten')} />
     <${Row} icon="layers" a="只复习" b="只看到期的短语" v=${`${length('five')} 分钟`} onClick=${() => pick('five', '/recall?stop=recall')} />`}</div>`;
 }
 /* the way there is done; the ten minutes that need a table are left */
 function Halfway({ close }) {
   const left = stops().filter(s => !s.done), next = nextStop(), r = S.settings.remind;
-  return html`<p>还剩${names(left)}，约 ${mins(left)} 分钟。这一段要${left.some(s => s.kind === 'write') ? '打字' : left.some(s => ['shadow', 'say', 'speak'].includes(s.kind)) ? '开口' : '看屏幕'}，坐下来再做。</p><p class="quiet" style="margin-top:8px">今天要是没空，路上这段也算一天。${r.on ? `没做完的话，${r.time} 会提醒你。` : ''}</p>
+  return html`<p>还剩${names(left)}，约 ${mins(left)} 分钟。这一段要${left.some(s => s.kind === 'write') ? '打字' : left.some(s => ['shadow', 'say', 'speak'].includes(s.kind)) ? '开口' : '看屏幕'}，坐下来再做。</p><p class="quiet" style="margin-top:8px">今天要是没空，路上这段也算一天。${willRemind() ? `没做完的话，${r.time} 会提醒你。` : ''}</p>
     <div class="stack" style="margin-top:22px"><${Btn} onClick=${() => close(() => go(next.to))}>现在接着做</${Btn}><button class="btn plain" onClick=${() => close(() => widget.auto())}>晚点再做</button></div>`;
 }
 function Arrived({ close }) {

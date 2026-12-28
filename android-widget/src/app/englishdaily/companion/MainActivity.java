@@ -76,7 +76,7 @@ public class MainActivity extends Activity {
 
         boolean on = Store.remindOn(this);
         int[] t = Core.hm(Store.remindTime(this)), late = Core.lateAt(t[0], t[1]);
-        text(R.id.remind, on ? "每天 " + Store.remindTime(this) + "，当天还没学才提醒。" + (late != null ? String.format(java.util.Locale.US, "连续学习的日子，%02d:%02d 再提醒一次。", late[0], late[1]) : "") : "提醒关着。在 English Daily 的设置里可以打开。");
+        text(R.id.remind, on ? "每天 " + Store.remindTime(this) + "，当天没学完才提醒。" + (late != null ? String.format(java.util.Locale.US, "连续学习的日子，%02d:%02d 再提醒一次。", late[0], late[1]) : "") : "提醒关着。在 English Daily 的设置里可以打开。");
         boolean allowed = Notify.allowed(this);
         Button notif = findViewById(R.id.notif);
         notif.setText(allowed ? "通知已经允许" : "允许通知");

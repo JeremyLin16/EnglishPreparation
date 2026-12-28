@@ -2,7 +2,7 @@
 Usage: python3 -I tools/build_dict.py <ecdict.csv>  → data/dict.json   {word: [phonetic, Chinese gloss]} + irregular forms"""
 import csv, json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent; D = ROOT / 'data'; csv.field_size_limit(10 ** 9)
-text = ' '.join((D / f).read_text(encoding='utf8') for f in ('story.json', 'cards.json', 'grammar.json', 'uoe.json', 'reading.json', 'writing.json', 'speaking.json', 'tests.json', 'lists.json'))
+text = ' '.join((D / f).read_text(encoding='utf8') for f in ('story.json', 'cards.json', 'grammar.json', 'uoe.json', 'reading.json', 'writing.json', 'speaking.json', 'tests.json', 'lists.json', 'listening.json'))
 used = {w.lower() for w in re.findall(r"[A-Za-z][a-z]+(?:'[a-z]+)?", text.replace('’', "'"))}
 rows, forms = {}, {}
 for r in csv.DictReader(open(sys.argv[1], encoding='utf8')):

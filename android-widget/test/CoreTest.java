@@ -27,6 +27,7 @@ public final class CoreTest {
         dates();
         streaks();
         views();
+        halfDays();
         reminders();
         parsing();
         times();
@@ -96,7 +97,7 @@ public final class CoreTest {
         eq("done", "今天到站了", v.lead); eq("done counts today", "已连续 3 天", v.streakLine);
         v = Core.view(p, "2026-12-08", null);
         ok("no schedule for the day", v.stops.isEmpty());
-        eq("lead without a schedule", "今天的 20 分钟", v.lead); eq("no streak", null, v.streakLine); eq("sub without a streak", "离 B2 First 还有 233 天", v.sub);
+        eq("lead without a schedule", "今天还没学", v.lead); eq("sub without a schedule, 2x2", "大约 30 分钟", v.subShort); eq("no streak", null, v.streakLine); eq("sub without a streak", "离 B2 First 还有 233 天", v.sub);
         eq("streak broken after a missed day", 0, v.streak);
         v = Core.view(p, "2027-07-29", null);
         eq("exam day", "今天考 B2 First", v.lead); ok("exam day flag", v.examDay);
@@ -108,6 +109,27 @@ public final class CoreTest {
         v = Core.view(null, "2026-12-07", null);
         ok("unlinked view", !v.linked && v.stops.isEmpty() && v.examShort == null); eq("unlinked lead", "还没连接", v.lead);
         eq("short name", "跟读", Core.shortName("跟读第 12 集")); eq("short name keeps the rest", "听第 12 集", Core.shortName("听第 12 集"));
+    }
+
+    /** Ten minutes at a table are left: the day counts already, the widget shows what is open, and nobody says "you have not studied". */
+    static void halfDays() {
+        Core.Payload p = payload("{\"sd\":\"2027-01-10\",\"s\":6,\"fz\":0,\"hd\":\"2027-01-11\",\"days\":{\"2027-01-11\":{\"t\":[\"写作\"],\"m\":10,\"l\":1},\"2027-01-12\":{\"t\":[\"复习\",\"阅读\"],\"m\":30}}}");
+        Core.View v = Core.view(p, "2027-01-11", null);
+        ok("half", v.half && !v.done && !v.atRisk); eq("half keeps the streak", 6, v.streak);
+        eq("half lead", "还有 1 站，10 分钟", v.lead); eq("half lead, 2x2", "还有 1 站", v.leadShort);
+        String[] r = Core.reminder(v, "2027-01-11");
+        eq("half title", "今天还剩 10 分钟", r[0]); eq("half body", "还有写作。没空的话，路上那段已经算一天了。", r[1]);
+        v = Core.view(p, "2027-01-12", null);
+        eq("the half day counted", 7, v.streak); ok("the next day is open", !v.half && !v.done && v.atRisk); eq("the next day in full", "今天 2 站，30 分钟", v.lead);
+        eq("a missed day after a half day", 0, Core.view(p, "2027-01-13", null).streak);
+        v = Core.view(p, "2027-01-11", "2027-01-11");
+        eq("half, then marked as done", 7, v.streak); ok("marked as done", v.done && !v.half && !v.left);
+        p = payload("{\"s\":0,\"hd\":\"2027-01-11\"}");
+        eq("first day ever, half", 0, Core.view(p, "2027-01-11", null).streak); eq("it counts the day after", 1, Core.view(p, "2027-01-12", null).streak);
+        p = payload("{\"sd\":\"2027-01-10\",\"s\":6,\"days\":{\"2027-01-11\":{\"t\":[\"精听\",\"练习\",\"写作\"],\"m\":19,\"l\":1}}}");
+        v = Core.view(p, "2027-01-11", null); r = Core.reminder(v, "2027-01-11");
+        ok("part of the way is still at risk", v.left && !v.half && v.atRisk); eq("left lead", "还有 3 站，19 分钟", v.lead); eq("left title", "今天的线路走到一半了", r[0]);
+        eq("bad half date", null, payload("{\"hd\":\"soon\"}").halfDate);
     }
 
     static void reminders() {

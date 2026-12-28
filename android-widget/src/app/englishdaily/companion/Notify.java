@@ -11,7 +11,7 @@ import android.content.pm.PackageManager;
 import android.graphics.drawable.Icon;
 import android.os.Build;
 
-/** The daily "you haven't studied yet" notification. */
+/** The daily notification for a line that is not finished yet. */
 final class Notify {
     private Notify() {}
 
@@ -22,7 +22,7 @@ final class Notify {
         NotificationManager nm = c.getSystemService(NotificationManager.class);
         if (nm.getNotificationChannel(CHANNEL) != null) return;
         NotificationChannel ch = new NotificationChannel(CHANNEL, "每日学习提醒", NotificationManager.IMPORTANCE_HIGH);
-        ch.setDescription("当天还没学英语时提醒你");
+        ch.setDescription("当天没学完英语时提醒你");
         nm.createNotificationChannel(ch);
     }
 

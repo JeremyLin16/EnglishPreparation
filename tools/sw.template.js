@@ -41,8 +41,8 @@ async function remind() {
   const [h, m] = String(r.time || '20:30').split(':').map(Number); if (now.getHours() * 60 + now.getMinutes() < h * 60 + m || (await kv('notified')) === t) return;
   if ((await self.clients.matchAll({ type: 'window', includeUncontrolled: true })).some(c => c.visibilityState === 'visible')) return;
   const y = key(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1)), n = r.lastDone === y ? r.streak || 0 : 0, left = r.exam && r.exam.date ? Math.round((new Date(r.exam.date + 'T00:00') - new Date(t + 'T00:00')) / 864e5) : null;
-  const title = left > 0 && left <= 60 ? `离 ${r.exam.name} 还有 ${left} 天` : n > 0 ? `连续 ${n} 天了，今天还没学` : '今天还没学英语';
-  await self.registration.showNotification(title, { body: '今天的线路还没走完，先做第一站，几分钟就好。', icon: 'icons/icon-192.png', badge: 'icons/badge-96.png', tag: 'daily-reminder', renotify: true, data: { url: './?go=today' } });
+  const own = r.now && r.now.d === t ? r.now : null, title = own ? own.title : left > 0 && left <= 60 ? `离 ${r.exam.name} 还有 ${left} 天` : n > 0 ? `连续 ${n} 天了，今天还没学` : '今天还没学英语';      // `now`: the app was open today and knows what is left
+  await self.registration.showNotification(title, { body: own ? own.body : '今天的线路还没走完，先做第一站，几分钟就好。', icon: 'icons/icon-192.png', badge: 'icons/badge-96.png', tag: 'daily-reminder', renotify: true, data: { url: './?go=today' } });
   await kv('notified', t);
 }
 self.addEventListener('periodicsync', e => { if (e.tag === 'daily-reminder') e.waitUntil(remind().catch(() => {})); });

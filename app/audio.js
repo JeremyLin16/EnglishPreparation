@@ -34,7 +34,7 @@ export async function downloadAll(list) {
   const q = list.slice(); const run = async () => { while (q.length && !dl.stop) { const p = q.shift(); try { await download(p); } catch (e) { dl.error = navigator.onLine ? '有文件没下载成功' : '没有网络'; dl.stop = true; break; } dl.done++; tick(); } };
   await Promise.all([run(), run()]); dl.busy = false; tick();
 }
-/* on Wi-Fi everything is stored once (about 30 MB); on mobile data only what the next two days need */
+/* on Wi-Fi everything is stored once (about 64 MB); on mobile data only what the next two days need */
 export async function prefetch(soon) {
   if (S.settings.offline === false || !navigator.onLine || dl.busy) return; const c = navigator.connection; if (!c || c.saveData) return;
   const free = c.type ? c.type === 'wifi' || c.type === 'ethernet' : c.effectiveType === '4g' && !/Android/i.test(navigator.userAgent), have = await saved(), need = p => !have.has(p) && C.sizes[p];

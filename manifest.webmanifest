@@ -2,7 +2,7 @@
   "id": "english-daily",
   "name": "English Daily",
   "short_name": "English Daily",
-  "description": "每天一条线，用通勤的 20 分钟学英语，考过 B2 First 和 C1 Advanced。",
+  "description": "每天一条线，30 分钟学英语，考过 B2 First 和 C1 Advanced。",
   "lang": "zh-CN",
   "dir": "ltr",
   "start_url": "./?source=pwa",
