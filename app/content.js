@@ -7,6 +7,7 @@ export const FRAME = 0.024;                       // one MP3 frame = 24 ms = 120
 export const C = { story: [], cards: new Map(), cues: {}, quiet: ['cue', 20], sizes: {}, vers: {}, lists: null };
 
 export const DECKS = [
+  { id: 'x', name: '文章和听力里的短语', desc: '做完一篇阅读或听力，它的短语就会进复习', text: true },
   { id: 'topic', name: '话题词汇', desc: '教育、工作、环境、科技、健康、旅行、媒体、金钱、人际' },
   { id: 'phrasal', name: '短语动词', desc: 'B2 高频，Use of English 常考' },
   { id: 'colloc', name: '固定搭配', desc: 'make、do、take，形容词加名词，副词加形容词' },
@@ -20,7 +21,7 @@ export const DECKS = [
 const KIND = id => id.split(':')[0];
 function expand(o) {
   const deck = KIND(o.i), ep = /^s\d\d$/.test(deck);
-  return { id: o.i, deck, kind: deck === 'wfam' ? 'form' : 'phrase', term: o.t, pos: o.p || '', zh: o.z, ex: o.x, exzh: o.y, lv: o.l, spans: o.s, audio: { term: o.a[0], ex: o.a[1], zh: o.a[2] }, topic: o.o || '', ep: ep ? o.e : null };
+  return { id: o.i, deck, kind: deck === 'wfam' ? 'form' : 'phrase', term: o.t, pos: o.p || '', zh: o.z, ex: o.x, exzh: o.y, lv: o.l, spans: o.s, audio: o.a ? { term: o.a[0], ex: o.a[1], zh: o.a[2] } : null, topic: o.o || '', ep: ep ? o.e : null, from: o.f || null };
 }
 export function init(story, cards) {
   C.story = story.map((e, i) => ({ ...e, n: i + 1, dur: e.frames * FRAME }));
@@ -36,6 +37,10 @@ export async function boot() {
 }
 export const episode = n => C.story[n - 1] || null;
 export const episodeCards = n => Array.from({ length: 8 }, (_, i) => `s${String(n).padStart(2, '0')}:${i}`).filter(id => C.cards.has(id));
+
+/* phrases of the texts you have done, oldest text first: they are new cards for the next days */
+export const phrasesOf = id => [...C.cards.values()].filter(c => c.from === id).map(c => c.id);
+export function textCards() { const at = id => (S.readDone[id] && S.readDone[id].at) || ''; return [...C.cards.values()].filter(c => c.from && S.readDone[c.from]).sort((a, b) => at(a.from).localeCompare(at(b.from))).map(c => c.id); }
 
 /* any card id → card */
 export function card(id) {

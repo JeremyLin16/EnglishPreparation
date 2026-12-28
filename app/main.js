@@ -11,7 +11,8 @@ import { Listen, Study, Shadow, Again, Say, StoryPage } from './screens/episode.
 import { Mix, Mistakes, Part, Uoe, Cloze, Grammar, GrammarList, Dictation } from './screens/practice.js';
 import { Ears, Arrive } from './screens/ears.js';
 import { Write, WritingList, Essays, Speak, Oral, Retell, SpeakingList, Says, Tapes } from './screens/output.js';
-import { Read, ReadingList, News, Article } from './screens/reading.js';
+import { Read, ReadingList, News, Papers, Article } from './screens/reading.js';
+import { Lis, ListeningList } from './screens/listening.js';
 import { Placement, Mock, Tests, Choose, ExamDay, Guide } from './screens/exam.js';
 import { Pods, Pod, Play, Real } from './screens/pods.js';
 import { Lib, Deck, Search, Links } from './screens/library.js';
@@ -19,9 +20,11 @@ import { Me } from './screens/progress.js';
 import { Settings, Remind, Widget, Install, Method, About } from './screens/settings.js';
 
 /* path → screen. Screens in SOLO take the whole display: no tab bar, no mini player */
-const SOLO = { '/recall': Recall, '/listen/:n': Listen, '/study/:n': Study, '/shadow/:n': Shadow, '/again/:n': Again, '/say/:n': Say, '/mix': Mix, '/mistakes': Mistakes, '/part/:kind': Part, '/cloze/:id': Cloze, '/grammar/:id': Grammar, '/dictation': Dictation, '/ears': Ears, '/arrive': Arrive, '/write/:pid': Write, '/speak/:part': Speak, '/oral': Oral, '/retell': Retell, '/read/:id': Read, '/article/:src': Article, '/placement': Placement, '/mock/:id': Mock, '/choose': Choose, '/examday': ExamDay, '/play': Play };
-const PAGES = { '/': Today, '/lib': Lib, '/me': Me, '/story': StoryPage, '/grammar': GrammarList, '/uoe/:kind': Uoe, '/deck/:id': Deck, '/search': Search, '/links': Links, '/writing': WritingList, '/essays': Essays, '/speaking': SpeakingList, '/says': Says, '/tapes': Tapes, '/texts': ReadingList, '/news/:src': News, '/tests': Tests, '/guide': Guide, '/pods': Pods, '/pod/:id': Pod, '/real': Real, '/settings': Settings, '/settings/remind': Remind, '/settings/widget': Widget, '/settings/install': Install, '/settings/method': Method, '/settings/about': About };
+const SOLO = { '/recall': Recall, '/listen/:n': Listen, '/study/:n': Study, '/shadow/:n': Shadow, '/again/:n': Again, '/say/:n': Say, '/mix': Mix, '/mistakes': Mistakes, '/part/:kind': Part, '/cloze/:id': Cloze, '/grammar/:id': Grammar, '/dictation': Dictation, '/ears': Ears, '/arrive': Arrive, '/write/:pid': Write, '/speak/:part': Speak, '/oral': Oral, '/retell': Retell, '/read/:id': Read, '/lis/:id': Lis, '/article/:src': Article, '/placement': Placement, '/mock/:id': Mock, '/choose': Choose, '/examday': ExamDay, '/play': Play };
+const PAGES = { '/': Today, '/lib': Lib, '/me': Me, '/story': StoryPage, '/grammar': GrammarList, '/uoe/:kind': Uoe, '/deck/:id': Deck, '/search': Search, '/links': Links, '/writing': WritingList, '/essays': Essays, '/speaking': SpeakingList, '/says': Says, '/tapes': Tapes, '/texts': ReadingList, '/listening': ListeningList, '/papers': Papers, '/news/:src': News, '/tests': Tests, '/guide': Guide, '/pods': Pods, '/pod/:id': Pod, '/real': Real, '/settings': Settings, '/settings/remind': Remind, '/settings/widget': Widget, '/settings/install': Install, '/settings/method': Method, '/settings/about': About };
 const ROUTES = [...Object.entries(SOLO).map(([p, C]) => [p, C, true]), ...Object.entries(PAGES).map(([p, C]) => [p, C, false])], MINE = /^\/(me|settings|essays|says|tapes|tests)/;
+/* pages that belong to today's line */
+const NOW = ['/', '/real', '/papers'];
 const TABS = [['/', 'line', '今天'], ['/lib', 'book', '教材'], ['/me', 'chart', '进度']];
 function match(path) { for (const [p, C, solo] of ROUTES) { const a = p.split('/'), b = path.split('/'); if (a.length !== b.length) continue; const o = {}; if (a.every((x, i) => x[0] === ':' ? (o[x.slice(1)] = decodeURIComponent(b[i]), true) : x === b[i])) return [C, o, solo]; } return null; }
 
@@ -35,7 +38,7 @@ function App() {
   useEffect(() => { nav.subs.add(f); if (nav.key !== seen.current) f(); return () => nav.subs.delete(f); }, []);   // a first screen may already have sent you elsewhere
   const [C, o, full] = match(nav.path) || [NoPage, {}, false], mini = player.item && !full;
   document.body.classList.toggle('mini-on', !!mini);
-  return html`<${C} key=${nav.key} ...${o} q=${nav.q} />${mini && html`<${Mini} />`}${!full && html`<nav class="tabs" aria-label="主导航">${TABS.map(([p, i, n]) => { const on = p === '/' ? nav.path === '/' || nav.path === '/real' : p === '/me' ? MINE.test(nav.path) : !['/', '/real'].includes(nav.path) && !MINE.test(nav.path); return html`<button class=${on ? 'on' : ''} aria-current=${on ? 'page' : undefined} onClick=${() => { buzz(6); tab(p); }}><${I} n=${i} />${n}</button>`; })}</nav>`}`;
+  return html`<${C} key=${nav.key} ...${o} q=${nav.q} />${mini && html`<${Mini} />`}${!full && html`<nav class="tabs" aria-label="主导航">${TABS.map(([p, i, n]) => { const on = p === '/' ? NOW.includes(nav.path) : p === '/me' ? MINE.test(nav.path) : !NOW.includes(nav.path) && !MINE.test(nav.path); return html`<button class=${on ? 'on' : ''} aria-current=${on ? 'page' : undefined} onClick=${() => { buzz(6); tab(p); }}><${I} n=${i} />${n}</button>`; })}</nav>`}`;
 }
 
 export async function start() {
@@ -48,7 +51,7 @@ export async function start() {
   const used = coverMissedDays(); app.textContent = ''; render(html`<${App} />`, app); render(html`<${Sheets} />`, document.getElementById('sheets'));
   if (used.length) setTimeout(() => toast(`保护卡帮你补上了 ${used.length} 天`), 900);
   if (missing) widget.unlink(); if (wv && S.settings.widget.v !== wv) { S.settings.widget.v = wv; save(); }
-  const line = !streak().done && !['exam', 'check'].includes(plan().type) ? '?stop=ears' : '';
+  const line = !streak().done && !['exam', 'check', 'mock'].includes(plan().type) ? '?stop=ears' : '';
   const where = { podcasts: '/pods', words: '/recall?stop=recall', listen: `/listen/${S.story.ep}`, library: '/lib', ears: '/ears' + line, widget: '/settings/widget' + (missing ? '?missing=1' : '') }[to]; if (where) go(where);
   let day = today(); document.addEventListener('visibilitychange', () => { if (document.hidden) return; if (today() !== day) { day = today(); coverMissedDays(); if (!sheetOpen()) set(); } schedule(); });
   schedule(); mirror(); if (S.settings.remind.on) periodic(true);

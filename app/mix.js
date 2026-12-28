@@ -68,7 +68,9 @@ export function answer(q, ok) {
 }
 
 export const accuracy = k => { const s = S.skill[k]; if (!s || !s.a) return null; const r = s.r && s.r.length >= 8 ? s.r : null; return r ? r.reduce((a, b) => a + b, 0) / r.length : s.o / s.a; };
-const pool = (kind, lv) => (B.uoe[kind] || []).map((x, i) => [x[0], `${kind}:${i}`]).filter(x => x[0] === lv).map(x => x[1]);
+/* single sentences, and the gaps of whole texts you did more than three weeks ago */
+const old = id => { const r = S.readDone[id]; return !!(r && r.at && diffDays(r.at, today()) > 21); };
+const pool = (kind, lv) => (B.uoe[kind] || []).map((x, i) => [x[0], `${kind}:${i}`]).concat(B.uoe.texts.filter(t => t.type === kind && old(t.id)).flatMap(t => t.gaps.map((_, i) => [t.lv, `t:${t.id}:${i}`]))).filter(x => x[0] === lv).map(x => x[1]);
 const topicKeys = ids => ids.flatMap(id => { const g = topic(id); return g ? g.ex.map((_, i) => `g:${id}:${i}`) : []; });
 /* never seen first, then the ones seen longest ago */
 const order = (keys, r) => shuffle(keys, r).sort((a, b) => (S.seen[a] ? String(S.seen[a]) : '').localeCompare(S.seen[b] ? String(S.seen[b]) : ''));
@@ -80,12 +82,13 @@ export function spread(keys) {
 }
 
 /* n questions: due mistakes, this week's grammar, an older grammar topic, and Use of English with the weakest part first */
-const kindOf = k => k.startsWith('g:') ? k.split(':').slice(0, 2).join(':') : k.split(':')[0];
-export function pick(n, { lv = 'B2', now = null, taught = [], seed = today() } = {}) {
+const kindOf = k => k.startsWith('g:') ? k.split(':').slice(0, 2).join(':') : k.startsWith('t:') ? (text(k.split(':')[1]) || {}).type : k.split(':')[0];
+export function pick(n, { lv = 'B2', now = null, taught = [], seed = today(), only = '' } = {}) {
   const r = rng('mix:' + seed), out = [], used = {}, add = k => { if (!k || out.includes(k) || out.length >= n) return; out.push(k); used[kindOf(k)] = (used[kindOf(k)] || 0) + 1; };
   const wrong = dueQuestions(), half = Math.ceil(n / 2); for (const max of [1, 2, 9]) wrong.forEach(k => { if (out.length < half && (used[kindOf(k)] || 0) < max) add(k); });
-  const old = shuffle(taught.filter(x => x !== now), r), uoe = shuffle(['mcc', 'oc', 'wf', 'kwt'], r).sort((a, b) => (accuracy(a) ?? 0.5) - (accuracy(b) ?? 0.5));
-  const lists = [now || old[0], uoe[0], uoe[1], old[now ? 0 : 1], uoe[2], uoe[3], old[2]].filter(Boolean).map(k => /^g\d/.test(k) ? { k: 'g:' + k, l: order(topicKeys([k]), r) } : { k, l: order(pool(k, lv), r) });
+  const past = shuffle(taught.filter(x => x !== now), r); if (only === 'g') { const l = past.map(k => order(topicKeys([k]), r)); for (let i = 0; out.length < n && i < 8; i++) l.forEach(x => add(x[i])); return spread(out); }
+  const uoe = shuffle(['mcc', 'oc', 'wf', 'kwt'], r).sort((a, b) => (accuracy(a) ?? 0.5) - (accuracy(b) ?? 0.5));
+  const lists = [now || past[0], uoe[0], uoe[1], past[now ? 0 : 1], uoe[2], uoe[3], past[2]].filter(Boolean).map(k => /^g\d/.test(k) ? { k: 'g:' + k, l: order(topicKeys([k]), r) } : { k, l: order(pool(k, lv), r) });
   while (out.length < n) { const next = lists.filter(x => x.l.length).sort((a, b) => (used[a.k] || 0) - (used[b.k] || 0))[0]; if (!next) break; add(next.l.shift()); }
   return spread(uniq(out));
 }

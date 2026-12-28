@@ -1,6 +1,6 @@
 /* short questions with instant feedback: mixed practice, grammar topics, single parts, old mistakes, dictation */
 import { html, useState, useEffect, useRef, useRedraw, useStrand, useStore, useData, Session, Page, Loading, I, Btn, Row, Seg, Bold, buzz, back, go, toast, useClip } from '../ui.js';
-import { S, set, save, answered } from '../store.js';
+import { S, set, save, answered, pace } from '../store.js';
 import { today } from '../dates.js';
 import { plan, taught, level } from '../route.js';
 import * as mix from '../mix.js';
@@ -17,10 +17,10 @@ export function useBanks() { const [d, err, retry] = useData('uoe', 'grammar', '
 const Stem = ({ q, v, open }) => String(q.stem).split(/_{3,}/).map((x, i) => html`${i ? html`<span class="blank" style=${`min-width:${open ? 'auto' : '3.5em'};color:var(--ink)`}>${open ? answerText(q) : v && q.type === 'type' ? v : '\u00a0'}</span>` : ''}${x}`);
 
 export function Quiz({ keys, onDone, title }) {
-  const [i, setI] = useState(0), [v, setV] = useState(null), [txt, setTxt] = useState(''), log = useRef([]), inp = useRef(), q = question(keys[i]), open = v != null, ok = open && right(q, v); useStrand('lang');
+  const [i, setI] = useState(0), [v, setV] = useState(null), [txt, setTxt] = useState(''), log = useRef([]), inp = useRef(), took = useRef({ sec: 0, at: Date.now() }).current, q = question(keys[i]), open = v != null, ok = open && right(q, v); useStrand('lang');
   useEffect(() => { if (q.type === 'type' && inp.current && matchMedia('(pointer: fine)').matches) inp.current.focus(); }, [i]);
   const check = x => { if (open) return; if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); setV(x); const r = right(q, x); log.current.push([q.key, r]); answer(q, r); buzz(r ? 10 : [8, 40, 8]); };
-  const next = () => { if (i + 1 < keys.length) { setI(i + 1); setV(null); setTxt(''); } else onDone(log.current.filter(x => x[1]).length, keys.length, log.current); };
+  const next = () => { took.sec += Math.min(120, (Date.now() - took.at) / 1000); took.at = Date.now(); if (i + 1 < keys.length) { setI(i + 1); setV(null); setTxt(''); } else { pace('q', took.sec, keys.length); onDone(log.current.filter(x => x[1]).length, keys.length, log.current); } };
   return html`<${Session} h="练习" at=${(i + (open ? 1 : 0)) / keys.length} label="题目进度" foot=${open ? html`<${Btn} onClick=${next}>${i + 1 < keys.length ? '下一题' : '完成'}</${Btn}>` : q.type === 'type' ? html`<div class="pair" style="grid-template-columns:auto 1fr"><button class="btn soft" onClick=${() => check('')}>不会</button><button class="btn" disabled=${!txt.trim()} onClick=${() => check(txt)}>检查</button></div>` : null}>
     <div class="q" key=${i} style="padding-top:12px"><p class="quiet small">${title || q.from}${q.instr ? `，${q.instr}` : ''}</p>
       ${q.first && html`<p class="first en">${q.first}</p>`}${q.word && html`<p class="word">${q.word}</p>`}${q.root && html`<p class="word">${q.root}</p>`}
@@ -33,7 +33,7 @@ const Wait = ({ err, retry }) => html`<${Session}><${Loading} err=${err} retry=$
 const Nothing = ({ h, p }) => html`<${Session} at=${1} foot=${html`<${Btn} onClick=${back}>返回</${Btn}>`}><div class="empty"><h1>${h}</h1><p class="quiet">${p}</p></div></${Session}>`;
 const leave = q => (ok, of) => { save(true); if (q.stop) finish(q.stop, { txt: `${of} 题对了 ${ok} 题` }); else { back(); toast(`${of} 题对了 ${ok} 题`); } };
 
-export function Mix({ q }) { const [ok, err, retry] = useBanks(), keys = useRef(null); if (!ok) return html`<${Wait} err=${err} retry=${retry} />`; const p = plan(); if (!keys.current) keys.current = mix.pick(q.n ? +q.n : 6, { lv: p.lv, now: p.gid, taught: taught(), seed: q.stop ? today() : Date.now() }); return html`<${Quiz} keys=${keys.current} onDone=${leave(q)} />`; }
+export function Mix({ q }) { const [ok, err, retry] = useBanks(), keys = useRef(null); if (!ok) return html`<${Wait} err=${err} retry=${retry} />`; const p = plan(); if (!keys.current) keys.current = mix.pick(q.n ? +q.n : 6, { lv: p.lv, now: p.gid, taught: taught(), seed: q.stop ? today() : Date.now(), only: q.only || '' }); return html`<${Quiz} keys=${keys.current} onDone=${leave(q)} />`; }
 export function Mistakes({ q }) { const [ok, err, retry] = useBanks(), keys = useRef(null); if (!ok) return html`<${Wait} err=${err} retry=${retry} />`; if (!keys.current) keys.current = (q.all ? mix.allMistakes() : mix.dueQuestions()).slice(0, 12); return keys.current.length ? html`<${Quiz} keys=${keys.current} onDone=${leave(q)} />` : html`<${Nothing} h="没有要重做的错题" p="答错的题会自动排到这里，隔几天再考你。" />`; }
 export function Part({ kind, q }) { const [ok, err, retry] = useBanks(), keys = useRef(null); if (!ok) return html`<${Wait} err=${err} retry=${retry} />`; if (!keys.current) keys.current = mix.partSet(kind, q.lv || level(), 8); return html`<${Quiz} keys=${keys.current} onDone=${leave(q)} />`; }
 

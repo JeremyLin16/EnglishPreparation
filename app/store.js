@@ -22,12 +22,15 @@ export function fresh() {
     seen: {},        // quiz items: last time answered
     skill: {},       // answers per exam skill: { a, o, r: [last 30 results] }
     freezes: 0,
+    text: null,      // the piece of writing you are in the middle of: { pid, lv, at, essay }
+    pace: { card: 9, fresh: 24, q: 40 },   // seconds you need for a review, a new phrase, a question; learned from use
+    plan30: today(),
   };
 }
 
 /* version 1 → 2 */
 export function convert(o) {
-  const n = fresh(), t = today();
+  const n = fresh(), t = today(); delete n.plan30;
   n.created = o.created || n.created; n.lastSeen = o.lastSeen || n.lastSeen; n.freezes = o.freezes || 0;
   const a = o.settings || {}, b = n.settings;
   for (const k of ['route', 'exams', 'light', 'commute', 'haptics', 'guardianKey', 'widget']) if (a[k] !== undefined) b[k] = clone(a[k]);
@@ -52,13 +55,22 @@ export function convert(o) {
   for (const k of ['essays', 'drafts', 'mocks', 'placement', 'readDone', 'seen']) if (o[k]) n[k] = clone(o[k]);
   for (const [k, v] of Object.entries((o.stats && o.stats.sk) || {})) n.skill[k] = { a: v.a || 0, o: v.o || 0, r: [] };
   n.from1 = t;
-  return n;
+  return to30(n);
+}
+/* 2.1 made every day a line of about 30 minutes. The first run ends the Christmas break that 2.0 had planned, and draws today's line again
+   unless today is finished; a finished day keeps the line it had */
+function to30(s) {
+  if (s.plan30) return s; const t = today(), l = s.settings.light, x = l.find(r => r.from === '2026-12-24' && r.to === '2027-01-01'), r = s.days[t]; s.plan30 = t;
+  if (x && t <= x.from) l.splice(l.indexOf(x), 1); else if (x && t <= x.to) x.to = addDays(t, -1);
+  if (r && r.plan && r.stops && r.stops.task) { r.stops[{ writing: 'write', reading: 'read', speaking: 'speak', listening: 'dict' }[r.plan.task]] = r.stops.task; delete r.stops.task; }
+  if (r && r.plan) { if (r.done) Object.assign(r.plan, { line: [Object.keys(r.stops || {})], mode: 'full' }); else delete r.plan; }
+  return s;
 }
 function fill(s) {        // add fields that newer versions introduce
-  const d = fresh();
+  const d = fresh(); to30(s);
   for (const k of Object.keys(d)) if (s[k] === undefined) s[k] = d[k];
   for (const k of Object.keys(d.settings)) if (s.settings[k] === undefined) s.settings[k] = d.settings[k];
-  for (const g of ['story', 'pod']) for (const k of Object.keys(d[g])) if (s[g][k] === undefined) s[g][k] = d[g][k];
+  for (const g of ['story', 'pod', 'pace']) for (const k of Object.keys(d[g])) if (s[g][k] === undefined) s[g][k] = d[g][k];
   return s;
 }
 function load() {
@@ -90,20 +102,22 @@ if (typeof window !== 'undefined') {
 
 /* ---------- streak: missing one day does not undo a habit, so one freeze per 7 days (at most 2) covers a gap automatically ---------- */
 export const dayOk = d => { const r = S.days[d]; return !!(r && (r.done || r.frozen)); };
-export function streak() {
-  const t = today(), done = !!(S.days[t] && S.days[t].done); let n = 0, d = done ? t : addDays(t, -1);
-  while (dayOk(d) && n < 4000) { n++; d = addDays(d, -1); }
-  return { n, done };
-}
+const run = d => { let n = 0; while (dayOk(d) && n < 4000) { n++; d = addDays(d, -1); } return n; };      // days in a row up to and including d
+export function streak() { const t = today(), done = !!(S.days[t] && S.days[t].done); return { n: run(done ? t : addDays(t, -1)), done }; }
+/* every seventh day in a row earns a freeze */
+export function reward(d = today()) { const n = run(d); if (n > 0 && n % 7 === 0 && S.freezes < 2) { S.freezes++; return true; } return false; }
 export function bestStreak() { let best = 0, cur = 0, prev = null; for (const k of Object.keys(S.days).filter(dayOk).sort()) { cur = prev && diffDays(prev, k) === 1 ? cur + 1 : 1; best = Math.max(best, cur); prev = k; } return best; }
 export const lastDone = () => Object.keys(S.days).filter(k => S.days[k].done).sort().pop() || null;
+/* called when a new day starts. A day whose first part was finished counts, even if the ten minutes at the table never happened */
 export function coverMissedDays() {
   const t = today(), used = [];
-  for (let x = S.lastSeen || t; x < t; x = addDays(x, 1)) { if (dayOk(x)) continue; if (S.freezes > 0 && dayOk(addDays(x, -1))) { day(x).frozen = true; S.freezes--; used.push(x); } }
+  for (let x = S.lastSeen || t; x < t; x = addDays(x, 1)) { const r = S.days[x]; if (r && r.road && !r.done) { r.done = true; r.short = 'road'; reward(x); } if (dayOk(x)) continue; if (S.freezes > 0 && dayOk(addDays(x, -1))) { day(x).frozen = true; S.freezes--; used.push(x); } }
   S.lastSeen = t; save(); return used;
 }
 /* seconds studied, by strand: in = listening and reading, out = speaking and writing, lang = phrases and grammar, flu = shadowing and re-listening */
 export function track(strand, sec) { if (!(sec > 0)) return; const r = day(); r.strands = r.strands || { lang: 0, in: 0, out: 0, flu: 0 }; r.sec = (r.sec || 0) + sec; r.strands[strand] = (r.strands[strand] || 0) + sec; }
+/* how fast you really are, so that 30 minutes are 30 minutes; one slow day moves the estimate only a little */
+export function pace(kind, sec, n) { if (!(n > 2) || !(sec > 0)) return; const [lo, hi] = { card: [4, 25], fresh: [10, 60], q: [15, 90] }[kind], w = Math.min(0.3, n / 40); S.pace[kind] = +(S.pace[kind] * (1 - w) + clamp(sec / n, lo, hi) * w).toFixed(1); }
 export function answered(skill, ok) { const k = S.skill[skill] || (S.skill[skill] = { a: 0, o: 0, r: [] }); k.a++; if (ok) k.o++; k.r = (k.r || []).concat(ok ? 1 : 0).slice(-30); }
 
 /* ---------- IndexedDB: recordings, and a copy of the reminder settings for the service worker ---------- */

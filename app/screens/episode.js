@@ -1,5 +1,5 @@
 /* the drama: first listening, study with the script, shadowing, speaking, and the list of episodes */
-import { html, useState, useEffect, useRef, useRedraw, useStore, useStrand, usePlayer, Session, Page, I, Btn, Row, Sound, Seek, Keys, Speed, Marked, Blanked, buzz, go, back, sheet } from '../ui.js';
+import { html, useState, useEffect, useRef, useRedraw, useStore, useStrand, usePlayer, useAwake, Session, Page, I, Btn, Row, Sound, Seek, Keys, Speed, Marked, Blanked, buzz, go, back, sheet } from '../ui.js';
 import { S, save, answered } from '../store.js';
 import { today } from '../dates.js';
 import { episode, episodeCards, card, C, FRAME } from '../content.js';
@@ -58,7 +58,7 @@ function Match({ e, onDone, again }) {
 
 /* ---------- study: script and sound together, then hear the eight phrases in place ---------- */
 export function Study({ n, q }) {
-  const e = episode(+n), p = usePlayer(), box = useRef(), [zh, setZh] = useState(false), [part, setPart] = useState(q.line != null ? 'free' : 'read'), hold = useRef(0); useStrand('lang');
+  const e = episode(+n), p = usePlayer(), box = useRef(), [zh, setZh] = useState(false), [part, setPart] = useState(q.line != null ? 'free' : 'read'), hold = useRef(0); useStrand('lang'); useAwake(p.playing);
   const ids = e ? episodeCards(e.n) : [], marks = {}; ids.forEach(id => { const c = card(id); (marks[c.ep[1]] = marks[c.ep[1]] || []).push(...c.spans); });
   useEffect(() => { if (e) player.load(epItem(e, { tag: ':study', link: `/study/${e.n}` }), false).then(() => { if (q.line != null) player.seek(T0(e.lines[+q.line][3])); }); }, []);
   const cur = e ? lineAt(e, p.time) : 0, mine = p.is(`ep:${e && e.n}:study`);
@@ -86,7 +86,7 @@ function Phrases({ e, ids, onDone }) {
 
 /* ---------- shadowing: hear a line, say it back in the gap; the text fades out on the second round ---------- */
 export function Shadow({ n, q }) {
-  const e = episode(+n), list = useRef(e ? shadowLines(e, 10) : []).current, [i, setI] = useState(0), [st, setSt] = useState('idle'), [text, setText] = useState(true), [rec, setRec] = useState(null), [auto, setAuto] = useState(false), job = useRef(0), mic = useRef(null), [err, setErr] = useState(''), done = useRef(new Set()).current; useStrand('flu');
+  const e = episode(+n), list = useRef(e ? shadowLines(e, 10) : []).current, [i, setI] = useState(0), [st, setSt] = useState('idle'), [text, setText] = useState(true), [rec, setRec] = useState(null), [auto, setAuto] = useState(false), job = useRef(0), mic = useRef(null), [err, setErr] = useState(''), done = useRef(new Set()).current; useStrand('flu'); useAwake(auto || st === 'hear' || st === 'tape');
   const l = e && e.lines[list[i]], clip = l && clipOf(e, list[i]), dur = clip ? clip[2] * FRAME : 0, last = i === list.length - 1;
   const stop = () => { job.current++; stopClip(); if (mic.current) { mic.current.stop(); mic.current = null; } };
   const run = async (k, keep) => {
@@ -114,7 +114,7 @@ function Whole({ e, onDone, title = '再听一遍，不看文字' }) {
   const p = usePlayer(); useEffect(() => { player.load(epItem(e, { tag: ':again', strand: 'flu', link: `/again/${e.n}`, onEnd: onDone })); }, []);
   return html`<${Session} at=${p.time / (p.dur || 1)} label="播放进度" right=${html`<${Speed} />`} foot=${html`<${Btn} kind="soft" onClick=${() => { player.stop(); onDone(); }}>${p.time > e.dur * 0.8 ? '完成' : '听够了，完成'}</${Btn}>`}><div class="fill" style="padding-top:18px"><${EpHead} e=${e} /><div style="margin:auto 0;padding:20px 0"><p style="font-size:1.25rem;font-weight:650">${title}</p><p class="quiet" style="margin-top:6px">第一次没听清的地方，这次应该清楚了。跟得上就把速度调快一点。</p></div><div style="padding-bottom:8px"><${Seek} /><${Keys} />${p.error && html`<p class="bad" style="text-align:center;margin-top:12px" role="alert">${p.error}</p>`}</div></div></${Session}>`;
 }
-export function Again({ n, q }) { const e = episode(+n); useStrand('flu'); return e && html`<${Whole} e=${e} title="听熟一点" onDone=${() => { const d = S.story.done[e.n] || (S.story.done[e.n] = {}); d.r = today(); finish(q.stop, { txt: '又听了一遍' }); }} />`; }
+export function Again({ n, q }) { const e = episode(+n); useStrand('flu'); return e && html`<${Whole} e=${e} title="听熟一点" onDone=${() => { const d = S.story.done[e.n] || (S.story.done[e.n] = {}); d.r = today(); finish(q.stop, { txt: '又听了一遍', about: e.t }); }} />`; }
 
 /* ---------- say: answer one question with yesterday's phrases ---------- */
 export function Say({ n, q }) {

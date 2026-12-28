@@ -1,9 +1,9 @@
 /* review: think first, then look. Swipe right = remembered, left = not. */
-import { html, useEffect, useLayoutEffect, useRef, useRedraw, useStrand, Session, I, Btn, Sound, Marked, Blanked, say, spring, tracker, project, buzz, toast, back, go, sheet, reduced } from '../ui.js';
-import { S, save, day } from '../store.js';
+import { html, useEffect, useLayoutEffect, useRef, useRedraw, useStore, useStrand, Session, I, Btn, Row, Sound, Marked, Blanked, say, spring, tracker, project, buzz, toast, back, go, sheet, reduced } from '../ui.js';
+import { S, save, day, pace } from '../store.js';
 import { plan, phase } from '../route.js';
 import { today, md } from '../dates.js';
-import { C, card } from '../content.js';
+import { C, card, phrasesOf } from '../content.js';
 import { due, fresh, grade, preview, mode, span, load, removeMine } from '../cards.js';
 import { clone } from '../util.js';
 import { finish } from './today.js';
@@ -14,21 +14,23 @@ function begin(q) {
   else if (q.deck) { const inDeck = id => { const c = card(id); return c && c.deck === q.deck; }; old = due().filter(inDeck); const all = q.deck === 'my' ? S.mine.map(m => 'my:' + m.id) : q.deck === 'fix' ? S.fixes.map(f => 'fix:' + f.id) : [...C.cards.values()].filter(c => c.deck === q.deck).map(c => c.id); add = all.filter(id => !S.cards[id]).slice(0, Math.max(0, 10 - Math.floor(old.length / 3))); }
   else { old = due().slice(0, load().cap); add = fresh(old.length > 12 ? 4 : 8, { level: p.lv, phase: phase().id }); }
   const list = []; old = old.slice(); add = add.slice(); while (old.length || add.length) { list.push(...old.splice(0, 3).map(id => ({ id }))); if (add.length) list.push({ id: add.shift() }); }
-  return { list, total: list.length, ok: 0, n: 0, over: new Set(), undo: null, key: 0, open: false };
+  return { list, total: list.length, ok: 0, n: 0, over: new Set(), undo: null, key: 0, open: false, t0: Date.now(), isNew: new Set(list.map(x => x.id).filter(id => !S.cards[id])), took: { card: [0, new Set()], fresh: [0, new Set()] } };
 }
 const modeOf = it => { const c = card(it.id); return !it.shown || S.cards[it.id] ? mode(it.id) : c.kind === 'word' || !c.ex ? 'word' : c.kind === 'form' ? 'form' : c.kind === 'fix' ? 'fix' : 'gap'; };
 
 export function Recall({ q }) {
   useStrand('lang'); const f = useRedraw(), ref = useRef(null), fly = useRef(null); if (!ref.current) ref.current = begin(q);
   const s = ref.current, it = s.list[0], c = it && card(it.id), m = it && modeOf(it), intro = m === 'new';
-  const end = () => { save(true); if (q.stop) finish(q.stop, { txt: s.total ? `${s.total} 个短语，${s.ok} 个一次就想起来了` : '没有到期的短语' }); else { back(); if (s.n) toast(`复习了 ${s.over.size} 个短语`); } };
+  /* how long phrases really take you, so that the minutes on the line are honest. A break does not count */
+  const timed = () => { const t = s.took[s.isNew.has(it.id) ? 'fresh' : 'card'], now = Date.now(); t[0] += Math.min(60, (now - s.t0) / 1000); t[1].add(it.id); s.t0 = now; };
+  const end = () => { for (const k in s.took) pace(k, s.took[k][0], s.took[k][1].size); save(true); if (q.stop) finish(q.stop, { txt: s.total ? `${s.total} 个短语，${s.ok} 个一次就想起来了` : '没有到期的短语' }); else { back(); if (s.n) toast(`复习了 ${s.over.size} 个短语`); } };
   const step = () => { s.open = false; s.key++; if (!s.list.length) end(); else f(); };
   const keepUndo = () => { s.undo = { id: it.id, mem: S.cards[it.id] ? clone(S.cards[it.id]) : null, list: s.list.slice(), ok: s.ok, n: s.n, over: new Set(s.over), rv: day().rv ? day().rv.slice() : null, fresh: day().fresh || 0 }; };
   const judge = g => {
-    keepUndo(); s.list.shift(); grade(it.id, g); if (!it.again) { s.n++; if (g > 1) s.ok++; }
+    keepUndo(); timed(); s.list.shift(); grade(it.id, g); if (!it.again) { s.n++; if (g > 1) s.ok++; }
     if (g === 1) s.list.splice(Math.min(4, s.list.length), 0, { id: it.id, shown: true, again: true }); else s.over.add(it.id); step();
   };
-  const met = known => { keepUndo(); s.list.shift(); if (known) { grade(it.id, 4); s.n++; s.ok++; s.over.add(it.id); } else s.list.splice(Math.min(4, s.list.length), 0, { id: it.id, shown: true }); step(); };
+  const met = known => { keepUndo(); timed(); s.list.shift(); if (known) { grade(it.id, 4); s.n++; s.ok++; s.over.add(it.id); } else s.list.splice(Math.min(4, s.list.length), 0, { id: it.id, shown: true }); step(); };
   const undo = () => { const u = s.undo; if (!u) return; if (u.mem) S.cards[u.id] = u.mem; else delete S.cards[u.id]; const d = day(); if (u.rv) d.rv = u.rv; else delete d.rv; d.fresh = u.fresh; Object.assign(s, { list: u.list, ok: u.ok, n: u.n, over: u.over, undo: null, open: true }); s.key++; save(); f(); };
   const show = () => { if (s.open || intro) return; s.open = true; buzz(6); f(); if (S.settings.autoplay) say(c.audio && c.audio.ex, c.kind === 'fix' ? c.term : c.ex || c.term); };
   const leave = (dir, fn) => { if (fly.current) fly.current(dir, fn); else fn(); };
@@ -70,6 +72,11 @@ export function Face({ c, m, open }) {
   return html`<p class="cue">用英语怎么说？说出声来</p><div class="mid"><div><p class="zh">${c.zh}</p>${c.exzh && !open && html`<p class="quiet" style="margin-top:12px;font-size:1.125rem">${c.exzh}</p>`}</div>${open && html`<div class="fadein"><p class="en term">${c.term}</p>${c.ex && html`<div style="margin-top:14px">${ex}</div>`}</div>`}</div>${open && html`<div class="tags fadein"><${Voice} c=${c} label="听例句" /></div>`}`;
 }
 
+/* the phrases of a text or a recording you have just finished */
+export function NewPhrases({ from }) {
+  useStore(); const l = phrasesOf(from).map(card), k = l.filter(c => S.cards[c.id]).length; if (!l.length) return null;
+  return html`<section style="margin-top:36px"><h2 style="font-size:1.1875rem">里面的 ${l.length} 个短语</h2><p class="quiet" style="margin-top:4px">${k === l.length ? '都已经在复习里了。' : '接下来几天会出现在复习里。点一个，看例句。'}</p><div class="rows" style="margin-top:6px">${l.map(c => html`<${Row} en a=${c.term} b=${c.zh} onClick=${() => phraseSheet(c.id)} />`)}</div></section>`;
+}
 /* everything about one phrase, from any list */
 export function phraseSheet(id) {
   const c = card(id); if (!c) return; sheet(({ close }) => {

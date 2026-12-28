@@ -2,11 +2,11 @@
 import { S, save, day, track } from './store.js';
 import { today, addDays, diffDays } from './dates.js';
 import { next, interval, fuzz, recall, AGAIN, HARD, GOOD, EASY } from './fsrs.js';
-import { C, DECKS, card, episodeCards } from './content.js';
+import { C, DECKS, card, episodeCards, textCards } from './content.js';
 import { rng, shuffle, clamp } from './util.js';
 
 /* effort per day: how many new phrases, and the most reviews a session may hold (a backlog is spread over several days) */
-export const LOADS = { light: { name: '轻松', fresh: 4, cap: 24 }, std: { name: '标准', fresh: 7, cap: 40 }, more: { name: '加量', fresh: 12, cap: 70 } };
+export const LOADS = { light: { name: '轻松', fresh: 5, cap: 30 }, std: { name: '标准', fresh: 9, cap: 55 }, more: { name: '加量', fresh: 13, cap: 80 } };
 export const load = () => LOADS[S.settings.load] || LOADS.std;
 export const KEEP = 0.9;                       // plan reviews for a 90% chance of remembering
 const isQuiz = id => id.startsWith('q:');
@@ -15,18 +15,19 @@ export function due(d = today()) {
   const r = rng('due:' + d), ids = Object.keys(S.cards).filter(id => !isQuiz(id) && S.cards[id].due <= d && card(id));
   return shuffle(ids, r).sort((a, b) => S.cards[a].due.localeCompare(S.cards[b].due));
 }
-/* new cards: your own phrases and corrections first, then phrases from episodes you have studied, then the decks in turn */
+/* new cards: your own phrases and corrections first, then phrases from episodes you have studied and from texts you have read or heard, then the decks in turn */
 export function fresh(n, { level = 'B2', phase = 'p1' } = {}) {
   const out = [], take = id => { if (out.length < n && !S.cards[id] && !out.includes(id)) out.push(id); };
   S.fixes.forEach(f => take('fix:' + f.id)); S.mine.forEach(m => take('my:' + m.id));
   for (let e = 1; e < S.story.ep; e++) episodeCards(e).forEach(take);
+  textCards().forEach(take);
   const late = ['p2', 'p3', 'p4', 'p5'].includes(phase);
-  const decks = DECKS.filter(k => !k.list && (!k.lv || k.lv === level) && (!k.from || late)).map(k => [...C.cards.values()].filter(c => c.deck === k.id && !S.cards[c.id] && (level === 'C1' || c.lv !== 'C1')).map(c => c.id));
+  const decks = DECKS.filter(k => !k.list && !k.text && (!k.lv || k.lv === level) && (!k.from || late)).map(k => [...C.cards.values()].filter(c => c.deck === k.id && !S.cards[c.id] && (level === 'C1' || c.lv !== 'C1')).map(c => c.id));
   for (let i = 0; out.length < n && decks.some(k => i < k.length); i++) decks.forEach(k => { if (k[i]) take(k[i]); });
   if (out.length < n && C.lists) for (const k of level === 'C1' ? ['c1x', 'b2x'] : ['b2x']) { const l = C.lists.find(x => x.id === k); for (let i = 0; l && i < l.items.length && out.length < n; i++) take(`${k}:${i}`); }
   return out;
 }
-/* new phrases shrink when many reviews are waiting, so the session stays about five minutes */
+/* new phrases shrink when many reviews are waiting, so the session stays under ten minutes */
 export const freshCount = (waiting, want = load().fresh) => clamp(Math.floor((load().cap - waiting) / 2.5), 0, want);
 
 export function state(id) { return S.cards[id] || null; }

@@ -2,7 +2,7 @@
 import { html, useState, useEffect, useRedraw, useStore, usePlayer, Page, Session, Loading, I, Btn, Row, Seek, Keys, Speed, go, back, toast } from '../ui.js';
 import { S, save } from '../store.js';
 import { today, md } from '../dates.js';
-import { plan } from '../route.js';
+import { plan, kinds } from '../route.js';
 import { player } from '../audio.js';
 import { load } from '../content.js';
 import { stripHtml, clock } from '../util.js';
@@ -36,8 +36,8 @@ export function Pod({ id, q }) {
 export function Play({ q }) {
   const p = usePlayer(), it = p.item, f = useRedraw(); useEffect(() => { load('dict').catch(() => {}); if (!player.item || player.item.kind !== 'podcast') { const l = S.pod.last, s = l && P.show(l.pid); if (s) { player.load(P.playerItem(s, l.ep, { link: '/play', onEnd: () => { S.pod.done[l.ep.id] = today(); save(); } }), false); f(); } else back(); } }, []);
   if (!it || it.kind !== 'podcast') return null; const e = it.ep || {}, ok = S.pod.done[e.id] || P.heardEnough(e), text = stripHtml(e.desc || '');
-  const done = () => { S.pod.done[e.id] = today(); save(); if (q.stop) finish(q.stop, { txt: `听了 ${e.t}` }); else { back(); toast('标记为听过'); } };
-  return html`<${Session} at=${p.time / (p.dur || 1)} label="播放进度" right=${html`<${Speed} />`} foot=${html`<div class="pair"><button class="btn soft" onClick=${() => { player.pause(); go(`/retell?t=${encodeURIComponent(e.t || '')}`); }}><${I} n="mic" />说说内容</button><button class="btn" onClick=${done}>${ok ? '听完了' : '标记听完'}</button></div>`}>
+  const done = () => { S.pod.done[e.id] = today(); save(); if (q.stop) finish(q.stop, { txt: `听了 ${e.t}`, about: e.t }); else { back(); toast('标记为听过'); } }, later = q.stop && kinds(plan()).includes('retell');
+  return html`<${Session} at=${p.time / (p.dur || 1)} label="播放进度" right=${html`<${Speed} />`} foot=${html`<div class=${later ? '' : 'pair'}>${!later && html`<button class="btn soft" onClick=${() => { player.pause(); go(`/retell?t=${encodeURIComponent(e.t || '')}`); }}><${I} n="mic" />说说内容</button>`}<button class="btn" onClick=${done}>${ok ? '听完了' : later ? '听够了，下一站复述' : '标记听完'}</button></div>`}>
     <div style="padding-top:10px;display:grid;justify-items:center;text-align:center">${it.art ? html`<img class="art xl" src=${it.art} alt="" />` : ''}<h1 class="en" style="font-size:1.375rem;font-weight:600;line-height:1.3;margin-top:18px">${it.title}</h1><p class="quiet" style="margin-top:4px">${it.sub}${e.d ? `，${md(e.d)}` : ''}</p></div>
     <div style="margin-top:14px"><${Seek} /><${Keys} />${p.error && html`<p class="bad" style="text-align:center;margin-top:12px" role="alert">${p.error}</p>`}</div>
     ${text && html`<h2 style="margin-top:28px;font-size:1.0625rem">这一集</h2><div class="prose en" style="font-size:1.0625rem;margin-top:6px" onClick=${onWord()}>${text.split(/\n+/).slice(0, 14).map(x => html`<p>${x}</p>`)}</div>`}</${Session}>`;
@@ -46,7 +46,7 @@ export function Play({ q }) {
 export function Real({ q }) {
   useStore(); useShows(); const f = useRedraw(), lv = plan().lv, st = q.stop ? '?stop=' + q.stop : ''; const ids = lv === 'C1' ? ['witness', 'shortwave', 'inquiry'] : ['6me', 'leftn', 'witness'];
   useEffect(() => { P.ready().then(() => Promise.all(ids.map(id => P.episodes(id).then(f, () => {})))); }, []);
-  const picks = ids.map(id => { const p = P.show(id), c = P.cached(id), e = c && c.eps.find(x => !S.pod.done[x.id]); return p && e ? [p, e] : null; }).filter(Boolean);
+  const picks = ids.map(id => { const p = P.show(id), c = P.cached(id), l = c ? c.eps.filter(x => !S.pod.done[x.id]) : [], e = l.find(x => x.dur > 0 && x.dur <= 960) || l[0]; return p && e ? [p, e] : null; }).filter(Boolean);      // about as long as the stop
   return html`<${Page} title="今天听点真的" sub="真实的英语比教材快，也更乱。挑一个感兴趣的，听懂大意就算完成。"><section><h2>听一集播客</h2>${picks.length ? html`<div class="rows">${picks.map(([p, e]) => html`<button class="row" onClick=${() => start(p, e, q.stop)}><span class="show" style="flex:1"><${Art} p=${p} /><span><span class="a en" style="display:block;font-weight:600;line-height:1.35">${e.t}</span><span class="b" style="display:block">${p.name}，${mins(e.dur)}</span></span></span><${I} n="play" c="go" /></button>`)}</div>` : html`<p class="quiet">${navigator.onLine ? '正在找最新的节目。' : '没有网络，暂时拿不到节目。可以重听一集剧。'}</p>`}<div class="rows"><${Row} icon="phones" a="看全部节目" to=${'/pods' + st} /></div></section>
     <section><h2>或者读一篇文章</h2><div class="rows"><${Row} icon="book" a="维基百科，每日精选" to=${'/news/wiki' + st} /><${Row} icon="book" a="The Guardian，最新文章" to=${'/news/guardian' + st} /></div></section>${!navigator.onLine && html`<section><${Btn} kind="soft" onClick=${() => go(`/again/${Math.max(1, S.story.ep - 1)}${st}`)}>重听一集剧</${Btn}></section>`}</${Page}>`;
 }

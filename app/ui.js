@@ -22,11 +22,21 @@ export const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matc
 export const buzz = p => { if (S.settings.haptics && navigator.vibrate) try { navigator.vibrate(p); } catch (e) { /* unsupported */ } };
 
 /* study time per strand: counts only while the screen is on and you did something in the last minute; audio counts itself */
-let strand = null, touched = Date.now();
+let strand = null, touched = Date.now(); export const touch = () => { touched = Date.now(); };       // speaking counts too, even with your hands still
 export function useStrand(k) { useEffect(() => { const old = strand; strand = k; return () => { strand = old; }; }, [k]); }
 if (typeof window !== 'undefined') {
-  for (const e of ['pointerdown', 'keydown', 'scroll', 'pointermove']) addEventListener(e, () => { touched = Date.now(); }, { passive: true, capture: true });
+  for (const e of ['pointerdown', 'keydown', 'scroll', 'pointermove']) addEventListener(e, touch, { passive: true, capture: true });
   setInterval(() => { if (strand && !document.hidden && Date.now() - touched < 6e4 && !player.playing) track(strand, 1); }, 1000);
+}
+
+/* the screen stays on while you read along, look at questions or speak without touching it */
+export function useAwake(on) {
+  useEffect(() => {
+    if (!on || !navigator.wakeLock) return; let lock = null, live = true;
+    const get = () => { if (live && !document.hidden) navigator.wakeLock.request('screen').then(l => { if (live) lock = l; else l.release(); }).catch(() => {}); };
+    get(); document.addEventListener('visibilitychange', get);
+    return () => { live = false; document.removeEventListener('visibilitychange', get); if (lock) lock.release().catch(() => {}); };
+  }, [!!on]);
 }
 
 /* ---------- spring: starts from the current value, keeps velocity, can be caught at any moment ---------- */
