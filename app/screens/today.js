@@ -32,6 +32,8 @@ function Line({ list, p }) {
     for (let i = from; i < at; i++) { const f = rows[i].querySelector('.rail i'); if (f) f.animate([{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }], o); }
     const g = t.animate([{ transform: `translateY(${y(from)}px)` }, { transform: `translateY(${y(at)}px)` }], o); g.onfinish = done;
   }, [list.map(s => s.id + s.done).join()]);
+  /* the marker stays on its station when the text gets another size */
+  useEffect(() => { const el = ref.current, o = new ResizeObserver(() => { const rows = el.querySelectorAll('.stop'), r = rows[cur < 0 ? rows.length - 1 : cur]; if (r) train.current.style.transform = `translateY(${r.offsetTop}px)`; }); o.observe(el); return () => o.disconnect(); }, [cur]);
   const Stop = (x, i) => html`<li key=${x.id}><button class=${`stop ${x.done ? 'done' : ''} ${x.part === 1 && list[i + 1] && list[i + 1].part === 2 ? 'last' : ''}`} onClick=${() => go(link(x, p))} aria-current=${i === cur ? 'step' : undefined}><span class="rail" aria-hidden="true"><i></i></span><span class="dot">${x.done && html`<${I} n="check" />`}</span>
       <span><span class="name" style="display:block">${x.name}</span>${(x.en || x.desc) && html`<span class=${`d ${x.en ? 'en' : ''}`} style="display:block">${x.en || x.desc}</span>`}</span><span class="min">${x.done ? html`<span class="sr">已完成</span>` : x.mins ? `${x.mins} 分钟` : ''}</span></button></li>`;
   const leg = n => list.map((x, i) => [x, i]).filter(([x]) => x.part === n), two = list.some(x => x.part === 2);

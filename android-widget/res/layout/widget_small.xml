@@ -15,7 +15,7 @@
         android:fallbackLineSpacing="false"
         android:includeFontPadding="false"
         android:maxLines="1"
-        android:text="今天 4 站"
+        android:text="今天 5 站"
         android:textColor="@color/ink"
         android:textSize="19sp"
         android:textStyle="bold" />
@@ -28,7 +28,7 @@
         android:fallbackLineSpacing="false"
         android:includeFontPadding="false"
         android:maxLines="3"
-        android:text="17 分钟"
+        android:text="30 分钟"
         android:textColor="@color/field2"
         android:textSize="13.5sp" />
     <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
@@ -41,8 +41,8 @@
         <ImageView android:id="@+id/d3" android:layout_width="16dp" android:layout_height="16dp" android:importantForAccessibility="no" android:src="@drawable/dot_next" />
         <FrameLayout android:id="@+id/l3" android:layout_width="0dp" android:layout_height="4dp" android:layout_weight="1" android:background="@color/rest" />
         <ImageView android:id="@+id/d4" android:layout_width="16dp" android:layout_height="16dp" android:importantForAccessibility="no" android:src="@drawable/dot_next" />
-        <FrameLayout android:id="@+id/l4" android:layout_width="0dp" android:layout_height="4dp" android:layout_weight="1" android:background="@color/rest" android:visibility="gone" />
-        <ImageView android:id="@+id/d5" android:layout_width="16dp" android:layout_height="16dp" android:importantForAccessibility="no" android:src="@drawable/dot_next" android:visibility="gone" />
+        <FrameLayout android:id="@+id/l4" android:layout_width="0dp" android:layout_height="4dp" android:layout_weight="1" android:background="@color/rest" />
+        <ImageView android:id="@+id/d5" android:layout_width="16dp" android:layout_height="16dp" android:importantForAccessibility="no" android:src="@drawable/dot_next" />
     </LinearLayout>
     <TextView
         android:id="@+id/streak"
